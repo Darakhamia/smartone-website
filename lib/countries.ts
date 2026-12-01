@@ -106,7 +106,8 @@ export const LANG_NAMES: Record<Lang, string> = {
 };
 
 export function isCountryCode(v: string | undefined | null): v is CountryCode {
-  return !!v && v in COUNTRY_MAP;
+  // own keys only – `in` would also accept "toString" and the like from the prototype
+  return !!v && Object.hasOwn(COUNTRY_MAP, v);
 }
 
 export function isLang(v: string | undefined | null): v is Lang {
@@ -164,7 +165,8 @@ export const COUNTRY_COOKIE = "so_country";
 /* Pages written for one market. A visitor on /malta/* sees the site as Malta –
    page, navigation, footer and the call-back form – whatever so_country says,
    and so_country is not touched: the visitor chose a page, not a country (the
-   cookie is written only on an actual choice, as /cookies says). proxy.ts
+   cookie is written only on an actual choice – the picker, or a link with
+   ?country= – as /cookies says). proxy.ts
    forwards the market to server components in MARKET_HEADER; client
    components get it from the pathname through useCountry(); /api/leads reads
    it from the page the lead was sent from. */
