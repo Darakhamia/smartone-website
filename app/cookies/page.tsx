@@ -29,7 +29,7 @@ export default async function CookiesPage() {
     lang,
     {
       title: "Cookie Policy",
-      updated: "Last updated: 24 November 2026",
+      updated: "Last updated: 1 December 2026",
       intro:
         "Cookies are small files a site stores in your browser. Some are needed to run the site and remember your preferences. Others, for analytics and advertising, are used only if you agree.",
       sections: [
@@ -43,13 +43,13 @@ export default async function CookiesPage() {
                 rows: [
                   [
                     "so_country",
-                    "Remembers the country you selected, so we show the products, pricing and compliance information that apply where you trade. Set only when you choose a country.",
+                    "Remembers the country you selected, so we show the products, pricing and compliance information that apply where you trade. Set only when you choose a country, or open one of our links that names your country (for example from an ad).",
                     "SmartOne",
                     "6 months",
                   ],
                   [
                     "so_lang",
-                    "Remembers the language you selected. Set only when you choose a language.",
+                    "Remembers the language you selected. Set only when you choose a language, or open one of our links that names your language.",
                     "SmartOne",
                     "6 months",
                   ],
@@ -164,7 +164,7 @@ export default async function CookiesPage() {
     },
     {
       title: "Política de cookies",
-      updated: "Última actualización: 24 de noviembre de 2026",
+      updated: "Última actualización: 1 de diciembre de 2026",
       intro:
         "Las cookies son pequeños archivos que un sitio guarda en tu navegador. Algunas son necesarias para que el sitio funcione y para recordar tus preferencias. Otras, de analítica y publicidad, solo se usan si lo aceptas.",
       sections: [
@@ -178,13 +178,13 @@ export default async function CookiesPage() {
                 rows: [
                   [
                     "so_country",
-                    "Recuerda el país que elegiste, para mostrarte los productos, los precios y la información de cumplimiento que se aplican donde operas. Solo se instala cuando eliges un país.",
+                    "Recuerda el país que elegiste, para mostrarte los productos, los precios y la información de cumplimiento que se aplican donde operas. Solo se instala cuando eliges un país o abres uno de nuestros enlaces que indica tu país (por ejemplo, desde un anuncio).",
                     "SmartOne",
                     "6 meses",
                   ],
                   [
                     "so_lang",
-                    "Recuerda el idioma que elegiste. Solo se instala cuando eliges un idioma.",
+                    "Recuerda el idioma que elegiste. Solo se instala cuando eliges un idioma o abres uno de nuestros enlaces que indica tu idioma.",
                     "SmartOne",
                     "6 meses",
                   ],
@@ -299,7 +299,7 @@ export default async function CookiesPage() {
     },
     {
       title: "Політика щодо файлів cookie",
-      updated: "Останнє оновлення: 24 листопада 2026 р.",
+      updated: "Останнє оновлення: 1 грудня 2026 р.",
       intro:
         "Файли cookie — це невеликі файли, які сайт зберігає у вашому браузері. Деякі з них потрібні для роботи сайту та запам’ятовування ваших уподобань. Інші, для аналітики та реклами, використовуються, лише якщо ви погоджуєтеся.",
       sections: [
@@ -313,13 +313,13 @@ export default async function CookiesPage() {
                 rows: [
                   [
                     "so_country",
-                    "Запам’ятовує обрану вами країну, щоб ми показували продукти, ціни та інформацію про відповідність вимогам, що діють там, де ви ведете бізнес. Встановлюється лише тоді, коли ви обираєте країну.",
+                    "Запам’ятовує обрану вами країну, щоб ми показували продукти, ціни та інформацію про відповідність вимогам, що діють там, де ви ведете бізнес. Встановлюється лише тоді, коли ви обираєте країну або відкриваєте наше посилання, у якому вказано вашу країну (наприклад, з реклами).",
                     "SmartOne",
                     "6 місяців",
                   ],
                   [
                     "so_lang",
-                    "Запам’ятовує обрану вами мову. Встановлюється лише тоді, коли ви обираєте мову.",
+                    "Запам’ятовує обрану вами мову. Встановлюється лише тоді, коли ви обираєте мову або відкриваєте наше посилання, у якому вказано вашу мову.",
                     "SmartOne",
                     "6 місяців",
                   ],
@@ -434,7 +434,7 @@ export default async function CookiesPage() {
     },
     {
       title: "Политика в отношении файлов cookie",
-      updated: "Последнее обновление: 24 ноября 2026 г.",
+      updated: "Последнее обновление: 1 декабря 2026 г.",
       intro:
         "Файлы cookie — это небольшие файлы, которые сайт сохраняет в вашем браузере. Некоторые из них нужны для работы сайта и запоминания ваших предпочтений. Другие, для аналитики и рекламы, используются, только если вы соглашаетесь.",
       sections: [
@@ -448,13 +448,13 @@ export default async function CookiesPage() {
                 rows: [
                   [
                     "so_country",
-                    "Запоминает выбранную вами страну, чтобы мы показывали продукты, цены и информацию о соответствии требованиям, действующие там, где вы ведёте бизнес. Устанавливается, только когда вы выбираете страну.",
+                    "Запоминает выбранную вами страну, чтобы мы показывали продукты, цены и информацию о соответствии требованиям, действующие там, где вы ведёте бизнес. Устанавливается, только когда вы выбираете страну или открываете нашу ссылку, в которой указана ваша страна (например, из рекламы).",
                     "SmartOne",
                     "6 месяцев",
                   ],
                   [
                     "so_lang",
-                    "Запоминает выбранный вами язык. Устанавливается, только когда вы выбираете язык.",
+                    "Запоминает выбранный вами язык. Устанавливается, только когда вы выбираете язык или открываете нашу ссылку, в которой указан ваш язык.",
                     "SmartOne",
                     "6 месяцев",
                   ],
