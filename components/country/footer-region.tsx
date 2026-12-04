@@ -19,7 +19,7 @@ export function FooterRegion() {
       >
         <Flag code={country.code} className="h-3.5 w-5" />
         <span>{country.name}</span>
-        <span className="text-white/40">· Change</span>
+        <span className="text-white/40">· {{ en: "Change", es: "Cambiar", uk: "Змінити", ru: "Изменить" }[lang]}</span>
       </Link>
 
       {country.languages.length > 1 && (

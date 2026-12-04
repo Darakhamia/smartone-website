@@ -25,7 +25,7 @@ export interface Country {
   verifactu: boolean;
   /** Short line shown under the country in the picker */
   tagline: string;
-  /** Optional badge, e.g. "Live" or "Verifactu 2027" */
+  /** Optional badge, e.g. "Live" or "Verifactu" */
   badge?: string;
 }
 
@@ -52,8 +52,8 @@ export const COUNTRIES: Country[] = [
     languages: ["en", "es", "uk", "ru"],
     fiscal: true,
     verifactu: true,
-    tagline: "Verifactu-ready ahead of the 2027 deadline.",
-    badge: "Verifactu 2027",
+    tagline: "Ready for Verifactu.",
+    badge: "Verifactu",
   },
   {
     code: "cy",

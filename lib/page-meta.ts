@@ -49,7 +49,7 @@ const PAGES = {
           ? {
               title: "Verifactu-Ready Card Terminal for Spain – SmartOne",
               description:
-                "A payment terminal and business tools in one device, Verifactu-ready for 2027 – with clear fees, not fine print, and payouts to your own bank.",
+                "A payment terminal and business tools in one device, ready for Verifactu – with clear fees, not fine print, and payouts to your own bank.",
             }
           : {
               title: `Card ${x.country.code === "uk" ? "Machine" : "Terminal"} for Small Businesses in ${x.where} – SmartOne`,
@@ -58,17 +58,17 @@ const PAGES = {
       {
         title: "TPV y datáfono para tu negocio, listo para Verifactu",
         description:
-          "Un terminal de pago y herramientas de negocio en un solo equipo, preparado para Verifactu 2027. Comisiones claras, sin letra pequeña, y cobros en tu banco.",
+          "Un terminal de pago y herramientas de negocio en un solo equipo, preparado para Verifactu. Comisiones claras, sin letra pequeña, y cobros en tu banco.",
       },
       {
         title: "Платіжний термінал SmartOne, готовий до Verifactu в Іспанії",
         description:
-          "Платіжний термінал та інструменти для бізнесу в одному пристрої, готові до Verifactu 2027. Прозорі комісії без дрібного шрифту, виплати у ваш банк.",
+          "Платіжний термінал та інструменти для бізнесу в одному пристрої, готові до Verifactu. Прозорі комісії без дрібного шрифту, виплати у ваш банк.",
       },
       {
         title: "Платёжный терминал в Испании, готовый к Verifactu – SmartOne",
         description:
-          "Платёжный терминал и инструменты для бизнеса в одном устройстве, готовые к Verifactu 2027. Прозрачные комиссии без мелкого шрифта, выплаты в ваш банк.",
+          "Платёжный терминал и инструменты для бизнеса в одном устройстве, готовые к Verifactu. Прозрачные комиссии без мелкого шрифта, выплаты в ваш банк.",
       },
     ),
 
@@ -143,9 +143,9 @@ const PAGES = {
           }
         : x.spain
           ? {
-              title: "Verifactu 2027 in Spain: a Verifactu-Ready Device – SmartOne",
+              title: "Verifactu-Ready Fiscal Device for Spain – SmartOne",
               description:
-                "SmartOne is built for Spain's Verifactu programme ahead of the 2027 deadline. When the rules change, your device is ready – no new hardware needed.",
+                "SmartOne is built for Spain's Verifactu programme. When the rules change, your device is ready – no new hardware needed.",
             }
           : x.country.code === "sk"
             ? /* Slovakia: eKasa is required by law (Act No. 384/2025 Coll.) and
@@ -167,19 +167,19 @@ const PAGES = {
                   "The UK doesn't require a fiscal register, so we don't sell you one. You get card payments and the Merchant Portal, ready to go.",
               },
       {
-        title: "Verifactu 2027: datáfono y TPV SmartOne preparados a tiempo",
+        title: "Datáfono y TPV SmartOne preparados para Verifactu",
         description:
-          "SmartOne está preparado para Verifactu antes del plazo de 2027. Cuando cambien las normas, tu equipo ya está listo: sin hardware nuevo en el mostrador.",
+          "SmartOne está preparado para Verifactu. Cuando cambien las normas, tu equipo ya está listo: sin hardware nuevo en el mostrador.",
       },
       {
-        title: "Verifactu 2027 в Іспанії: термінал, готовий заздалегідь",
+        title: "Термінал SmartOne, готовий до Verifactu в Іспанії",
         description:
-          "SmartOne готовий до Verifactu ще до терміну 2027 року. Коли правила зміняться, ваш пристрій уже готовий – без нового обладнання на прилавку.",
+          "SmartOne готовий до Verifactu. Коли правила зміняться, ваш пристрій уже готовий – без нового обладнання на прилавку.",
       },
       {
-        title: "Verifactu 2027 в Испании: терминал, готовый заранее",
+        title: "Терминал SmartOne, готовый к Verifactu в Испании",
         description:
-          "SmartOne готов к Verifactu ещё до срока 2027 года. Когда правила изменятся, ваше устройство уже готово – без нового оборудования на прилавке.",
+          "SmartOne готов к Verifactu. Когда правила изменятся, ваше устройство уже готово – без нового оборудования на прилавке.",
       },
     ),
 
@@ -325,24 +325,24 @@ const PAGES = {
     tr(
       x.lang,
       {
-        title: "Verifactu 2027 in Spain: Be Ready Ahead of Time – SmartOne",
+        title: "Ready for Verifactu in Spain: Fiscal Device – SmartOne",
         description:
-          "SmartOne is Verifactu-ready for Spain's 2027 deadline – a fiscal device with card payments in one box. Talk to us and be ready ahead of time.",
+          "SmartOne is ready for Verifactu – a fiscal device with card payments in one box. Talk to us and we'll show you how it fits your business in Spain.",
       },
       {
-        title: "Verifactu 2027: prepara tu negocio a tiempo con SmartOne",
+        title: "Preparado para Verifactu: SmartOne para tu negocio",
         description:
-          "SmartOne está preparado para el plazo de Verifactu 2027 en España: un dispositivo fiscal con pagos con tarjeta en un solo equipo. Habla con nosotros.",
+          "SmartOne está preparado para Verifactu en España: un dispositivo fiscal con pagos con tarjeta en un solo equipo. Habla con nosotros.",
       },
       {
-        title: "Verifactu 2027 в Іспанії: підготуйтеся заздалегідь",
+        title: "Готові до Verifactu: SmartOne для бізнесу в Іспанії",
         description:
-          "SmartOne готовий до Verifactu ще до терміну 2027 року в Іспанії – фіскальний пристрій і оплата карткою в одному корпусі. Зв’яжіться з нами.",
+          "SmartOne готовий до Verifactu в Іспанії – фіскальний пристрій і оплата карткою в одному корпусі. Зв’яжіться з нами.",
       },
       {
-        title: "Verifactu 2027 в Испании: подготовьтесь заранее со SmartOne",
+        title: "Готовы к Verifactu: SmartOne для бизнеса в Испании",
         description:
-          "SmartOne готов к Verifactu ещё до срока 2027 года в Испании – фискальное устройство и оплата картой в одном корпусе. Свяжитесь с нами.",
+          "SmartOne готов к Verifactu в Испании – фискальное устройство и оплата картой в одном корпусе. Свяжитесь с нами.",
       },
     ),
 
