@@ -158,7 +158,7 @@ function facts(country: Country, lang: Lang): { label: string; icon: LucideIcon 
   if (country.code === "es") {
     return [
       {
-        label: tr(lang, "Verifactu-ready for 2027", "Preparado para Verifactu 2027", "Готовність до Verifactu 2027", "Готовность к Verifactu 2027"),
+        label: tr(lang, "Ready for Verifactu", "Preparado para Verifactu", "Готовність до Verifactu", "Готовность к Verifactu"),
         icon: ShieldCheck,
       },
       payouts,

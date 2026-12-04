@@ -1,6 +1,5 @@
 "use client";
 
-import { useRouter } from "next/navigation";
 import { useCountry } from "@/components/country/country-context";
 import { CountryPicker } from "@/components/country/country-picker";
 import { DICT } from "@/lib/dictionaries";
@@ -22,7 +21,6 @@ export function WelcomeScreen({
   onComplete?: () => void;
   onDismiss?: () => void;
 }) {
-  const router = useRouter();
   const { lang } = useCountry();
   const t = DICT[lang];
   const closeLabel = { en: "Close", es: "Cerrar", uk: "Закрити", ru: "Закрыть" }[lang];
@@ -32,7 +30,11 @@ export function WelcomeScreen({
     return from && from.startsWith("/") ? from : "/";
   };
 
-  const done = onComplete ?? (() => router.push(destination()));
+  /* A full load, not router.push: the footer and <html lang> are rendered by
+     the root layout, which a client-side navigation keeps as it was – after
+     a country change the footer stayed in the old language. The overlay
+     (RegionGate) refreshes instead, which re-renders the layout too. */
+  const done = onComplete ?? (() => window.location.assign(destination()));
 
   return (
     <div className="relative min-h-[100svh] bg-white lg:grid lg:grid-cols-[1.05fr_1fr]">

@@ -15,7 +15,7 @@ export async function SiteFooter() {
   const t = DICT[lang].footer;
   const region =
     country.code === "es"
-      ? tr(lang, "Verifactu-ready for 2027", "Preparado para Verifactu 2027", "Готовність до Verifactu 2027", "Готовность к Verifactu 2027")
+      ? tr(lang, "Ready for Verifactu", "Preparado para Verifactu", "Готовність до Verifactu", "Готовность к Verifactu")
       : tr(lang, "Connected payments across Europe", "Pagos conectados en toda Europa", "Зв’язані платежі по всій Європі", "Связанные платежи по всей Европе");
   const l = tr(
     lang,

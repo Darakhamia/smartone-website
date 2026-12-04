@@ -16,23 +16,23 @@ export default async function SpainPage() {
     lang,
     {
       eyebrow: "Spain · Verifactu",
-      title: "Ready for Verifactu 2027.",
-      description: "SmartOne is Verifactu-ready for Spain's 2027 deadline – a fiscal device with card payments in one box. Talk to us and be ready ahead of time.",
+      title: "Ready for Verifactu.",
+      description: "SmartOne is ready for Verifactu – a fiscal device with card payments in one box. Talk to us.",
     },
     {
       eyebrow: "España · Verifactu",
-      title: "Preparado para Verifactu 2027.",
-      description: "SmartOne está preparado para el plazo de Verifactu 2027 en España: un dispositivo fiscal con pagos con tarjeta en una sola caja. Habla con nosotros y adelántate.",
+      title: "Preparado para Verifactu.",
+      description: "SmartOne está preparado para Verifactu: un dispositivo fiscal con pagos con tarjeta en una sola caja. Habla con nosotros.",
     },
     {
       eyebrow: "Іспанія · Verifactu",
-      title: "Готовий до Verifactu 2027.",
-      description: "SmartOne готовий до Verifactu ще до граничного терміну 2027 року в Іспанії – фіскальний пристрій і оплата карткою в одному корпусі. Зв’яжіться з нами та підготуйтеся заздалегідь.",
+      title: "Готовий до Verifactu.",
+      description: "SmartOne готовий до Verifactu – фіскальний пристрій і оплата карткою в одному корпусі. Зв’яжіться з нами.",
     },
     {
       eyebrow: "Испания · Verifactu",
-      title: "Готов к Verifactu 2027.",
-      description: "SmartOne готов к Verifactu ещё до крайнего срока 2027 года в Испании – фискальное устройство и оплата картой в одном корпусе. Свяжитесь с нами и подготовьтесь заранее.",
+      title: "Готов к Verifactu.",
+      description: "SmartOne готов к Verifactu – фискальное устройство и оплата картой в одном корпусе. Свяжитесь с нами.",
     },
   );
   return <StubPage eyebrow={c.eyebrow} title={c.title} description={c.description} />;
