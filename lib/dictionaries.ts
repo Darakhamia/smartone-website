@@ -20,6 +20,7 @@ export type Dict = {
     product: string;
     pricing: string;
     industries: string;
+    blog: string;
     about: string;
     cases: string;
     getStarted: string;
@@ -54,6 +55,7 @@ export const DICT: Record<Lang, Dict> = {
       product: "Product",
       pricing: "Pricing",
       industries: "Industries",
+      blog: "Blog",
       about: "About",
       cases: "Case studies",
       getStarted: "Talk to us →",
@@ -87,6 +89,7 @@ export const DICT: Record<Lang, Dict> = {
       product: "Producto",
       pricing: "Precios",
       industries: "Sectores",
+      blog: "Blog",
       about: "Nosotros",
       cases: "Casos de éxito",
       getStarted: "Habla con nosotros →",
@@ -120,6 +123,7 @@ export const DICT: Record<Lang, Dict> = {
       product: "Продукт",
       pricing: "Ціни",
       industries: "Галузі",
+      blog: "Блог",
       about: "Про нас",
       cases: "Кейси",
       getStarted: "Зв’яжіться з нами →",
@@ -152,6 +156,7 @@ export const DICT: Record<Lang, Dict> = {
       product: "Продукт",
       pricing: "Цены",
       industries: "Отрасли",
+      blog: "Блог",
       about: "О нас",
       cases: "Кейсы",
       getStarted: "Свяжитесь с нами →",

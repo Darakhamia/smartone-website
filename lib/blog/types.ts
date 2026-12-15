@@ -1,0 +1,27 @@
+/* One article as scripts/blog-import.mjs writes it to lib/blog/content. */
+export type BlogSource = {
+  slug: string;
+  /** The article's own language – the text is never translated on the site. */
+  lang: "en" | "es";
+  /** The h1. */
+  title: string;
+  /** The <title>, already ending in "| SmartOne". */
+  seoTitle: string;
+  description: string;
+  ogTitle: string;
+  ogDescription: string;
+  /** The standfirst under the h1, reused on the article cards. */
+  dek: string;
+  topic: string;
+  topicName: string;
+  /** YYYY-MM-DD, as shown under the title and in the markup. */
+  datePublished: string;
+  dateModified: string;
+  readMinutes: number;
+  /** schema.org @graph without the Organization node (the site renders its own). */
+  jsonLd: Record<string, unknown>[];
+  /** Everything inside the article's <main>: breadcrumbs to related reading. */
+  html: string;
+  /** The mobile "Talk to us" bar, or "". */
+  stickyHtml: string;
+};

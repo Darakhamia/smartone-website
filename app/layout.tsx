@@ -16,6 +16,7 @@ import { getActiveLang, getSavedCountry, getSavedLang } from "@/lib/country-serv
 import { BUILD_ID } from "@/lib/build-info";
 import { SITE_URL } from "@/lib/site";
 import { OG_BASE } from "@/lib/seo";
+import { blogIsLive } from "@/lib/blog/posts";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -50,16 +51,17 @@ export default async function RootLayout({
   const lang = await getActiveLang();
   const saved = await getSavedCountry();
   const savedLang = await getSavedLang();
+  const blog = blogIsLive();
 
   return (
     <html lang={lang} className="h-full antialiased">
       <body className="flex min-h-full flex-col">
         <OrgJsonLd />
         <CountryProvider initialCode={saved.code} initialLang={savedLang}>
-          <SiteNav />
+          <SiteNav blog={blog} />
           <main className="flex-1">{children}</main>
           <HideOnWelcome>
-            <SiteFooter />
+            <SiteFooter blog={blog} />
           </HideOnWelcome>
           <LeadAttribution />
           <CookieNotice />

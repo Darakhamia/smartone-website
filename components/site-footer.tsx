@@ -9,7 +9,8 @@ import { promotesRegister } from "@/lib/countries";
 import { COMPANY, emiPartner } from "@/lib/legal";
 import { API_DOCS_URL } from "@/lib/links";
 
-export async function SiteFooter() {
+/* `blog`: whether /blog has a live article yet – worked out once in the layout. */
+export async function SiteFooter({ blog = false }: { blog?: boolean }) {
   const country = await getActiveCountry();
   const lang = await getActiveLang();
   const t = DICT[lang].footer;
@@ -32,6 +33,7 @@ export async function SiteFooter() {
       pricing: "Pricing",
       about: "About",
       industries: "Industries",
+      blog: "Blog",
       contact: "Contact",
       privacy: "Privacy Policy",
       cookies: "Cookie Policy",
@@ -51,6 +53,7 @@ export async function SiteFooter() {
       pricing: "Precios",
       about: "Nosotros",
       industries: "Sectores",
+      blog: "Blog",
       contact: "Contacto",
       privacy: "Política de privacidad",
       cookies: "Política de cookies",
@@ -70,6 +73,7 @@ export async function SiteFooter() {
       pricing: "Ціни",
       about: "Про нас",
       industries: "Галузі",
+      blog: "Блог",
       contact: "Контакти",
       privacy: "Політика конфіденційності",
       cookies: "Політика щодо файлів cookie",
@@ -89,6 +93,7 @@ export async function SiteFooter() {
       pricing: "Цены",
       about: "О нас",
       industries: "Отрасли",
+      blog: "Блог",
       contact: "Контакты",
       privacy: "Политика конфиденциальности",
       cookies: "Политика в отношении файлов cookie",
@@ -149,6 +154,7 @@ export async function SiteFooter() {
       links: [
         { href: "/about", label: l.about },
         { href: "/industries", label: l.industries },
+        ...(blog ? [{ href: "/blog", label: l.blog }] : []),
         { href: "/pricing", label: l.pricing },
         { href: "/contact", label: l.contact },
       ],

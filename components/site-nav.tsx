@@ -170,7 +170,9 @@ function MegaLink({ it, onClick }: { it: MegaItem; onClick: () => void }) {
   );
 }
 
-export function SiteNav() {
+/* `blog`: whether /blog has a live article yet (lib/blog/posts.ts) – the
+   layout works it out on the server, so the menu can't link to a 404. */
+export function SiteNav({ blog = false }: { blog?: boolean }) {
   const [open, setOpen] = useState(false);
   const [menu, setMenu] = useState(false);
   const pathname = usePathname();
@@ -234,6 +236,7 @@ export function SiteNav() {
   const rest = [
     { href: "/pricing", label: t.nav.pricing },
     { href: "/industries", label: t.nav.industries },
+    ...(blog ? [{ href: "/blog", label: t.nav.blog }] : []),
     { href: "/about", label: t.nav.about },
   ];
 

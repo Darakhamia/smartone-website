@@ -15,6 +15,7 @@ import { Proof, SHOW_PROOF } from "@/components/home/proof";
 import { FinalCta } from "@/components/home/final-cta";
 import { getActiveCountry } from "@/lib/country-server";
 import { pageMetadata } from "@/lib/page-meta-server";
+import { BlogGuides, GUIDES } from "@/components/blog/blog-guides";
 
 export async function generateMetadata(): Promise<Metadata> {
   return { ...(await pageMetadata("home")), ...pageSeo("/") };
@@ -40,6 +41,7 @@ export default async function Home() {
       <Industries />
       {malta && <GotDoubts />}
       {SHOW_PROOF && <Proof />}
+      <BlogGuides slugs={GUIDES.home} className="py-16" />
       <FinalCta />
     </>
   );

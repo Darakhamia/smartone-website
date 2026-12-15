@@ -10,6 +10,7 @@ import { getActiveCountry, getActiveLang } from "@/lib/country-server";
 import { tr } from "@/lib/dictionaries";
 import { promotesRegister } from "@/lib/countries";
 import { tariffsFor } from "@/lib/pricing";
+import { BlogGuides, GUIDES } from "@/components/blog/blog-guides";
 
 export async function generateMetadata(): Promise<Metadata> {
   return { ...(await pageMetadata("pricing")), ...pageSeo("/pricing") };
@@ -229,6 +230,9 @@ export default async function PricingPage() {
           <Faq />
         </div>
       </section>
+
+      {/* 4½ · what a card machine costs, from the blog */}
+      <BlogGuides slugs={GUIDES.pricing} className="pb-16" />
 
       {/* 5 · final CTA */}
       <section className="pb-24">

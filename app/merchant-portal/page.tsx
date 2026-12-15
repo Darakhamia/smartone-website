@@ -32,6 +32,7 @@ import { AppShot } from "@/components/product/app-shot";
 import { getActiveCountry, getActiveLang } from "@/lib/country-server";
 import { tr } from "@/lib/dictionaries";
 import { promotesRegister, type Lang } from "@/lib/countries";
+import { BlogGuides, GUIDES } from "@/components/blog/blog-guides";
 
 export async function generateMetadata(): Promise<Metadata> {
   return { ...(await pageMetadata("merchantPortal")), ...pageSeo("/merchant-portal") };
@@ -646,6 +647,8 @@ export default async function MerchantPortalPage() {
           </div>
         </div>
       </section>
+
+      <BlogGuides slugs={GUIDES.merchantPortal} className="py-16" />
 
       {/* 10 · final CTA */}
       <section className="pb-24">
