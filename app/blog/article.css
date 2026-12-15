@@ -1,0 +1,240 @@
+/* The article template from Nadya's handoff (A9, card-machine-cost), scoped to
+   .so-article so it can't leak into the site around it. Her mock page's own
+   nav, footer, fonts and dark theme are left out: the site's header, footer,
+   Inter and light theme replace them. Colours are the site's tokens. Plain
+   (unlayered) CSS on purpose: it has to beat Tailwind's preflight, which
+   resets lists, headings and tables inside the article HTML. */
+
+.so-article {
+  --bg: var(--color-bg);
+  --surface: var(--color-bg-2);
+  --line: var(--color-line);
+  --fg: var(--color-ink);
+  --muted: var(--color-ink-2);
+  --brand: var(--color-brand);
+  --brand-ink: #ffffff;
+  --brand-soft: var(--color-brand-tint);
+  --header: 64px; /* the site's sticky header (h-16) */
+  color: var(--fg);
+  font-size: 17px;
+  line-height: 1.65;
+}
+.so-article a { color: var(--brand); }
+.so-article h1,
+.so-article h2,
+.so-article h3 { margin: 0; text-wrap: balance; letter-spacing: -0.03em; font-weight: 700; line-height: 1.15; }
+.so-article p { margin: 0; }
+.so-article .wrap {
+  max-width: 1152px;
+  margin: 0 auto;
+  padding-left: max(24px, env(safe-area-inset-left, 0px));
+  padding-right: max(24px, env(safe-area-inset-right, 0px));
+}
+.so-article .muted { color: var(--muted); }
+.so-article .planned { color: inherit; }
+
+.so-article .btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  padding: 12px 22px; border-radius: 999px; font-weight: 600; font-size: 0.96rem;
+  text-decoration: none; white-space: nowrap; border: 1px solid transparent; cursor: pointer;
+}
+.so-article .btn-p { background: var(--brand); color: var(--brand-ink); }
+.so-article .btn-p:hover { background: var(--color-brand-d); }
+.so-article .btn-s { padding: 8px 16px; font-size: 0.88rem; }
+
+/* header */
+.so-article .crumbs { font-size: 0.85rem; color: var(--muted); padding-top: 20px; }
+.so-article .crumbs a { color: var(--muted); text-decoration: none; }
+.so-article .crumbs a:hover { color: var(--fg); }
+.so-article .crumbs ol { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.so-article .crumbs li + li::before { content: "›"; margin-right: 6px; color: var(--color-ink-3); }
+.so-article header.art { padding-block: 28px 8px; max-width: 780px; }
+.so-article .eyebrow { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; color: var(--brand); }
+.so-article header.art h1 { font-size: clamp(2.1rem, 5vw, 3.3rem); margin-top: 12px; }
+.so-article .dek { font-size: 1.2rem; color: var(--muted); margin-top: 16px; max-width: 62ch; }
+.so-article .meta { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 20px; font-size: 0.88rem; color: var(--muted); }
+.so-article .meta b { color: var(--fg); font-weight: 600; }
+
+/* layout */
+.so-article .grid { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 64px; padding-block: 28px 64px; }
+@media (max-width: 980px) {
+  .so-article .grid { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .so-article .rail { display: none; }
+}
+.so-article article { min-width: 0; max-width: 720px; }
+.so-article article > * + * { margin-top: 22px; }
+.so-article article h2 { font-size: clamp(1.5rem, 3vw, 1.95rem); margin-top: 56px; }
+.so-article article h3 { font-size: 1.15rem; margin-top: 32px; }
+.so-article [id] { scroll-margin-top: calc(var(--header) + 24px); }
+.so-article article p,
+.so-article article li { max-width: 68ch; }
+.so-article article ul,
+.so-article article ol { padding-left: 1.2em; list-style: disc; }
+.so-article article ol { list-style: decimal; }
+.so-article article li + li { margin-top: 8px; }
+.so-article strong,
+.so-article b { font-weight: 700; }
+
+/* summary */
+.so-article .summary { background: var(--brand-soft); border-radius: 20px; padding: 26px 28px; margin-top: 0; }
+.so-article .summary .eyebrow { display: block; margin-bottom: 10px; }
+.so-article .summary p.answer { font-size: 1.12rem; line-height: 1.6; }
+.so-article .summary ul { margin: 18px 0 0; padding: 0; list-style: none; display: grid; gap: 10px; }
+.so-article .summary li { padding-left: 28px; position: relative; font-size: 0.98rem; margin-top: 0; }
+.so-article .summary li::before {
+  content: ""; position: absolute; left: 4px; top: 0.55em; width: 12px; height: 7px;
+  border-left: 2.5px solid var(--brand); border-bottom: 2.5px solid var(--brand); transform: rotate(-45deg);
+}
+
+/* table */
+.so-article .tbl { overflow-x: auto; border: 1px solid var(--line); border-radius: 16px; }
+.so-article table { border-collapse: collapse; width: 100%; font-size: 0.95rem; min-width: 560px; }
+.so-article th,
+.so-article td { text-align: left; vertical-align: top; padding: 14px 16px; border-bottom: 1px solid var(--line); }
+.so-article thead th { background: var(--surface); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); font-weight: 600; }
+.so-article tbody tr:last-child td { border-bottom: 0; }
+.so-article td:first-child { font-weight: 600; white-space: nowrap; }
+.so-article caption { caption-side: bottom; text-align: left; font-size: 0.82rem; color: var(--muted); padding: 10px 16px; }
+
+.so-article .formula { font-size: 1.05rem; background: var(--surface); border-radius: 14px; padding: 18px 20px; font-weight: 500; }
+.so-article .formula b { color: var(--brand); }
+
+/* example + calculator */
+.so-article .example { border: 1px solid var(--line); border-radius: 20px; padding: 24px 26px; }
+.so-article .tag {
+  display: inline-block; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--muted); border: 1px solid var(--line); border-radius: 6px; padding: 3px 8px;
+}
+.so-article .rows { display: grid; gap: 8px; margin-top: 16px; }
+.so-article .row { display: flex; justify-content: space-between; gap: 16px; border-bottom: 1px dashed var(--line); padding-bottom: 8px; }
+.so-article .row.total { border: 0; font-weight: 700; font-size: 1.1rem; padding-top: 4px; }
+.so-article .row span:last-child { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.so-article .calc { background: var(--surface); border-radius: 20px; padding: 24px 26px; }
+.so-article .calc h3 { margin: 0 0 4px; }
+.so-article .fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px; margin-top: 18px; }
+.so-article .fields label { display: grid; gap: 6px; font-size: 0.82rem; font-weight: 600; color: var(--muted); }
+.so-article .fields input {
+  font: inherit; font-size: 1rem; color: var(--fg); background: var(--bg);
+  border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; width: 100%; min-width: 0;
+}
+.so-article .fields input:focus { outline: 2px solid var(--brand); outline-offset: 1px; }
+.so-article .out { display: flex; flex-wrap: wrap; gap: 12px 28px; align-items: baseline; margin-top: 20px; padding-top: 18px; border-top: 1px solid var(--line); }
+.so-article .out .big { font-size: 2rem; font-weight: 800; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
+.so-article .out small { color: var(--muted); font-size: 0.88rem; }
+
+.so-article .check { list-style: none !important; padding: 0 !important; }
+.so-article .check li { padding-left: 34px; position: relative; }
+.so-article .check li::before {
+  content: ""; position: absolute; left: 0; top: 0.2em; width: 20px; height: 20px;
+  border: 2px solid var(--color-line-2); border-radius: 6px;
+}
+
+/* inline call to action */
+.so-article .icta {
+  display: flex; flex-wrap: wrap; gap: 14px 24px; align-items: center; justify-content: space-between;
+  border-left: 4px solid var(--brand); background: var(--surface); border-radius: 0 16px 16px 0; padding: 18px 22px;
+}
+.so-article .icta p { font-weight: 600; max-width: 44ch; }
+
+.so-article .countries { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+.so-article .countries a { display: block; border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; text-decoration: none; color: var(--fg); }
+.so-article .countries a:hover { border-color: var(--brand); }
+.so-article .countries b { display: block; font-weight: 700; }
+.so-article .countries b::after { content: " →"; color: var(--brand); }
+.so-article .countries span { font-size: 0.82rem; color: var(--muted); }
+.so-article .rlink { display: block; text-align: center; margin-top: 10px; font-size: 0.88rem; font-weight: 600; text-decoration: none; }
+
+/* FAQ */
+.so-article details { border-bottom: 1px solid var(--line); padding-block: 16px; }
+.so-article details:first-of-type { border-top: 1px solid var(--line); }
+.so-article summary { cursor: pointer; font-weight: 600; font-size: 1.05rem; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+.so-article summary::-webkit-details-marker { display: none; }
+.so-article summary::after { content: "+"; color: var(--brand); font-weight: 700; }
+.so-article details[open] summary::after { content: "–"; }
+.so-article details p { margin-top: 10px; color: var(--muted); }
+
+.so-article .sources { font-size: 0.88rem; color: var(--muted); }
+.so-article .sources li + li { margin-top: 4px; }
+
+/* closing call to action */
+.so-article .cta {
+  margin-top: 56px; background: var(--brand); color: var(--brand-ink); border-radius: 24px; padding: 32px;
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 24px; align-items: center; overflow: hidden;
+}
+.so-article .cta h2 { margin: 0; font-size: clamp(1.5rem, 3vw, 2rem); color: var(--brand-ink); }
+.so-article .cta p { margin-top: 10px; opacity: 0.9; max-width: 46ch; }
+.so-article .cta .btn { background: var(--brand-ink); color: var(--brand); margin-top: 20px; }
+.so-article .cta .btn:hover { background: var(--color-brand-tint); }
+/* the model photos are 900×900 with the device in the middle third */
+.so-article .cta img { width: 110px; height: 300px; object-fit: cover; margin-bottom: -70px; transform: rotate(-4deg); }
+@media (max-width: 560px) {
+  .so-article .cta { grid-template-columns: 1fr; }
+  .so-article .cta img { display: none; }
+}
+
+/* the copyable templates and the stat tiles */
+.so-article .tpl { border: 1px solid var(--line); border-radius: 20px; padding: 24px 26px; position: relative; }
+.so-article .tpl .head { display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; align-items: center; }
+.so-article .tpl pre {
+  white-space: pre-wrap; font: inherit; font-size: 1rem; line-height: 1.65; margin: 16px 0 0;
+  background: var(--surface); border-radius: 14px; padding: 18px 20px;
+}
+.so-article .copy {
+  font: inherit; font-size: 0.85rem; font-weight: 600; border: 1px solid var(--line); background: var(--bg);
+  color: var(--fg); border-radius: 999px; padding: 6px 14px; cursor: pointer;
+}
+.so-article .copy:hover { border-color: var(--brand); }
+.so-article .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+.so-article .stat { background: var(--surface); border-radius: 16px; padding: 18px; }
+.so-article .stat b { display: block; font-size: 2rem; font-weight: 800; letter-spacing: -0.03em; line-height: 1.1; }
+.so-article .stat span { display: block; font-size: 0.9rem; color: var(--muted); margin-top: 6px; }
+.so-article .srcline { font-size: 0.82rem; color: var(--muted); }
+.so-article ol.steps { counter-reset: s; list-style: none !important; padding: 0 !important; }
+.so-article ol.steps > li { counter-increment: s; padding-left: 46px; position: relative; }
+.so-article ol.steps > li::before {
+  content: counter(s); position: absolute; left: 0; top: 0; width: 30px; height: 30px; border-radius: 50%;
+  background: var(--brand-soft); color: var(--brand); font-weight: 800; display: grid; place-items: center; font-size: 0.9rem;
+}
+.so-article ol.steps > li + li { margin-top: 18px; }
+
+/* side rail */
+.so-article .rail { position: relative; }
+.so-article .rail-in { position: sticky; top: calc(var(--header) + 24px); display: grid; gap: 20px; }
+.so-article .toc { font-size: 0.9rem; }
+.so-article .toc b { display: block; font-size: 0.75rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); margin-bottom: 10px; }
+.so-article .toc ol { list-style: none; margin: 0; padding: 0; border-left: 2px solid var(--line); }
+.so-article .toc a { display: block; padding: 6px 0 6px 14px; margin-left: -2px; border-left: 2px solid transparent; color: var(--muted); text-decoration: none; }
+.so-article .toc a:hover { color: var(--fg); }
+.so-article .toc a.on { color: var(--fg); border-left-color: var(--brand); font-weight: 600; }
+.so-article .rcta { background: var(--surface); border-radius: 18px; padding: 20px; font-size: 0.92rem; }
+.so-article .rcta strong { display: block; font-size: 1.05rem; margin-bottom: 6px; }
+.so-article .rcta .btn { margin-top: 14px; width: 100%; }
+
+.so-article .related { border-top: 1px solid var(--line); padding-block: 48px; }
+.so-article .related h2 { font-size: 1.4rem; }
+.so-article .rel { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 16px; margin-top: 20px; }
+.so-article .rel a { display: block; border: 1px solid var(--line); border-radius: 16px; padding: 20px; text-decoration: none; color: var(--fg); }
+.so-article .rel a:hover { border-color: var(--brand); }
+.so-article .rel a small { color: var(--brand); font-weight: 700; font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; }
+.so-article .rel a span { display: block; font-weight: 600; margin-top: 8px; line-height: 1.35; }
+
+/* mobile "Talk to us" bar */
+.so-article .mcta { display: none; }
+@media (max-width: 700px) {
+  .so-article .mcta {
+    display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 30;
+    justify-content: space-between; align-items: center; gap: 12px;
+    background: var(--bg); border-top: 1px solid var(--line);
+    padding: 10px max(16px, env(safe-area-inset-right, 0px)) calc(10px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px));
+    font-size: 0.88rem; font-weight: 600;
+  }
+  .so-article { padding-bottom: 70px; }
+}
+
+@media (max-width: 560px) {
+  .so-article { font-size: 16px; }
+  .so-article .example,
+  .so-article .calc,
+  .so-article .summary { padding: 20px 18px; }
+  .so-article .row { font-size: 0.9rem; }
+}

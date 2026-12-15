@@ -44,7 +44,12 @@ export function RegionGate() {
     setShow(false);
   }, [enter]);
 
-  const open = show && !fromMarketPage && pathname !== "/welcome";
+  /* Nor does it cover the blog: an article is the same for every country
+     (its prices link to each country's page), and its readers mostly come
+     from a post or a search to read that one article. Moving on to the rest
+     of the site asks as usual. */
+  const onBlog = pathname === "/blog" || pathname.startsWith("/blog/");
+  const open = show && !fromMarketPage && !onBlog && pathname !== "/welcome";
 
   useEffect(() => {
     if (!open) return;

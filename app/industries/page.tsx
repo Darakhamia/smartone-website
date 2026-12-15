@@ -24,6 +24,7 @@ import { tr } from "@/lib/dictionaries";
 import { currencyWord, promotesRegister, terminalModel, TERMINAL_MODELS, type Lang } from "@/lib/countries";
 import { industryPagesFor, INDUSTRY_SHARED } from "@/lib/industries";
 import { MaltaIndustriesIndex } from "@/components/industries/malta-index";
+import { BlogGuides, GUIDES } from "@/components/blog/blog-guides";
 
 /* Malta gets its own index (components/industries/malta-index.tsx) linking
    to the industry pages, with its title and description from
@@ -518,6 +519,8 @@ export default async function IndustriesPage() {
           </div>
         </section>
       )}
+
+      <BlogGuides slugs={GUIDES.industries} className="pb-16" />
 
       {/* final CTA */}
       <section className="pb-24">

@@ -35,7 +35,9 @@ export function OrgJsonLd() {
        footer, so the structured data can't contradict the published notice. */
     legalName: COMPANY.name,
     url: SITE_URL,
-    logo: `${SITE_URL}/icon.svg`,
+    /* Google wants the organisation logo as a raster image at a permanent URL
+       (an SVG isn't used): the wordmark on white, 1200×300 – public/logo.png. */
+    logo: `${SITE_URL}/logo.png`,
     description:
       "Payment devices for European small businesses: card terminal, fiscal cash register and receipt printer in one box, with a Merchant Portal included.",
     address: {

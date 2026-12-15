@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/site";
 import { INDUSTRIES } from "@/lib/industries";
+import { liveTopics, livePosts } from "@/lib/blog/posts";
 
 /* Substantive, indexable routes. The /welcome and /login utility pages are
    left out on purpose (they're also disallowed in robots + noindex), and so is
@@ -33,12 +34,45 @@ const PAGES = [
 
 const LEGAL = new Set(["/imprint", "/privacy", "/cookies"]);
 
+/* Built on each request rather than once at build time, so a blog article
+   dated ahead (lib/blog/posts.ts) is in the sitemap from the minute it goes
+   out – and not a minute before. */
+export const dynamic = "force-dynamic";
+
+/* The blog: /blog, each topic with a live article, and each live article with
+   its own dateModified as lastmod (what the article shows), so a search engine
+   is told about a change only when the article says it changed. Held articles
+   and those dated later are not listed. */
+function blogEntries(): MetadataRoute.Sitemap {
+  const posts = livePosts();
+  if (!posts.length) return [];
+  const newest = (list: typeof posts) => new Date(list.map((p) => p.dateModified).sort().at(-1)!);
+  return [
+    { url: `${SITE_URL}/blog`, lastModified: newest(posts), changeFrequency: "weekly", priority: 0.7 },
+    ...liveTopics().map((t) => ({
+      url: `${SITE_URL}/blog/topic/${t.slug}`,
+      lastModified: newest(posts.filter((p) => p.topic === t.slug)),
+      changeFrequency: "weekly" as const,
+      priority: 0.5,
+    })),
+    ...posts.map((p) => ({
+      url: `${SITE_URL}/blog/${p.slug}`,
+      lastModified: new Date(p.dateModified),
+      changeFrequency: "monthly" as const,
+      priority: 0.6,
+    })),
+  ];
+}
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date();
-  return PAGES.map((path) => ({
-    url: `${SITE_URL}${path || "/"}`,
-    lastModified,
-    changeFrequency: LEGAL.has(path) ? "yearly" : "monthly",
-    priority: path === "" ? 1 : LEGAL.has(path) ? 0.3 : 0.7,
-  }));
+  return [
+    ...PAGES.map((path) => ({
+      url: `${SITE_URL}${path || "/"}`,
+      lastModified,
+      changeFrequency: LEGAL.has(path) ? ("yearly" as const) : ("monthly" as const),
+      priority: path === "" ? 1 : LEGAL.has(path) ? 0.3 : 0.7,
+    })),
+    ...blogEntries(),
+  ];
 }

@@ -17,6 +17,7 @@ import {
 } from "@/components/malta/shared";
 import { ORG_ID } from "@/components/seo/jsonld";
 import { SITE_URL } from "@/lib/site";
+import { BlogGuides, GUIDES } from "@/components/blog/blog-guides";
 
 /* /malta/compare – the comparison page for brand searches (Nadia's prototype
    v13 of 12.11.2026, approved by Alex 16.11). Copy is the prototype's, word for
@@ -543,6 +544,8 @@ export default function MaltaCompare() {
           </p>
         </div>
       </section>
+
+      <BlogGuides slugs={GUIDES.maltaCompare} className="py-16" />
 
       {/* final */}
       <section id="final" className="pt-2 pb-16">

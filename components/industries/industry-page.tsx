@@ -4,6 +4,7 @@ import { Check } from "lucide-react";
 import { Reveal } from "@/components/reveal";
 import { TalkToUs } from "@/components/lead/talk-to-us";
 import { INDUSTRIES, INDUSTRY_SHARED as S, industryFaq, type Industry } from "@/lib/industries";
+import { BlogGuides, GUIDES } from "@/components/blog/blog-guides";
 
 /* One Malta industry page (/industries/<slug>). Layout per Nadya's prototype
    of 12.11.2026; every word comes from lib/industries.ts. */
@@ -149,6 +150,9 @@ export function IndustryPage({ ind }: { ind: Industry }) {
           </p>
         </div>
       </section>
+
+      {/* 7½ · the blog's guides for this trade, once they are out */}
+      <BlogGuides slugs={GUIDES.industry[ind.slug] ?? []} className="pt-20" />
 
       {/* 8 · final */}
       <section className="py-20">

@@ -4,6 +4,7 @@ import { Reveal } from "@/components/reveal";
 import { TalkToUs } from "@/components/lead/talk-to-us";
 import { TradePhoto } from "@/components/industries/industry-page";
 import { INDUSTRIES, INDUSTRY_SHARED } from "@/lib/industries";
+import { BlogGuides, GUIDES } from "@/components/blog/blog-guides";
 
 /* /industries for Malta: a hero, eight tiles to the industry pages and a
    fallback block. Every word comes from lib/industries.ts. Other markets keep
@@ -53,6 +54,8 @@ export function MaltaIndustriesIndex() {
           </div>
         </div>
       </section>
+
+      <BlogGuides slugs={GUIDES.industries} className="pb-16" />
 
       <section className="pb-24">
         <div className="mx-auto max-w-6xl px-6">

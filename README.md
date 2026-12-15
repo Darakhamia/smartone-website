@@ -111,6 +111,30 @@ this check in a clean browser profile whenever tags in the container change:
 5. `/contact`: the form works whatever the choice.
 6. No CSP violations in the console at any step.
 
+## Blog
+
+`/blog`, `/blog/page/<n>`, `/blog/topic/<slug>` and `/blog/<slug>`. Articles
+arrive from Nadya as standalone HTML (`Landing/blog/for-david/<slug>.html`) and
+are imported, text untouched, into `lib/blog/content/`:
+
+    node scripts/blog-import.mjs <folder with the .html files>
+
+- **Publication** — `lib/blog/posts.ts`. An article goes out at midnight Malta
+  time on its own `datePublished`, so it can be deployed ahead. `HOLD` keeps
+  one out (a 404, out of lists, sitemap and links) until its line is removed —
+  E4 `verifactu-obligatorio` waits there for Mark's answer.
+- **Covers** — `public/blog/img/<slug>-1200x630.png`. The current ones are
+  stand-ins in the site's colours; drop Nadya's files in under the same names.
+- **Links from the site** — `GUIDES` in `components/blog/blog-guides.tsx`
+  (max. three a page; only live articles show). Menu and footer get "Blog" once
+  the first article is out.
+- **Local check** — `SO_BLOG_NOW=2026-12-18T09:00:00+01:00 npm start` moves the
+  clock, `SO_BLOG_PREVIEW=1` shows held articles. Neither can be set on the
+  host.
+- **IndexNow** — key file `public/c5fc3e21bb409a55d9ee5ced770ef950.txt`. Send
+  new URLs with
+  `curl -X POST https://api.indexnow.org/indexnow -H 'Content-Type: application/json' -d '{"host":"smartoneglobal.com","key":"c5fc3e21bb409a55d9ee5ced770ef950","urlList":["https://smartoneglobal.com/blog/<slug>"]}'`.
+
 ## Structure
 
 - `app/page.tsx` — homepage, composed of section blocks in `components/home/`
