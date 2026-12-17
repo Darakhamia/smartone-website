@@ -1,0 +1,135 @@
+{
+  "slug": "salon-cancellation-policy",
+  "lang": "es",
+  "title": "Plantilla de política de cancelación para salones: qué escribir para que los clientes la cumplan",
+  "seoTitle": "Plantilla de política de cancelación para salones | SmartOne",
+  "description": "Política de cancelación para salones lista para copiar: plazo de aviso, cargo por cancelar tarde o no venir, señal, recordatorios y cómo lograr que la acepten.",
+  "ogTitle": "Plantilla de política de cancelación para salones: qué escribir para que los clientes la cumplan",
+  "ogDescription": "Política de cancelación para salones lista para copiar: plazo de aviso, cargo por cancelar tarde o no venir, señal, recordatorios y cómo lograr que la acepten.",
+  "dek": "Una política de tres líneas, una versión más larga para tu página de reservas y un mensaje de recordatorio, además de cómo ponerla en marcha sin perder a tus clientes habituales.",
+  "topic": "industry-guides",
+  "topicName": "Guías por sector",
+  "datePublished": "2026-12-17",
+  "dateModified": "2026-12-17",
+  "readMinutes": 7,
+  "jsonLd": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://smartoneglobal.com/blog/salon-cancellation-policy#article",
+      "headline": "Plantilla de política de cancelación para salones: qué escribir para que los clientes la cumplan",
+      "description": "Política de cancelación para salones lista para copiar: plazo de aviso, cargo por cancelar tarde o no venir, señal, recordatorios y cómo lograr que la acepten.",
+      "image": [
+        "https://smartoneglobal.com/blog/img/salon-cancellation-policy-1200x630.png"
+      ],
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "inLanguage": "es",
+      "author": {
+        "@type": "Organization",
+        "name": "SmartOne",
+        "url": "https://smartoneglobal.com"
+      },
+      "publisher": {
+        "@id": "https://smartoneglobal.com/#organization"
+      },
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://smartoneglobal.com/blog#blog",
+        "name": "SmartOne Blog",
+        "url": "https://smartoneglobal.com/blog"
+      },
+      "articleSection": "Guías por sector",
+      "keywords": [
+        "plantilla política de cancelación peluquería",
+        "clientes que no se presentan a la cita",
+        "cobrar señal peluquería",
+        "política de cancelación salón de belleza"
+      ],
+      "mainEntityOfPage": "https://smartoneglobal.com/blog/salon-cancellation-policy",
+      "about": [
+        "política de cancelación de un salón",
+        "política de ausencias sin aviso",
+        "señal al reservar cita"
+      ],
+      "citation": [
+        "https://www.fresha.com/blog/cancellations-cost-study",
+        "https://departmentofinformation.gov.mt/gov-notice/GovNotices250110"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://smartoneglobal.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://smartoneglobal.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Guías por sector",
+          "item": "https://smartoneglobal.com/blog/topic/industry-guides"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Plantilla de política de cancelación para salones: qué escribir para que los clientes la cumplan"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Con cuánta antelación debe pedir aviso un salón?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "24 horas es un plazo fácil de recordar para los clientes y te da un día para volver a llenar el hueco. Para servicios largos, como tinte o extensiones, 48 horas te dan más tiempo para encontrar a otro cliente."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo fijo el cargo por cancelación tardía?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fíjalo tú y exprésalo como un porcentaje del precio del servicio, para que vaya en proporción al servicio. Después usa la misma cifra en todas partes: al reservar, en la confirmación, en el recordatorio y en el cartel del mostrador."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Debo pedir señal en todas las reservas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. La señal funciona mejor en servicios largos o caros, con clientes nuevos y en las franjas de más demanda. Pedir señal para un simple corte de puntas añade fricción a cambio de muy poca protección."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Y si un cliente cancela tarde porque está enfermo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Decídelo de antemano y ponlo por escrito, para que todos los clientes escuchen la misma respuesta. Una opción es perdonar el cargo una vez al año por enfermedad o por una urgencia."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Necesito una política si la mayoría de mis clientes son habituales?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Los clientes habituales también cancelan, y una norma escrita te ahorra decidir caso por caso. Con los habituales, un recordatorio el día anterior a menudo consigue más que cualquier cargo."
+          }
+        }
+      ]
+    }
+  ],
+  "html": "<div class=\"wrap\">\n  <nav class=\"crumbs\" aria-label=\"Ruta de navegación\"><ol><li><a href=\"/\">Inicio</a></li><li><a href=\"/blog\">Blog</a></li><li><a href=\"/blog/topic/industry-guides\">Guías por sector</a></li></ol></nav>\n\n  <header class=\"art\">\n    <span class=\"eyebrow\">Guías por sector</span>\n    <h1>Plantilla de política de cancelación para salones: qué escribir para que los clientes la cumplan</h1>\n    <p class=\"dek\">Una política de tres líneas, una versión más larga para tu página de reservas y un mensaje de recordatorio, además de cómo ponerla en marcha sin perder a tus clientes habituales.</p>\n    <div class=\"meta\"><span>Por <b>el equipo de SmartOne</b></span><span>Revisado por <b>Alex Tkach, director de producto</b></span><span>Actualizado el <time datetime=\"2026-12-17\">17 de diciembre de 2026</time></span><span>7 min de lectura</span></div>\n\n  </header>\n</div>\n\n<div class=\"wrap grid\">\n<article>\n  <section class=\"summary\" aria-labelledby=\"sum\">\n    <span class=\"eyebrow\" id=\"sum\">Respuesta rápida</span>\n    <p class=\"answer\">La política de cancelación de un salón funciona cuando cabe en tres líneas: cancelar o cambiar la cita gratis hasta 24 horas antes, un cargo que fijas tú para las cancelaciones tardías y las ausencias sin aviso, y señal solo para los servicios largos. Explícala cuando el cliente reserve y repítela en el recordatorio del día anterior. Es mucho más probable que el cliente acepte una norma que escuchó al reservar.</p>\n    <ul>\n      <li>Fija tú el cargo, como un porcentaje del precio del servicio.</li>\n      <li>Envía el recordatorio el día anterior, con una hora límite para responder.</li>\n      <li>Decide de antemano qué haces en caso de enfermedad y con los clientes habituales.</li>\n    </ul>\n  </section>\n\n\n  <h2 id=\"cost\">¿Cuánto le cuestan de verdad a un salón los clientes que no se presentan?</h2>\n  <p>Una cita perdida cuesta más que el hueco en sí: la hora que pagas al estilista, el tinte que ya habías preparado y el cliente al que dijiste que no porque la agenda parecía llena. Una encuesta a más de 200 negocios de belleza y bienestar y a 500 de sus clientes le puso cifras.</p>\n  <div class=\"stats\">\n    <div class=\"stat\"><b>~7&nbsp;%</b><span>de los ingresos mensuales se pierde por cancelaciones tardías y ausencias sin aviso en peluquería y estética, según la estimación de los dueños</span></div>\n    <div class=\"stat\"><b>44&nbsp;%</b><span>de los negocios las sufre al menos una vez por semana; solo el 8&nbsp;% nunca</span></div>\n    <div class=\"stat\"><b>62&nbsp;%</b><span>de los clientes que cancelan avisan con menos de 24 horas de antelación</span></div>\n    <div class=\"stat\"><b>29&nbsp;%</b><span>de los clientes nunca había pensado en cómo afecta al salón que cancelen</span></div>\n  </div>\n  <p class=\"srcline\">Fuente: Fresha, encuesta a más de 200 negocios de belleza y bienestar y 500 clientes, Reino Unido, diciembre de 2025.</p>\n  <p>La última cifra es la más importante. Casi un tercio de los clientes simplemente nunca lo había pensado, y eso es fácil de cambiar con una política clara, explicada en el momento adecuado. Los motivos que dan los clientes apuntan en la misma dirección: la enfermedad encabeza la lista (47&nbsp;%), seguida de los cambios en el trabajo (38&nbsp;%), los cambios de planes (25&nbsp;%) y olvidar la cita (22&nbsp;%). Un recordatorio resuelve los olvidos; una norma escrita para los casos de enfermedad se encarga del resto.</p>\n\n\n  <h2 id=\"include\">¿Qué debe incluir la política de cancelación de un salón?</h2>\n  <p>Cinco líneas cubren casi todos los casos. Si te dejas una, normalmente será justo esa la que un cliente te discuta.</p>\n  <div class=\"tbl\"><table>\n    <thead><tr><th>Punto</th><th>Ejemplo de redacción</th><th>Por qué importa</th></tr></thead>\n    <tbody>\n      <tr><td>Plazo de aviso</td><td>Cancelar o cambiar la cita gratis hasta 24 horas antes.</td><td>Un solo plazo claro, fácil de recordar para los clientes.</td></tr>\n      <tr><td>Cancelación tardía</td><td>Con menos de 24 horas: un cargo que fijas tú.</td><td>Cubre el hueco que rara vez puedes volver a llenar con tan poco margen.</td></tr>\n      <tr><td>Ausencia sin aviso</td><td>No presentarse sin avisar: un cargo que fijas tú.</td><td>El caso más caro: pierdes el hueco y nadie te ha avisado.</td></tr>\n      <tr><td>Retrasos</td><td>Más de 15 minutos de retraso: puede que acortemos el servicio o lo pasemos a otra hora.</td><td>Protege la cita del siguiente cliente.</td></tr>\n      <tr><td>Señal</td><td>Servicios de más de 90 minutos: una señal al reservar, que se descuenta del importe final.</td><td>Solo donde un hueco haría daño de verdad.</td></tr>\n    </tbody>\n    <caption>Redacción ilustrativa. Pon tus propios plazos y cargos.</caption>\n  </table></div>\n\n  <h2 id=\"template\">Plantilla de política de cancelación para salones</h2>\n  <p>Usa la versión corta en la confirmación de la reserva, en la tarjeta de cita y en el cartel del mostrador. Usa la larga en tu página de reservas y en tu web.</p>\n  <div class=\"tpl\">\n    <div class=\"head\"><span class=\"tag\">Ejemplo ilustrativo · versión corta</span><button class=\"copy\" type=\"button\" data-for=\"t1\">Copiar texto</button></div>\n<pre id=\"t1\">Cancela o cambia tu cita gratis hasta 24 horas antes.\nMás tarde, o si no te presentas: [importe del cargo].</pre>\n  </div>\n  <div class=\"tpl\">\n    <div class=\"head\"><span class=\"tag\">Ejemplo ilustrativo · versión completa</span><button class=\"copy\" type=\"button\" data-for=\"t2\">Copiar texto</button></div>\n<pre id=\"t2\">Nuestra política de cancelación\n\nReservamos la hora de tu cita solo para ti. Si no puedes venir, por favor, avísanos con al menos 24 horas de antelación para que podamos ofrecer ese hueco a otra persona.\n\n• Cancelar o cambiar la cita hasta 24 horas antes: gratis.\n• Cancelar con menos de 24 horas de antelación: [importe del cargo].\n• No presentarte sin avisar: [importe del cargo].\n• Llegar más de 15 minutos tarde: puede que tengamos que acortar tu servicio o pasarlo a otra hora.\n• El tinte, las extensiones y otros servicios de más de 90 minutos requieren una señal al reservar. Se descuenta del importe final.\n\n¿Te encuentras mal o has tenido una urgencia? Llámanos. Una vez al año, no te cobramos el cargo.\n\nGracias por ayudarnos a mantener unos precios justos para todos.</pre>\n  </div>\n\n\n  <h2 id=\"notice\">¿Con cuánta antelación pedir que avisen y cómo fijar el cargo?</h2>\n  <p><strong>24 horas</strong> es un plazo fácil de recordar para los clientes y te deja un día para volver a llenar el hueco. Plantéate <strong>48 horas</strong> solo para los servicios largos, en los que un hueco de última hora es casi imposible de cubrir.</p>\n  <p>Fija tú el cargo y exprésalo como un porcentaje del precio del servicio, no como una cantidad fija, para que vaya en proporción al servicio. También puedes empezar de forma más suave: un aviso la primera vez y el cargo a partir de la segunda.</p>\n\n  <h2 id=\"deposits\">¿Cuándo debería un salón pedir señal?</h2>\n  <p>La señal protege las citas que más duelen cuando se quedan vacías. Pídela en:</p>\n  <ul>\n    <li>servicios largos o caros, como tinte, extensiones o tratamientos de más de 90 minutos;</li>\n    <li>clientes nuevos que reservan un servicio largo por primera vez;</li>\n    <li>franjas de más demanda, como los sábados y las semanas previas a las fiestas;</li>\n    <li>clientes que ya han faltado alguna vez a una cita.</li>\n  </ul>\n  <p>No la pidas en servicios rápidos ni a los clientes habituales que siempre vienen. Ahí, el paso extra te cuesta más que algún hueco ocasional. Descuenta siempre la señal del importe final.</p>\n\n  <h2 id=\"read\">¿Cómo conseguir que los clientes lean de verdad la política?</h2>\n  <p>La mayoría de los clientes no lee la letra pequeña. Ponles la norma delante cuatro veces, siempre con las mismas tres líneas:</p>\n  <ol class=\"steps\">\n    <li><strong>Al reservar.</strong> Dila en voz alta por teléfono o muéstrala antes de que el cliente confirme online. Los clientes la aceptan mucho mejor al reservar que a la hora de pagar.</li>\n    <li><strong>En la confirmación.</strong> Las tres líneas, palabra por palabra, debajo de la fecha y la hora.</li>\n    <li><strong>En el recordatorio del día anterior,</strong> no el mismo día por la mañana. Pide respuesta antes de una hora concreta, para que un «no» de última hora aún te deje unas horas para volver a llenar el hueco.</li>\n    <li><strong>En el mostrador.</strong> Un cartelito junto al espejo o en la zona de pago, para que los clientes habituales lo vean en cada visita.</li>\n  </ol>\n  <div class=\"tpl\">\n    <div class=\"head\"><span class=\"tag\">Ejemplo ilustrativo · mensaje de recordatorio</span><button class=\"copy\" type=\"button\" data-for=\"t3\">Copiar texto</button></div>\n<pre id=\"t3\">¡Hola, Anna! Te esperamos mañana a las 14:30 para tinte y corte.\nResponde SÍ antes de las 12:00 de hoy para confirmar.\n¿Necesitas cambiar la cita? Contesta a este mensaje y te buscamos otra hora. Es gratis hasta las 14:30 de hoy.</pre>\n  </div>\n\n\n  <h2 id=\"broken\">¿Qué hacer cuando un cliente no cumple la política?</h2>\n  <ul class=\"check\">\n    <li><strong>Sé coherente.</strong> Una norma que se aplica a unos clientes sí y a otros no es precisamente la que la gente discute.</li>\n    <li><strong>Haz una excepción, por escrito.</strong> Perdonar el cargo una vez al año por enfermedad mantiene la buena relación, y la norma sigue en pie.</li>\n    <li><strong>Dilo con calma, una sola vez,</strong> con las mismas palabras de la política, y no insistas más.</li>\n    <li><strong>Apunta</strong> en tu herramienta de reservas quién canceló tarde y cuándo. Pide señal a partir de la segunda vez.</li>\n    <li><strong>Primero, vuelve a llenar el hueco.</strong> Ten una lista corta de clientes a los que no les importa venir con poca antelación, y una cancelación tardía aún puede convertirse en una cita reservada.</li>\n  </ul>\n\n  <div class=\"icta\">\n    <p>¿Cobras en el sillón? Mira cómo se hace con un solo dispositivo portátil.</p>\n    <a class=\"btn btn-p\" href=\"/contact\" data-talk data-track=\"cta-talk-to-us\" data-location=\"blog-mid\" data-page=\"salon-cancellation-policy\">Habla con nosotros</a>\n  </div>\n\n  <h2 id=\"smartone\">Cuando sí vienen: el cobro en el sillón</h2>\n  <p>La política de cancelación protege el hueco. Cuando el cliente sí viene, SmartOne hace que pagar sea sencillo. Es un solo dispositivo portátil, con su propia SIM y una batería que aguanta todo el turno: el cliente paga con tarjeta, con el móvil o en efectivo sin moverse de su sitio, y el ticket se imprime allí mismo. Una señal cobrada en el mostrador es un pago normal en el mismo dispositivo, y un reembolso vuelve a la tarjeta con la que se pagó. Tus reservas siguen en la agenda que ya usas. Cada pago aparece en el Portal del comercio, con la facturación, el ticket medio y cómo han pagado los clientes.</p>\n\n\n  <h3 id=\"prices\">Precios de SmartOne en tu país</h3>\n  <p>Los precios y los planes cambian de un país a otro, así que los tenemos en una página para cada país.</p>\n  <div class=\"countries\" role=\"list\">\n    <a role=\"listitem\" href=\"/pricing?country=mt&amp;lang=en\"><b>Malta</b><span>Precios en euros</span></a>\n    <a role=\"listitem\" href=\"/pricing?country=es&amp;lang=es\"><b>España</b><span>Precios en euros</span></a>\n    <a role=\"listitem\" href=\"/pricing?country=cy&amp;lang=en\"><b>Chipre</b><span>Precios en euros</span></a>\n    <a role=\"listitem\" href=\"/pricing?country=sk&amp;lang=en\"><b>Eslovaquia</b><span>Precios en euros</span></a>\n    <a role=\"listitem\" href=\"/pricing?country=uk&amp;lang=en\"><b>Reino Unido</b><span>Precios en libras</span></a>\n  </div>\n\n  <h2 id=\"faq\">Lo que preguntan los dueños de salones</h2>\n  <div>\n    <details open><summary>¿Con cuánta antelación debe pedir aviso un salón?</summary><p>24 horas es un plazo fácil de recordar para los clientes y te da un día para volver a llenar el hueco. Para servicios largos, como tinte o extensiones, 48 horas te dan más tiempo para encontrar a otro cliente.</p></details>\n    <details><summary>¿Cómo fijo el cargo por cancelación tardía?</summary><p>Fíjalo tú y exprésalo como un porcentaje del precio del servicio, para que vaya en proporción al servicio. Después usa la misma cifra en todas partes: al reservar, en la confirmación, en el recordatorio y en el cartel del mostrador.</p></details>\n    <details><summary>¿Debo pedir señal en todas las reservas?</summary><p>No. La señal funciona mejor en servicios largos o caros, con clientes nuevos y en las franjas de más demanda. Pedir señal para un simple corte de puntas añade fricción a cambio de muy poca protección.</p></details>\n    <details><summary>¿Y si un cliente cancela tarde porque está enfermo?</summary><p>Decídelo de antemano y ponlo por escrito, para que todos los clientes escuchen la misma respuesta. Una opción es perdonar el cargo una vez al año por enfermedad o por una urgencia.</p></details>\n    <details><summary>¿Necesito una política si la mayoría de mis clientes son habituales?</summary><p>Sí. Los clientes habituales también cancelan, y una norma escrita te ahorra decidir caso por caso. Con los habituales, un recordatorio el día anterior a menudo consigue más que cualquier cargo.</p></details>\n  </div>\n\n\n  <h2 id=\"sources\" style=\"font-size:1.2rem\">Fuentes</h2>\n  <ul class=\"sources\">\n    <li>Fresha, <a href=\"https://www.fresha.com/blog/cancellations-cost-study\">The hidden cost of cancellations</a>: encuesta a más de 200 negocios de belleza y bienestar y 500 clientes, Reino Unido, diciembre de 2025; publicada el 2 de febrero de 2026. Consultado el 11 de diciembre de 2026.</li>\n    <li>Malta Government Gazette No. 21,373, de 10 de enero de 2025, <a href=\"https://departmentofinformation.gov.mt/gov-notice/GovNotices250110\">Government Notice No. 46</a> (Malta Tax and Customs Administration, aprobación de un tipo de caja registradora fiscal conforme a la regla 13(1)(b) del anexo decimotercero de la VAT Act); <a href=\"https://departmentofinformation.gov.mt/media/imported/DOI/Government%20Gazette/Documents/2025/01/Government%20Gazette%20-%2010th%20January.pdf\">número completo en PDF</a>, p. 11. Consultado el 15 de diciembre de 2026.</li>\n    <li>Redacción de la política y plazos de aviso: ejemplos ilustrativos; el importe del cargo lo fijas tú.</li>\n  </ul>\n\n  <section class=\"cta\" id=\"talk\" aria-labelledby=\"ctah\">\n    <div>\n      <h2 id=\"ctah\">Cobra donde está sentado el cliente</h2>\n      <p>Cuéntanos cómo funciona tu salón: sillones, servicios, cómo pagan los clientes. Te enseñaremos el dispositivo y te enviaremos los precios para tu país.</p>\n      <a class=\"btn\" href=\"/contact\" data-talk data-track=\"cta-talk-to-us\" data-location=\"blog-end\" data-page=\"salon-cancellation-policy\">Habla con nosotros</a>\n    </div>\n    <!--device-->\n  </section>\n</article>\n\n<aside class=\"rail\" aria-label=\"En esta página\">\n  <div class=\"rail-in\">\n    <nav class=\"toc\"><b>En esta página</b><ol>\n      <li><a href=\"#cost\">Lo que cuestan las ausencias</a></li>\n      <li><a href=\"#include\">Qué incluir</a></li>\n      <li><a href=\"#template\">Plantilla</a></li>\n      <li><a href=\"#deposits\">Señal</a></li>\n      <li><a href=\"#read\">Que los clientes la lean</a></li>\n      <li><a href=\"#broken\">Si no se cumple</a></li>\n      <li><a href=\"#smartone\">Cobro en el sillón</a></li>\n      <li><a href=\"#faq\">Preguntas</a></li>\n    </ol></nav>\n    <div class=\"rcta\"><strong>Cobro en el sillón</strong>Un solo dispositivo portátil: tarjeta, móvil y efectivo, con el ticket impreso donde está sentado el cliente.<a class=\"btn btn-p\" href=\"/contact\" data-talk data-track=\"cta-talk-to-us\" data-location=\"blog-rail\" data-page=\"salon-cancellation-policy\">Habla con nosotros</a><a class=\"rlink\" href=\"#prices\">Ver precios para tu país</a></div>\n  </div>\n</aside>\n</div>\n\n<section class=\"related\"><div class=\"wrap\">\n  <h2>Sigue leyendo</h2>\n  <div class=\"rel\">\n    <a href=\"/blog/card-machine-for-hairdressers\" data-planned><small>Guías por sector</small><span>Datáfono para peluquerías y belleza a domicilio</span></a>\n    <a href=\"/blog/card-machine-for-small-business\" data-planned><small>Guía</small><span>Datáfono para pequeños negocios: qué comparar</span></a>\n    <a href=\"/blog/refund-card-payment\" data-planned><small>Pagos</small><span>Cómo devolver un pago con tarjeta</span></a>\n  </div>\n</div></section>\n",
+  "stickyHtml": "<div class=\"mcta\"><span>¿Cobrar en el sillón?</span><a class=\"btn btn-p btn-s\" href=\"/contact\" data-talk data-track=\"cta-talk-to-us\" data-location=\"blog-sticky\" data-page=\"salon-cancellation-policy\">Habla con nosotros</a></div>"
+}

@@ -1,0 +1,127 @@
+{
+  "slug": "card-machine-cost",
+  "lang": "es",
+  "title": "¿Cuánto cuesta un datáfono?",
+  "seoTitle": "¿Cuánto cuesta un datáfono? | SmartOne",
+  "description": "Lo que cuesta de verdad un datáfono: el dispositivo, la comisión de cada pago y las cuotas mensuales. Un ejemplo práctico y una calculadora para tu volumen.",
+  "ogTitle": "¿Cuánto cuesta un datáfono?",
+  "ogDescription": "Lo que cuesta de verdad un datáfono: el dispositivo, la comisión de cada pago y las cuotas mensuales.",
+  "dek": "El precio de un datáfono, explicado: el dispositivo, la comisión de cada pago y los cargos mensuales, y cómo sumarlo todo para tu propio negocio.",
+  "topic": "costs-and-fees",
+  "topicName": "Costes y comisiones",
+  "datePublished": "2026-12-17",
+  "dateModified": "2026-12-17",
+  "readMinutes": 7,
+  "jsonLd": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://smartoneglobal.com/blog/card-machine-cost#article",
+      "headline": "¿Cuánto cuesta un datáfono?",
+      "description": "Lo que cuesta de verdad un datáfono: el dispositivo, la comisión de cada pago y las cuotas mensuales.",
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "inLanguage": "es",
+      "author": {
+        "@type": "Organization",
+        "name": "SmartOne",
+        "url": "https://smartoneglobal.com"
+      },
+      "publisher": {
+        "@id": "https://smartoneglobal.com/#organization"
+      },
+      "mainEntityOfPage": "https://smartoneglobal.com/blog/card-machine-cost",
+      "citation": [
+        "https://departmentofinformation.gov.mt/gov-notice/GovNotices250110",
+        "https://departmentofinformation.gov.mt/media/imported/DOI/Government%20Gazette/Documents/2025/01/Government%20Gazette%20-%2010th%20January.pdf"
+      ],
+      "about": [
+        "coste de un datáfono",
+        "precios de datáfonos",
+        "comisiones por pago con tarjeta"
+      ],
+      "image": [
+        "https://smartoneglobal.com/blog/img/card-machine-cost-1200x630.png"
+      ],
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://smartoneglobal.com/blog#blog",
+        "name": "SmartOne Blog",
+        "url": "https://smartoneglobal.com/blog"
+      },
+      "articleSection": "Costes y comisiones",
+      "keywords": [
+        "coste de un datáfono",
+        "precio datáfono",
+        "cuánto cuesta un datáfono",
+        "comisiones datáfono"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://smartoneglobal.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://smartoneglobal.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Costes y comisiones",
+          "item": "https://smartoneglobal.com/blog/topic/costs-and-fees"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "¿Cuánto cuesta un datáfono?"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Un datáfono tiene cuota mensual?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depende de la modalidad. Los datáfonos de alquiler tienen cuota mensual; los comprados a menudo no tienen ninguna, pero la comisión de cada pago puede variar entre una modalidad y otra. Pide las dos cifras."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué los pagos pequeños salen más caros en comisiones?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La mayoría de las comisiones tienen un porcentaje y un pequeño importe fijo por pago. En un pago pequeño, la parte fija supone una proporción mayor de la venta."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Sale más barato comprar o alquilar un datáfono?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Comprarlo cuesta más el primer día y nada al mes. Alquilarlo reparte el coste, pero es por un plazo fijo. Compara el total durante el tiempo que piensas tenerlo, incluida la comisión de los pagos en cada modalidad."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué debo revisar en el contrato de un datáfono?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La duración, la penalización por cancelación, si hay un cargo mínimo mensual, las comisiones por inactividad, las comisiones por contracargo y cada cuánto pueden cambiar las comisiones."
+          }
+        }
+      ]
+    }
+  ],
+  "html": "<div class=\"wrap\">\n  <nav class=\"crumbs\" aria-label=\"Ruta de navegación\"><ol><li><a href=\"/\">Inicio</a></li><li><a href=\"/blog\">Blog</a></li><li><a href=\"/blog/topic/costs-and-fees\">Costes y comisiones</a></li></ol></nav>\n\n\n  <header class=\"art\">\n    <span class=\"eyebrow\">Costes y comisiones</span>\n    <h1>¿Cuánto cuesta un datáfono?</h1>\n    <p class=\"dek\">El precio de un datáfono, explicado: el dispositivo, la comisión de cada pago y los cargos mensuales, y cómo sumarlo todo para tu propio negocio.</p>\n    <div class=\"meta\"><span>Por <b>el equipo de SmartOne</b></span><span>Revisado por <b>Alex Tkach, director de producto</b></span><span>Actualizado el <time datetime=\"2026-12-17\">17 de diciembre de 2026</time></span><span>7 min de lectura</span></div>\n\n  </header>\n</div>\n\n<div class=\"wrap grid\">\n<article>\n  <section class=\"summary\" aria-labelledby=\"sum\">\n    <span class=\"eyebrow\" id=\"sum\">Respuesta rápida</span>\n    <p class=\"answer\">Un datáfono te cuesta dinero por tres vías: el dispositivo, que compras una vez o alquilas cada mes; una comisión en cada pago con tarjeta, normalmente un porcentaje más unos céntimos; y los posibles cargos mensuales o del contrato. Si tu negocio cobra con tarjeta unos pocos miles de euros al mes, las comisiones de los pagos suelen sumar más que el propio dispositivo. Compara el total del año, no el precio de escaparate.</p>\n    <ul>\n      <li>Pide la comisión por pago tanto en la modalidad de compra como en la de alquiler.</li>\n      <li>Con un ticket medio bajo, la parte fija de la comisión pesa más.</li>\n      <li>Antes de firmar, revisa la duración del contrato, la penalización por cancelación y si hay un cargo mínimo mensual.</li>\n    </ul>\n  </section>\n\n\n  <h2 id=\"what\">Qué pagas</h2>\n  <p>Cada proveedor reparte el coste a su manera, pero siempre se reduce a los mismos cinco conceptos. Pide cada uno por escrito.</p>\n  <div class=\"tbl\"><table>\n    <thead><tr><th>Coste</th><th>Qué es</th><th>Qué preguntar</th></tr></thead>\n    <tbody>\n      <tr><td>Dispositivo</td><td>Compras el datáfono en propiedad o lo alquilas por una cuota mensual.</td><td>¿El precio es con o sin IVA? ¿Qué pasa si se estropea?</td></tr>\n      <tr><td>Comisión por pago</td><td>Un porcentaje de cada pago con tarjeta, a menudo más un pequeño importe fijo.</td><td>¿Es la misma para todos los tipos de tarjeta y para las tarjetas extranjeras?</td></tr>\n      <tr><td>Cargos mensuales</td><td>El alquiler, una suscripción al software o una cuota mínima mensual.</td><td>¿Pago algo en un mes sin ventas con tarjeta?</td></tr>\n      <tr><td>Contrato</td><td>El plazo al que te comprometes y lo que cuesta salir antes de tiempo.</td><td>¿Cuánto dura el contrato? ¿Cuál es la penalización por cancelación?</td></tr>\n      <tr><td>Extras</td><td>Rollos de papel para tickets, datos móviles, comisiones por contracargo, una impresora de tickets o una caja registradora aparte, y complementos como un seguro o un plan de protección del dispositivo, que algunos bancos añaden a la oferta.</td><td>¿Qué no está incluido en el precio que me habéis dado? ¿El seguro es opcional y qué cubre que no cubra el alquiler?</td></tr>\n    </tbody>\n    <caption>Cinco conceptos de coste para comparar entre proveedores.</caption>\n  </table></div>\n\n\n  <h2 id=\"buy-or-rent\">¿Comprar o alquilar el datáfono?</h2>\n  <p><strong>Comprarlo</strong> cuesta más el primer día y nada cada mes. Le conviene al negocio que tiene claro que va a quedarse el dispositivo durante años. <strong>Alquilarlo</strong> reparte el coste y normalmente cubre reparaciones y sustituciones, pero es por un plazo fijo.</p>\n  <p>Un detalle que conviene revisar: la comisión de cada pago puede ser distinta en cada modalidad. Antes de elegir, calcula el total de los meses que piensas tener el datáfono, con una modalidad y con la otra.</p>\n\n  <h2 id=\"fees\">Cómo se calculan las comisiones de los pagos con tarjeta</h2>\n  <p>La mayoría de los proveedores cobran un porcentaje del pago más un pequeño importe fijo por operación:</p>\n  <p class=\"formula\">Comisión por pago = <b>pago × porcentaje</b> + <b>importe fijo</b></p>\n  <p>Por esa parte fija, los pagos pequeños salen proporcionalmente más caros. En un café de 3&nbsp;€, un fijo de 0,05&nbsp;€ suma casi un 1,7&nbsp;% al porcentaje. En un corte de pelo de 60&nbsp;€ apenas se nota. Si tu ticket medio es bajo, compara a los proveedores por el importe fijo, además de por el porcentaje.</p>\n\n  <h2 id=\"example\">Ejemplo práctico: un año de pagos con tarjeta</h2>\n  <div class=\"example\">\n    <span class=\"tag\">Ejemplo ilustrativo</span>\n    <p style=\"margin-top:12px\">Una cafetería cobra 3000&nbsp;€ al mes con tarjeta, con un ticket medio de 15&nbsp;€, es decir, 200 pagos con tarjeta al mes. Su proveedor le cobra un 1,5&nbsp;% + 0,05&nbsp;€ por pago y 25&nbsp;€ al mes por el alquiler del dispositivo.</p>\n    <div class=\"rows\">\n      <div class=\"row\"><span>Porcentaje: 3000&nbsp;€ × 1,5&nbsp;%</span><span>45,00&nbsp;€ al mes</span></div>\n      <div class=\"row\"><span>Fijo: 200 pagos × 0,05&nbsp;€</span><span>10,00&nbsp;€ al mes</span></div>\n      <div class=\"row\"><span>Alquiler del dispositivo</span><span>25,00&nbsp;€ al mes</span></div>\n      <div class=\"row total\"><span>Total del año</span><span>960&nbsp;€ al año</span></div>\n    </div>\n    <p class=\"muted\" style=\"margin-top:14px;font-size:.92rem\">Aquí las comisiones de los pagos con tarjeta suman 660&nbsp;€ al año, más del doble que el alquiler. Solo el fijo de 0,05&nbsp;€ supone 120&nbsp;€ de esa cifra.</p>\n  </div>\n\n\n  <div class=\"calc\" id=\"calc\">\n    <h3>Calcúlalo para tu negocio</h3>\n    <p class=\"muted\" style=\"font-size:.92rem\">Introduce tus cifras o el presupuesto de cualquier proveedor.</p>\n    <div class=\"fields\">\n      <label>Ventas con tarjeta al mes, €<input id=\"v\" type=\"number\" inputmode=\"decimal\" value=\"3000\" min=\"0\"></label>\n      <label>Ticket medio, €<input id=\"t\" type=\"number\" inputmode=\"decimal\" value=\"15\" min=\"0.01\" step=\"0.01\"></label>\n      <label>Comisión, %<input id=\"p\" type=\"number\" inputmode=\"decimal\" value=\"1.5\" min=\"0\" step=\"0.01\"></label>\n      <label>Comisión fija, €<input id=\"f\" type=\"number\" inputmode=\"decimal\" value=\"0.05\" min=\"0\" step=\"0.01\"></label>\n      <label>Cuota mensual, €<input id=\"m\" type=\"number\" inputmode=\"decimal\" value=\"25\" min=\"0\"></label>\n    </div>\n    <div class=\"out\" aria-live=\"polite\">\n      <div><small>Al año</small><div class=\"big\" id=\"yr\">960&nbsp;€</div></div>\n      <div><small>Tasa efectiva sobre las ventas con tarjeta</small><div class=\"big\" id=\"eff\">2,67&nbsp;%</div></div>\n    </div>\n  </div>\n\n\n  <div class=\"icta\">\n    <p>¿Quieres que hagamos el cálculo con tu volumen y tu ticket medio?</p>\n    <a class=\"btn btn-p\" href=\"/contact\" data-talk data-track=\"cta-talk-to-us\" data-location=\"blog-mid\" data-page=\"card-machine-cost\">Habla con nosotros</a>\n  </div>\n\n\n  <h2 id=\"hidden\">Costes ocultos por los que preguntar antes de firmar</h2>\n  <ul class=\"check\">\n    <li>Un cargo mínimo mensual, aunque vendas poco con tarjeta.</li>\n    <li>Una comisión por inactividad en los meses sin pagos con tarjeta.</li>\n    <li>Una penalización por cancelación si te vas antes de que termine el plazo.</li>\n    <li>Comisiones por contracargo cuando un cliente reclama un pago.</li>\n    <li>Comisiones más altas para tarjetas de empresa o tarjetas extranjeras.</li>\n    <li>Una caja registradora o una impresora de tickets aparte que aún tengas que comprar.</li>\n    <li>Cada cuánto puede cambiar el proveedor sus comisiones y cómo te lo comunica.</li>\n  </ul>\n  <p>Para saber qué leer en el propio contrato, consulta <a href=\"#\" data-planned>Contrato del datáfono: cláusulas que debes leer</a>.</p>\n\n\n  <h2 id=\"smartone\">Precios de SmartOne en tu país</h2>\n  <p>Nuestros precios, planes y comisiones por pagos con tarjeta cambian de un país a otro, así que los tenemos en una página por país. Elige el tuyo para ver el precio del dispositivo, el plan mensual y la comisión de los pagos con tarjeta, y ponlos al lado de otros presupuestos.</p>\n  <div class=\"countries\" role=\"list\">\n    <a role=\"listitem\" href=\"/pricing?country=mt&amp;lang=en\"><b>Malta</b><span>Precios en euros</span></a>\n    <a role=\"listitem\" href=\"/pricing?country=es&amp;lang=es\"><b>España</b><span>Precios en euros</span></a>\n    <a role=\"listitem\" href=\"/pricing?country=cy&amp;lang=en\"><b>Chipre</b><span>Precios en euros</span></a>\n    <a role=\"listitem\" href=\"/pricing?country=sk&amp;lang=en\"><b>Eslovaquia</b><span>Precios en euros</span></a>\n    <a role=\"listitem\" href=\"/pricing?country=uk&amp;lang=en\"><b>Reino Unido</b><span>Precios en libras</span></a>\n  </div>\n  <aside class=\"local\" aria-label=\"Si tienes un negocio en Malta\" style=\"margin-top:22px;border:1px solid var(--line);border-left:4px solid var(--accent,#5b3df5);border-radius:14px;padding:18px 22px\">\n    <p style=\"margin:0\"><b>¿Tienes un negocio en Malta?</b> SmartOne está aprobado por la autoridad fiscal de Malta (MTCA) como caja registradora fiscal (Boletín Oficial de Malta, Government Gazette, de 10 de enero de 2025, anuncio 46), así que el terminal de pago, la caja registradora y el ticket fiscal van en un solo dispositivo. <a href=\"/malta/compare\">Mira lo que cuesta el primer año frente a una caja registradora y un terminal por separado</a>.</p>\n  </aside>\n  <p>En todos los países, el dispositivo es terminal de pago, caja registradora e impresora de tickets en uno, con el portal del comercio incluido.</p>\n\n\n  <h2 id=\"faq\">Preguntas frecuentes</h2>\n  <div>\n    <details open><summary>¿Un datáfono tiene cuota mensual?</summary><p>Depende de la modalidad. Los datáfonos de alquiler tienen cuota mensual; los comprados a menudo no tienen ninguna, pero la comisión de cada pago puede variar entre una modalidad y otra. Pide las dos cifras.</p></details>\n    <details><summary>¿Por qué los pagos pequeños salen más caros en comisiones?</summary><p>La mayoría de las comisiones tienen un porcentaje y un pequeño importe fijo por pago. En un pago pequeño, la parte fija supone una proporción mayor de la venta.</p></details>\n    <details><summary>¿Sale más barato comprar o alquilar un datáfono?</summary><p>Comprarlo cuesta más el primer día y nada al mes. Alquilarlo reparte el coste, pero es por un plazo fijo. Compara el total durante el tiempo que piensas tenerlo, incluida la comisión de los pagos en cada modalidad.</p></details>\n    <details><summary>¿Qué debo revisar en el contrato de un datáfono?</summary><p>La duración, la penalización por cancelación, si hay un cargo mínimo mensual, las comisiones por inactividad, las comisiones por contracargo y cada cuánto pueden cambiar las comisiones.</p></details>\n  </div>\n\n\n  <h2 id=\"sources\" style=\"font-size:1.2rem\">Fuentes</h2>\n  <ul class=\"sources\">\n    <li>Precios de SmartOne por país, smartoneglobal.com/pricing.</li>\n    <li>Malta Government Gazette n.º 21373, de 10 de enero de 2025, <a href=\"https://departmentofinformation.gov.mt/gov-notice/GovNotices250110\">Government Notice No. 46</a> (Malta Tax and Customs Administration: aprobación de un tipo de caja registradora fiscal conforme a la disposición 13(1)(b) del Thirteenth Schedule de la VAT Act); <a href=\"https://departmentofinformation.gov.mt/media/imported/DOI/Government%20Gazette/Documents/2025/01/Government%20Gazette%20-%2010th%20January.pdf\">número completo en PDF</a>, p. 11. Consultado el 15 de diciembre de 2026.</li>\n    <li>Estructura de comisiones y condiciones del contrato: práctica habitual entre los proveedores de pagos con tarjeta; comprueba cada presupuesto por escrito.</li>\n  </ul>\n\n\n  <section class=\"cta\" id=\"talk\" aria-labelledby=\"ctah\">\n    <div>\n      <h2 id=\"ctah\">Pide un presupuesto para tu negocio</h2>\n      <p>Dinos cuánto vendes al mes con tarjeta y tu ticket medio. Te enviaremos el total anual, con el dispositivo, las comisiones y todo lo demás, en una sola cifra.</p>\n      <a class=\"btn\" href=\"/contact\" data-talk data-track=\"cta-talk-to-us\" data-location=\"blog-end\" data-page=\"card-machine-cost\">Habla con nosotros</a>\n    </div>\n    <!--device-->\n  </section>\n\n</article>\n\n<aside class=\"rail\" aria-label=\"En esta página\">\n  <div class=\"rail-in\">\n    <nav class=\"toc\"><b>En esta página</b><ol>\n      <li><a href=\"#what\">Qué pagas</a></li>\n      <li><a href=\"#buy-or-rent\">¿Comprar o alquilar?</a></li>\n      <li><a href=\"#fees\">Cómo se calculan las comisiones</a></li>\n      <li><a href=\"#example\">Ejemplo práctico</a></li>\n      <li><a href=\"#hidden\">Costes ocultos</a></li>\n      <li><a href=\"#smartone\">Precios de SmartOne por país</a></li>\n      <li><a href=\"#faq\">Preguntas</a></li>\n    </ol></nav>\n    <div class=\"rcta\"><strong>Un dispositivo, una factura</strong>Terminal de pago, caja registradora e impresora de tickets en uno. Los precios varían según el país.<a class=\"btn btn-p\" href=\"/contact\" data-talk data-track=\"cta-talk-to-us\" data-location=\"blog-rail\" data-page=\"card-machine-cost\">Habla con nosotros</a><a class=\"rlink\" href=\"#smartone\">Ver los precios de tu país</a></div>\n  </div>\n</aside>\n</div>\n\n<section class=\"related\"><div class=\"wrap\">\n  <h2>Sigue leyendo</h2>\n  <div class=\"rel\">\n    <a href=\"/blog/card-machine-for-small-business\" data-planned><small>Guía</small><span>Datáfono para pequeños negocios: qué comparar</span></a>\n    <a href=\"#\" data-planned><small>Costes y comisiones</small><span>Alquilar o comprar un datáfono</span></a>\n    <a href=\"#\" data-planned><small>Contratos</small><span>Contrato del datáfono: cláusulas que debes leer</span></a>\n  </div>\n</div></section>",
+  "stickyHtml": "<div class=\"mcta\"><span>¿Coste anual con tu volumen?</span><a class=\"btn btn-p btn-s\" href=\"/contact\" data-talk data-track=\"cta-talk-to-us\" data-location=\"blog-sticky\" data-page=\"card-machine-cost\">Habla con nosotros</a></div>"
+}

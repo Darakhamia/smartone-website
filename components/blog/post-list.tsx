@@ -3,15 +3,15 @@ import Link from "next/link";
 import { ViewTransition } from "react";
 import { PendingVeil } from "@/components/blog/link-pending";
 import { TopicChips } from "@/components/blog/topic-chips";
-import { formatDate, liveTopics, type BlogPost } from "@/lib/blog/posts";
+import { formatDate, liveTopics, topicIn, type BlogPost } from "@/lib/blog/posts";
 import { tr } from "@/lib/dictionaries";
 import type { Lang } from "@/lib/countries";
 import { SITE_URL } from "@/lib/site";
 
 /* The pieces of /blog, /blog/page/<n> and /blog/topic/<slug>: the heading with
    the topic links, the grid of article cards and the plain-link pagination.
-   The site's own words follow the reader's language; article titles stay in
-   the article's language.
+   The site's own words follow the reader's language; so do the article
+   titles where the article is translated (localize in lib/blog/posts.ts).
 
    Motion (team chat, 17.12.2026: the blog felt "wooden"):
    – opened from outside, the heading and then the cards rise in one after
@@ -44,7 +44,7 @@ export function BlogHeading({
   current: string | null;
   crumbs?: { name: string; href?: string }[];
 }) {
-  const topics = liveTopics();
+  const topics = liveTopics().map((t) => topicIn(t, lang));
   return (
     <>
       <ViewTransition enter={IN} exit={OUT} default="none">

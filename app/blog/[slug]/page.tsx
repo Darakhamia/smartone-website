@@ -3,8 +3,8 @@ import { notFound } from "next/navigation";
 import { ViewTransition } from "react";
 import "../article.css";
 import { ArticleEnhancer } from "@/components/blog/article-enhancer";
-import { getPost, isLive, renderArticle } from "@/lib/blog/posts";
-import { getActiveCountry } from "@/lib/country-server";
+import { getPost, isLive, localize, renderArticle } from "@/lib/blog/posts";
+import { getActiveCountry, getActiveLang } from "@/lib/country-server";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -12,11 +12,19 @@ type Props = { params: Promise<{ slug: string }> };
    reading are Nadya's HTML as delivered (see lib/blog/posts.ts for the few
    things decided on the page); this file adds the site around it and the
    head: title, description, canonical, Open Graph and the JSON-LD graph. An
-   article that isn't out yet – held, or before its date – is a 404. */
-export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const { slug } = await params;
+   article that isn't out yet – held, or before its date – is a 404.
+   A reader in another language gets the translation, where there is one, at
+   the same URL (localize in lib/blog/posts.ts); the canonical stays this URL. */
+const OG_LOCALE = { en: "en_GB", es: "es_ES", uk: "uk_UA", ru: "ru_RU" } as const;
+
+async function findPost(slug: string) {
   const post = getPost(slug);
-  if (!post || !isLive(post)) return {};
+  return post && isLive(post) ? localize(post, await getActiveLang()) : undefined;
+}
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const post = await findPost((await params).slug);
+  if (!post) return {};
   const path = `/blog/${post.slug}`;
   const image = { url: post.cover, width: 1200, height: 630, alt: post.title };
   return {
@@ -33,7 +41,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       publishedTime: post.datePublished,
       modifiedTime: post.dateModified,
       section: post.topicName,
-      locale: post.lang === "es" ? "es_ES" : "en_GB",
+      locale: OG_LOCALE[post.lang],
     },
     twitter: { card: "summary_large_image", title: post.ogTitle, description: post.ogDescription, images: [image] },
     robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
@@ -41,9 +49,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 export default async function BlogPostPage({ params }: Props) {
-  const { slug } = await params;
-  const post = getPost(slug);
-  if (!post || !isLive(post)) notFound();
+  const post = await findPost((await params).slug);
+  if (!post) notFound();
   const html = renderArticle(post, await getActiveCountry());
   const ld = JSON.stringify({ "@context": "https://schema.org", "@graph": post.jsonLd }).replace(/</g, "\\u003c");
 

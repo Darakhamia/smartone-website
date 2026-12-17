@@ -4,6 +4,8 @@ import { useRouter } from "next/navigation";
 import { useEffect, useId, useRef } from "react";
 import { CallbackForm } from "@/components/lead/callback-form";
 import { Modal } from "@/components/modal";
+import type { Lang } from "@/lib/countries";
+import { tr } from "@/lib/dictionaries";
 
 /* The behaviour of an article page, which the article HTML itself can't carry
    (React doesn't run scripts in it, and the CSP wants none inline). It is the
@@ -19,12 +21,11 @@ import { Modal } from "@/components/modal";
    - jumps to a section (contents, "see prices") scroll there smoothly;
    - a thin bar under the header shows how far into the article you are;
    - blocks below the fold rise in as they come into view. */
-export function ArticleEnhancer({ lang }: { lang: "en" | "es" }) {
+export function ArticleEnhancer({ lang }: { lang: Lang }) {
   const dialog = useRef<HTMLDialogElement>(null);
   const bar = useRef<HTMLDivElement>(null);
   const titleId = useId();
   const router = useRouter();
-  const es = lang === "es";
 
   useEffect(() => {
     const root = document.querySelector<HTMLElement>(".so-article");
@@ -65,8 +66,8 @@ export function ArticleEnhancer({ lang }: { lang: "en" | "es" }) {
       if (copy) {
         const text = document.getElementById(copy.dataset.for ?? "")?.innerText ?? "";
         navigator.clipboard?.writeText(text).then(() => {
-          copy.textContent = es ? "Copiado" : "Copied";
-          setTimeout(() => (copy.textContent = es ? "Copiar texto" : "Copy text"), 1600);
+          copy.textContent = tr(lang, "Copied", "Copiado", "Скопійовано", "Скопировано");
+          setTimeout(() => (copy.textContent = tr(lang, "Copy text", "Copiar texto", "Копіювати текст", "Копировать текст")), 1600);
         });
       }
     };
@@ -79,7 +80,11 @@ export function ArticleEnhancer({ lang }: { lang: "en" | "es" }) {
         const n = parseFloat((root.querySelector<HTMLInputElement>(`#${id}`)?.value ?? "").replace(",", "."));
         return isFinite(n) && n >= 0 ? n : 0;
       };
-      const eur = (x: number) => "€" + Math.round(x).toLocaleString("en-GB");
+      // "€960" / "960 €", "2.67%" / "2,67 %" – as the article's language writes them
+      const locale = { en: "en-GB", es: "es-ES", uk: "uk-UA", ru: "ru-RU" }[lang];
+      const eur = (x: number) =>
+        new Intl.NumberFormat(locale, { style: "currency", currency: "EUR", currencyDisplay: "narrowSymbol", maximumFractionDigits: 0 }).format(x);
+      const pct = (x: number) => new Intl.NumberFormat(locale, { style: "percent", minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(x);
       const update = () => {
         const [v, t, p, f, m] = ["v", "t", "p", "f", "m"].map(num);
         const payments = t > 0 ? v / t : 0;
@@ -87,7 +92,7 @@ export function ArticleEnhancer({ lang }: { lang: "en" | "es" }) {
         const yr = root.querySelector("#yr");
         const eff = root.querySelector("#eff");
         if (yr) yr.textContent = eur(month * 12);
-        if (eff) eff.textContent = v > 0 ? ((month / v) * 100).toFixed(2) + "%" : "—";
+        if (eff) eff.textContent = v > 0 ? pct(month / v) : "—";
       };
       calc.addEventListener("input", update);
       cleanup.push(() => calc.removeEventListener("input", update));
@@ -161,7 +166,7 @@ export function ArticleEnhancer({ lang }: { lang: "en" | "es" }) {
     }
 
     return () => cleanup.forEach((f) => f());
-  }, [es, router]);
+  }, [lang, router]);
 
   return (
     <div lang={lang}>
@@ -173,10 +178,16 @@ export function ArticleEnhancer({ lang }: { lang: "en" | "es" }) {
       />
       <Modal ref={dialog} titleId={titleId}>
         <h2 id={titleId} className="h-display pr-10 text-[26px] leading-tight sm:text-[28px]">
-          {es ? "Habla con nosotros" : "Talk to us"}
+          {tr(lang, "Talk to us", "Habla con nosotros", "Зв’яжіться з нами", "Свяжитесь с нами")}
         </h2>
         <p className="mt-2 text-[15px] leading-relaxed text-ink-2">
-          {es ? "Déjanos tu nombre y tu teléfono y te llamamos." : "Leave your name and number and we'll call you."}
+          {tr(
+            lang,
+            "Leave your name and number and we'll call you.",
+            "Déjanos tu nombre y tu teléfono y te llamamos.",
+            "Залиште ім’я та номер телефону, і ми вам зателефонуємо.",
+            "Оставьте имя и номер телефона, и мы вам перезвоним.",
+          )}
         </p>
         <CallbackForm source="talk_to_us" />
       </Modal>

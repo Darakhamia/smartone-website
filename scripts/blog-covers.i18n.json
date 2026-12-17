@@ -1,0 +1,232 @@
+{
+  "card-machine-cost": {
+    "es": {
+      "topic": "Costes y comisiones",
+      "title": "¿Cuánto cuesta un datáfono?",
+      "sub": "El dispositivo, la comisión por pago y los cargos mensuales",
+      "tag": "Ejemplo ilustrativo",
+      "r1": "Porcentaje: 3000&nbsp;€ × 1,5&nbsp;%",
+      "v1": "45,00&nbsp;€",
+      "r2": "Fijo: 200 pagos × 0,05&nbsp;€",
+      "v2": "10,00&nbsp;€",
+      "r3": "Alquiler del dispositivo",
+      "v3": "25,00&nbsp;€",
+      "total": "Total del año",
+      "totalValue": "960&nbsp;€",
+      "chip": "Compara el total anual, no el precio de escaparate"
+    },
+    "uk": {
+      "topic": "Вартість і комісії",
+      "title": "Скільки коштує платіжний термінал?",
+      "sub": "Пристрій, комісія з кожної оплати й щомісячні платежі",
+      "tag": "Умовний приклад",
+      "r1": "Відсоток: 3000&nbsp;€ × 1,5%",
+      "v1": "45,00&nbsp;€",
+      "r2": "Фіксована частина: 200 оплат × 0,05&nbsp;€",
+      "v2": "10,00&nbsp;€",
+      "r3": "Оренда пристрою",
+      "v3": "25,00&nbsp;€",
+      "total": "Разом за рік",
+      "totalValue": "960&nbsp;€",
+      "chip": "Порівнюйте суму за рік, а не ціну на ціннику"
+    },
+    "ru": {
+      "topic": "Стоимость и комиссии",
+      "title": "Сколько стоит платёжный терминал?",
+      "sub": "Устройство, комиссия с каждой оплаты и ежемесячные платежи",
+      "tag": "Условный пример",
+      "r1": "Процент: 3000&nbsp;€ × 1,5&nbsp;%",
+      "v1": "45,00&nbsp;€",
+      "r2": "Фиксированная часть: 200 оплат × 0,05&nbsp;€",
+      "v2": "10,00&nbsp;€",
+      "r3": "Аренда устройства",
+      "v3": "25,00&nbsp;€",
+      "total": "Итого за год",
+      "totalValue": "960&nbsp;€",
+      "chip": "Сравнивайте сумму за год, а не цену на ценнике"
+    }
+  },
+  "card-machine-for-cafes": {
+    "es": {
+      "topic": "Guías por sector",
+      "title": "Datáfono para cafeterías",
+      "sub": "Lo que de verdad necesitas",
+      "approved": "Pago aprobado",
+      "pill1": "Tarjeta",
+      "pill2": "Móvil",
+      "pill3": "Efectivo",
+      "note": "Tarjeta y efectivo en un solo total por la noche"
+    },
+    "uk": {
+      "topic": "Посібники за галузями",
+      "title": "Платіжний термінал для кафе",
+      "sub": "Що насправді потрібно кав’ярні",
+      "approved": "Оплату схвалено",
+      "pill1": "Картка",
+      "pill2": "Телефон",
+      "pill3": "Готівка",
+      "note": "Картки й готівка в одному підсумку ввечері"
+    },
+    "ru": {
+      "topic": "Руководства по отраслям",
+      "title": "Платёжный терминал для кафе",
+      "sub": "Что на самом деле нужно кофейне",
+      "approved": "Оплата одобрена",
+      "pill1": "Карта",
+      "pill2": "Телефон",
+      "pill3": "Наличные",
+      "note": "Карты и наличные в одном итоге вечером"
+    }
+  },
+  "card-machine-for-hairdressers": {
+    "es": {
+      "topic": "Guías por sector",
+      "title": "Datáfono para peluquerías",
+      "sub": "En el sillón o a domicilio",
+      "tag": "Recordatorio · el día antes",
+      "bubble": "Hola, Ana: nos vemos mañana a las 10:00 para el corte. Acepto tarjeta, móvil y efectivo, y te llevas el ticket en el momento."
+    },
+    "uk": {
+      "topic": "Посібники за галузями",
+      "title": "Платіжний термінал для перукарів",
+      "sub": "Біля крісла чи на виїзді",
+      "tag": "Нагадування · напередодні",
+      "bubble": "Вітаю, Анно! Чекаю на вас завтра о 10:00 на стрижку. Приймаю оплату карткою, телефоном і готівкою, чек — одразу на місці."
+    },
+    "ru": {
+      "topic": "Руководства по отраслям",
+      "title": "Платёжный терминал для парикмахеров",
+      "sub": "У кресла или на выезде",
+      "tag": "Напоминание · накануне",
+      "bubble": "Здравствуйте, Анна! Жду вас завтра в 10:00 на стрижку. Принимаю оплату картой, телефоном и наличными, чек — сразу на месте."
+    }
+  },
+  "card-machine-for-market-stalls": {
+    "es": {
+      "topic": "Guías por sector",
+      "title": "Datáfono para mercadillos",
+      "sub": "Qué revisar antes del primer cliente",
+      "tag": "Día de mercadillo: antes de abrir",
+      "c1": "Señal probada en el puesto",
+      "c2": "Datáfono cargado",
+      "c3": "Cambio contado",
+      "c4": "Precios a la vista"
+    },
+    "uk": {
+      "topic": "Посібники за галузями",
+      "title": "Платіжний термінал для ярмарку",
+      "sub": "Що перевірити до першого покупця",
+      "tag": "День ярмарку: до відкриття",
+      "c1": "Зв’язок перевірено на місці",
+      "c2": "Термінал заряджено",
+      "c3": "Розмінну готівку пораховано",
+      "c4": "Ціни на видноті"
+    },
+    "ru": {
+      "topic": "Руководства по отраслям",
+      "title": "Платёжный терминал для ярмарки",
+      "sub": "Что проверить до первого покупателя",
+      "tag": "День ярмарки: до открытия",
+      "c1": "Связь проверена на месте",
+      "c2": "Терминал заряжен",
+      "c3": "Размен пересчитан",
+      "c4": "Цены на виду"
+    }
+  },
+  "card-machine-for-small-business": {
+    "es": {
+      "topic": "Cómo elegir un datáfono",
+      "title": "Datáfono para pequeños negocios",
+      "sub": "Qué comparar antes de elegir",
+      "tag": "5 preguntas para cada proveedor",
+      "q1": "¿Cuánto cuesta en un mes normal, dispositivo incluido?",
+      "q2": "¿Qué día se envían las liquidaciones?",
+      "q3": "¿Imprime un ticket en cada venta?",
+      "more": "+ 2 más en la guía"
+    },
+    "uk": {
+      "topic": "Як обрати платіжний термінал",
+      "title": "Платіжний термінал для малого бізнесу",
+      "sub": "Що порівняти перед вибором",
+      "tag": "5 запитань для кожного провайдера",
+      "q1": "Скільки коштує типовий місяць, разом із пристроєм?",
+      "q2": "У який день надсилають виплати?",
+      "q3": "Чи друкує він чек на кожен продаж?",
+      "more": "+ ще 2 у посібнику"
+    },
+    "ru": {
+      "topic": "Как выбрать платёжный терминал",
+      "title": "Платёжный терминал для малого бизнеса",
+      "sub": "Что сравнить перед выбором",
+      "tag": "5 вопросов каждому провайдеру",
+      "q1": "Сколько стоит обычный месяц с учётом устройства?",
+      "q2": "В какой день отправляются выплаты?",
+      "q3": "Печатает ли он чек на каждую продажу?",
+      "more": "+ ещё 2 в руководстве"
+    }
+  },
+  "opening-a-cafe-checklist": {
+    "es": {
+      "topic": "Guías por sector",
+      "title": "¿Vas a abrir una cafetería?",
+      "sub": "La checklist del dinero para antes del primer día",
+      "tag": "Pon precio a cada café",
+      "r1": "Café, leche, vaso y tapa",
+      "v1": "0,80",
+      "r2": "Precio en carta",
+      "v2": "3,00",
+      "total": "Queda para alquiler, personal y beneficio",
+      "totalValue": "2,20"
+    },
+    "uk": {
+      "topic": "Посібники за галузями",
+      "title": "Відкриваєте кав’ярню?",
+      "sub": "Фінансовий чек-лист до першого дня роботи",
+      "tag": "Рахуйте ціну кожної чашки",
+      "r1": "Кава, молоко, стакан і кришка",
+      "v1": "0,80",
+      "r2": "Ціна в меню",
+      "v2": "3,00",
+      "total": "Лишається на оренду, персонал і прибуток",
+      "totalValue": "2,20"
+    },
+    "ru": {
+      "topic": "Руководства по отраслям",
+      "title": "Открываете кофейню?",
+      "sub": "Финансовый чек-лист до первого дня работы",
+      "tag": "Считайте цену каждой чашки",
+      "r1": "Кофе, молоко, стакан и крышка",
+      "v1": "0,80",
+      "r2": "Цена в меню",
+      "v2": "3,00",
+      "total": "Остаётся на аренду, персонал и прибыль",
+      "totalValue": "2,20"
+    }
+  },
+  "salon-cancellation-policy": {
+    "es": {
+      "topic": "Guías por sector",
+      "title": "Política de cancelación para salones",
+      "sub": "Una plantilla que los clientes sí cumplen",
+      "tag": "Política de cancelación",
+      "policy": "Cancela o cambia gratis hasta 24&nbsp;horas antes. Más tarde, o si no vienes: <span class=\"fill\">importe del cargo</span>",
+      "chip": "<b>24 h</b> de aviso, explicado al reservar"
+    },
+    "uk": {
+      "topic": "Посібники за галузями",
+      "title": "Правила скасування запису в салоні",
+      "sub": "Шаблон, якого клієнти справді дотримуються",
+      "tag": "Правила скасування",
+      "policy": "Скасувати чи перенести — безкоштовно не пізніше ніж за 24&nbsp;години. Пізніше або неявка: <span class=\"fill\">ваша сума</span>",
+      "chip": "<b>24 год</b> на скасування — кажемо при записі"
+    },
+    "ru": {
+      "topic": "Руководства по отраслям",
+      "title": "Правила отмены записи в салоне",
+      "sub": "Шаблон, который клиенты действительно соблюдают",
+      "tag": "Правила отмены",
+      "policy": "Отменить или перенести — бесплатно не позднее чем за 24&nbsp;часа. Позже или неявка: <span class=\"fill\">ваша сумма</span>",
+      "chip": "<b>24 ч</b> на отмену — озвучиваем при записи"
+    }
+  }
+}

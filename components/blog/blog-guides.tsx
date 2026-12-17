@@ -12,11 +12,12 @@ import { getActiveLang } from "@/lib/country-server";
    - the link text is the question itself – the article's title, never "Read
      more";
    - no more than three from one page.
-   Titles stay in the article's language. */
+   Titles are in the reader's language where the article is translated, and
+   in the article's own otherwise. */
 export async function BlogGuides({ slugs, className = "pb-20" }: { slugs: readonly string[]; className?: string }) {
-  const posts = liveGuides(slugs).slice(0, 3);
-  if (!posts.length) return null;
   const lang = await getActiveLang();
+  const posts = liveGuides(slugs, lang).slice(0, 3);
+  if (!posts.length) return null;
 
   return (
     <section aria-labelledby="blog-guides" className={className}>
