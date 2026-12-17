@@ -226,7 +226,12 @@ export async function Hero() {
               its own gradient rather than one sweep across the phrase. */}
           <h1 className="h-display text-[clamp(42px,5.4vw,70px)] leading-[1.02]">
             <span className="anim-focus-in inline-block">{c.titleA}</span>{" "}
-            <span className="anim-focus-in anim-d-1 inline-block bg-gradient-to-r from-brand via-[#7b3ce8] to-[#a86cf5] bg-clip-text text-transparent">
+            {/* An inline-block paints its gradient only inside its own box, and
+                with leading-[1.02] the box ends above the descenders – the "g"
+                of "negocio" and the "y" of "your" lost their tails. Padding the
+                box down covers them; the negative margin keeps the line where
+                it was. */}
+            <span className="anim-focus-in anim-d-1 -mb-[0.2em] inline-block bg-gradient-to-r from-brand via-[#7b3ce8] to-[#a86cf5] bg-clip-text pb-[0.2em] text-transparent">
               {c.titleB}
             </span>
           </h1>
