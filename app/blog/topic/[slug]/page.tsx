@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { BlogHeading, BlogListJsonLd, PostSection } from "@/components/blog/post-list";
-import { getTopic, livePosts, type BlogTopic } from "@/lib/blog/posts";
+import { getTopic, livePosts, localize, topicIn, type BlogTopic } from "@/lib/blog/posts";
+import type { Lang } from "@/lib/countries";
 import { tr } from "@/lib/dictionaries";
 import { getActiveLang } from "@/lib/country-server";
 import { OG_BASE } from "@/lib/seo";
@@ -10,21 +11,25 @@ type Props = { params: Promise<{ slug: string }> };
 
 /* /blog/topic/<slug>: one topic's articles, newest first. A topic gets its
    page with its first live article; until then it is a 404, and the links to
-   it in the articles read as plain text (lib/blog/posts.ts). */
-function topicWithPosts(slug: string): { topic: BlogTopic; posts: ReturnType<typeof livePosts> } | null {
+   it in the articles read as plain text (lib/blog/posts.ts). Its name and
+   articles are in the reader's language where translated. */
+function topicWithPosts(slug: string, lang: Lang): { topic: BlogTopic; posts: ReturnType<typeof livePosts> } | null {
   const topic = getTopic(slug);
   if (!topic) return null;
-  const posts = livePosts().filter((p) => p.topic === topic.slug);
-  return posts.length ? { topic, posts } : null;
+  const posts = livePosts()
+    .filter((p) => p.topic === topic.slug)
+    .map((p) => localize(p, lang));
+  return posts.length ? { topic: topicIn(topic, lang), posts } : null;
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const found = topicWithPosts((await params).slug);
+  const lang = await getActiveLang();
+  const found = topicWithPosts((await params).slug, lang);
   if (!found) return {};
   const { topic } = found;
   const path = `/blog/topic/${topic.slug}`;
   return {
-    title: { absolute: `${topic.name} | SmartOne Blog` },
+    title: { absolute: `${topic.name} | ${tr(lang, "SmartOne Blog", "Blog de SmartOne", "Блог SmartOne", "Блог SmartOne")}` },
     description: topic.description,
     alternates: { canonical: path },
     openGraph: { ...OG_BASE, url: path },
@@ -32,10 +37,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 export default async function BlogTopicPage({ params }: Props) {
-  const found = topicWithPosts((await params).slug);
+  const lang = await getActiveLang();
+  const found = topicWithPosts((await params).slug, lang);
   if (!found) notFound();
   const { topic, posts } = found;
-  const lang = await getActiveLang();
   const path = `/blog/topic/${topic.slug}`;
 
   return (

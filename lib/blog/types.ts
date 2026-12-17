@@ -1,8 +1,11 @@
-/* One article as scripts/blog-import.mjs writes it to lib/blog/content. */
+import type { Lang } from "@/lib/countries";
+
+/* One article as scripts/blog-import.mjs writes it to lib/blog/content, or a
+   translation of one (<slug>.<lang>.json: the same shape, the same slug). */
 export type BlogSource = {
   slug: string;
-  /** The article's own language – the text is never translated on the site. */
-  lang: "en" | "es";
+  /** The language of this text: the article's own, or the translation's. */
+  lang: Lang;
   /** The h1. */
   title: string;
   /** The <title>, already ending in "| SmartOne". */

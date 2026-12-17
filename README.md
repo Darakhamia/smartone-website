@@ -143,6 +143,17 @@ are imported, text untouched, into `lib/blog/content/`:
   a tinted field, and one card with something from the article. A new
   article needs its entry in `COVERS` there. No terminal on a cover – every
   country sees it, and each country is shown only its own model.
+- **Translations** — `lib/blog/content/<slug>.<lang>.json`, the same shape as
+  the article (es, uk, ru of the seven English articles since 17.12.2026). An
+  article keeps one URL: a reader whose language has a translation gets it
+  there (`localize` in `lib/blog/posts.ts`), with its own cover
+  (`<slug>-<lang>-1200x630.png`, texts in `scripts/blog-covers.i18n.json`).
+  Canonical, sitemap and llms.txt stay with the original. After adding or
+  removing one, run `node scripts/blog-index.mjs`. A translation shows only
+  while its `dateModified` matches the article's: re-importing a corrected
+  article with a new date takes its translations off until they are redone,
+  and the import lists them. Topic names in other languages: `translations`
+  in `TOPICS`.
 - **Links from the site** — `GUIDES` in `components/blog/blog-guides.tsx`
   (max. three a page; only live articles show). Menu and footer get "Blog" once
   the first article is out.

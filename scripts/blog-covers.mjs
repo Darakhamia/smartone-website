@@ -1,10 +1,13 @@
 // Renders the blog covers – public/blog/img/<slug>-1200x630.png – from the
 // list below: the article's topic and a short headline on the brand panel,
 // and next to it a photo from the site or a plain tinted field, with one card
-// that shows something from the article itself.
+// that shows something from the article itself. A translated article gets
+// its own, <slug>-<lang>-1200x630.png, from the texts in
+// blog-covers.i18n.json.
 //
-//   node scripts/blog-covers.mjs            all covers
-//   node scripts/blog-covers.mjs <slug>…    only these
+//   node scripts/blog-covers.mjs                  all covers and translations
+//   node scripts/blog-covers.mjs <slug>…          only these (article's language)
+//   node scripts/blog-covers.mjs <slug>.<lang>…   one translation (<slug>.* all)
 //
 // Needs Playwright with Chromium (preinstalled in the dev container; it is
 // not a dependency of the site).
@@ -31,6 +34,8 @@ const photo = (p) => dataUri(pub(p), p.endsWith(".png") ? "image/png" : "image/j
 
 const FONT = dataUri(join(ROOT, "node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2"), "font/woff2");
 const FONT_EXT = dataUri(join(ROOT, "node_modules/@fontsource-variable/inter/files/inter-latin-ext-wght-normal.woff2"), "font/woff2");
+const FONT_CYR = dataUri(join(ROOT, "node_modules/@fontsource-variable/inter/files/inter-cyrillic-wght-normal.woff2"), "font/woff2");
+const FONT_CYR_EXT = dataUri(join(ROOT, "node_modules/@fontsource-variable/inter/files/inter-cyrillic-ext-wght-normal.woff2"), "font/woff2");
 const LOGO = readFileSync(pub("logo.svg"), "utf8").replace(/#5A19B5/gi, "#ffffff");
 const MARK = readFileSync(pub("logo-mark.svg"), "utf8").replace(/#5A19B5/gi, "currentColor");
 
@@ -54,122 +59,190 @@ const checklist = (title, items) => `
       .join("")}</ul>
   </div>`;
 
+/* Each cover: its texts in the article's language (`text`), and the card
+   built from them. The translations of the texts are in
+   blog-covers.i18n.json ({ slug: { lang: { …the same keys } } }); every
+   translated article gets its own cover from them. */
 const COVERS = {
   "card-machine-for-small-business": {
-    topic: "Choosing a card machine",
-    title: "Card machine for small business",
-    sub: "What to compare before you choose",
     photo: "industries/retail.jpg",
     position: "center 40%",
-    card: `
+    text: {
+      topic: "Choosing a card machine",
+      title: "Card machine for small business",
+      sub: "What to compare before you choose",
+      tag: "5 questions for every provider",
+      q1: "What does it cost in a typical month, device included?",
+      q2: "Which day are payouts sent?",
+      q3: "Does it print a receipt for every sale?",
+      more: "+ 2 more in the guide",
+    },
+    card: (t) => `
       <div class="card">
-        <div class="tag">5 questions for every provider</div>
+        <div class="tag">${t.tag}</div>
         <ol class="qs">
-          <li><i>1</i>What does it cost in a typical month, device included?</li>
-          <li><i>2</i>Which day are payouts sent?</li>
-          <li><i>3</i>Does it print a receipt for every sale?</li>
+          <li><i>1</i>${t.q1}</li>
+          <li><i>2</i>${t.q2}</li>
+          <li><i>3</i>${t.q3}</li>
         </ol>
-        <div class="more">+ 2 more in the guide</div>
+        <div class="more">${t.more}</div>
       </div>`,
   },
   "card-machine-cost": {
-    topic: "Costs and fees",
-    title: "How much does a card machine cost?",
-    sub: "The device, the fee on every payment and the monthly charges",
-    card: `
+    text: {
+      topic: "Costs and fees",
+      title: "How much does a card machine cost?",
+      sub: "The device, the fee on every payment and the monthly charges",
+      tag: "Illustrative example",
+      r1: "Percentage: €3,000 × 1.5%",
+      v1: "€45.00",
+      r2: "Fixed: 200 payments × €0.05",
+      v2: "€10.00",
+      r3: "Device rent",
+      v3: "€25.00",
+      total: "Total for the year",
+      totalValue: "€960",
+      chip: "Compare the yearly total, not the sticker price",
+    },
+    card: (t) => `
       <div class="card wide">
-        <div class="tag">Illustrative example</div>
+        <div class="tag">${t.tag}</div>
         <div class="rows">${rows([
-          ["Percentage: €3,000 × 1.5%", "€45.00"],
-          ["Fixed: 200 payments × €0.05", "€10.00"],
-          ["Device rent", "€25.00"],
+          [t.r1, t.v1],
+          [t.r2, t.v2],
+          [t.r3, t.v3],
         ])}</div>
-        <div class="total"><span>Total for the year</span><b>€960</b></div>
+        <div class="total"><span>${t.total}</span><b>${t.totalValue}</b></div>
       </div>
-      <div class="chip float-a">Compare the yearly total, not the sticker price</div>`,
+      <div class="chip float-a">${t.chip}</div>`,
   },
   "card-machine-for-cafes": {
-    topic: "Industry guides",
-    title: "Card machine for cafés",
-    sub: "What a coffee shop really needs",
     photo: "industries/cafes.jpg",
     position: "center 55%",
-    card: `
+    text: {
+      topic: "Industry guides",
+      title: "Card machine for cafés",
+      sub: "What a coffee shop really needs",
+      approved: "Payment approved",
+      pill1: "Card",
+      pill2: "Phone",
+      pill3: "Cash",
+      note: "Card and cash in one total at night",
+    },
+    card: (t) => `
       <div class="card">
-        <div class="approved"><i>${check}</i>Payment approved</div>
-        <div class="pills"><span>Card</span><span>Phone</span><span>Cash</span></div>
-        <div class="note">Card and cash in one total at night</div>
+        <div class="approved"><i>${check}</i>${t.approved}</div>
+        <div class="pills"><span>${t.pill1}</span><span>${t.pill2}</span><span>${t.pill3}</span></div>
+        <div class="note">${t.note}</div>
       </div>`,
   },
   "card-machine-for-hairdressers": {
-    topic: "Industry guides",
-    title: "Card machine for hairdressers",
-    sub: "At the chair or on a home visit",
     photo: "industries/beauty-salon.jpg",
     position: "center 45%",
-    card: `
+    text: {
+      topic: "Industry guides",
+      title: "Card machine for hairdressers",
+      sub: "At the chair or on a home visit",
+      tag: "Reminder · the day before",
+      bubble: "Hi Anna, see you tomorrow at 10:00 for a cut. I take card, phone and cash, and you get a receipt on the day.",
+    },
+    card: (t) => `
       <div class="card">
-        <div class="tag">Reminder · the day before</div>
-        <div class="bubble">Hi Anna, see you tomorrow at 10:00 for a cut. I take card, phone and cash, and you get a receipt on the day.</div>
+        <div class="tag">${t.tag}</div>
+        <div class="bubble">${t.bubble}</div>
       </div>`,
   },
   "card-machine-for-market-stalls": {
-    topic: "Industry guides",
-    title: "Card machine for market stalls",
-    sub: "What to check before the first customer",
     photo: "industries/events.jpg",
     position: "center 40%",
-    card: checklist("Market day: before the gates open", [
-      ["Signal tested at the pitch", true],
-      ["Card machine charged", true],
-      ["Float counted", true],
-      ["Prices on show", false],
-    ]),
+    text: {
+      topic: "Industry guides",
+      title: "Card machine for market stalls",
+      sub: "What to check before the first customer",
+      tag: "Market day: before the gates open",
+      c1: "Signal tested at the pitch",
+      c2: "Card machine charged",
+      c3: "Float counted",
+      c4: "Prices on show",
+    },
+    card: (t) =>
+      checklist(t.tag, [
+        [t.c1, true],
+        [t.c2, true],
+        [t.c3, true],
+        [t.c4, false],
+      ]),
   },
   "opening-a-cafe-checklist": {
-    topic: "Industry guides",
-    title: "Opening a café?",
-    sub: "The money checklist to finish before day one",
     photo: "proof/cafe.jpg",
     position: "center 50%",
-    card: `
+    text: {
+      topic: "Industry guides",
+      title: "Opening a café?",
+      sub: "The money checklist to finish before day one",
+      tag: "Price every cup",
+      r1: "Coffee, milk, cup and lid",
+      v1: "0.80",
+      r2: "Menu price",
+      v2: "3.00",
+      total: "Left for rent, staff and profit",
+      totalValue: "2.20",
+    },
+    card: (t) => `
       <div class="card">
-        <div class="tag">Price every cup</div>
+        <div class="tag">${t.tag}</div>
         <div class="rows">${rows([
-          ["Coffee, milk, cup and lid", "0.80"],
-          ["Menu price", "3.00"],
+          [t.r1, t.v1],
+          [t.r2, t.v2],
         ])}</div>
-        <div class="total"><span>Left for rent, staff and profit</span><b>2.20</b></div>
+        <div class="total"><span>${t.total}</span><b>${t.totalValue}</b></div>
       </div>`,
   },
   "salon-cancellation-policy": {
-    topic: "Industry guides",
-    title: "Salon cancellation policy",
-    sub: "A template clients actually keep",
-    card: `
+    text: {
+      topic: "Industry guides",
+      title: "Salon cancellation policy",
+      sub: "A template clients actually keep",
+      tag: "Cancellation policy",
+      policy: 'Free to cancel or move up to 24&nbsp;hours before. Later than that, or no-show: <span class="fill">your fee</span>',
+      chip: "<b>24 h</b> notice, said when they book",
+    },
+    card: (t) => `
       <div class="card wide paper">
-        <div class="tag">Cancellation policy</div>
-        <p class="policy">Free to cancel or move up to 24&nbsp;hours before. Later than that, or no-show: <span class="fill">your fee</span></p>
+        <div class="tag">${t.tag}</div>
+        <p class="policy">${t.policy}</p>
       </div>
-      <div class="chip float-b"><b>24 h</b> notice, said when they book</div>`,
+      <div class="chip float-b">${t.chip}</div>`,
   },
   "verifactu-obligatorio": {
     lang: "es",
-    topic: "VeriFactu",
-    title: "¿VeriFactu es obligatorio?",
-    sub: "Cuándo y para quién",
-    card: `
+    text: {
+      topic: "VeriFactu",
+      title: "¿VeriFactu es obligatorio?",
+      sub: "Cuándo y para quién",
+      tag: "Factura simplificada",
+      r1: "Café con leche",
+      v1: "1,80 €",
+      r2: "Tostada",
+      v2: "2,50 €",
+      totalValue: "4,30 €",
+      qr: "Código QR en cada ticket",
+    },
+    card: (t) => `
       <div class="card ticket">
-        <div class="tag">Factura simplificada</div>
+        <div class="tag">${t.tag}</div>
         <div class="rows">${rows([
-          ["Café con leche", "1,80 €"],
-          ["Tostada", "2,50 €"],
+          [t.r1, t.v1],
+          [t.r2, t.v2],
         ])}</div>
-        <div class="total"><span>Total</span><b>4,30 €</b></div>
-        <div class="qr-line"><span class="qr">${qr()}</span><span>Código QR en cada ticket<small>VERI*FACTU</small></span></div>
+        <div class="total"><span>Total</span><b>${t.totalValue}</b></div>
+        <div class="qr-line"><span class="qr">${qr()}</span><span>${t.qr}<small>VERI*FACTU</small></span></div>
       </div>`,
   },
 };
+
+const I18N = JSON.parse(readFileSync(join(dirname(fileURLToPath(import.meta.url)), "blog-covers.i18n.json"), "utf8"));
+const BLOG = { en: "Blog", es: "Blog", uk: "Блог", ru: "Блог" };
 
 /* A decorative QR-like block (not a real code: nothing to scan). */
 function qr() {
@@ -193,10 +266,12 @@ function qr() {
 
 /* ── the page ───────────────────────────────────────────────────────────── */
 
-const page = (c) => `<!doctype html>
-<html lang="${c.lang ?? "en"}"><head><meta charset="utf-8"><style>
+const page = (c, lang, t) => `<!doctype html>
+<html lang="${lang}"><head><meta charset="utf-8"><style>
 @font-face { font-family: Inter; src: url(${FONT}) format("woff2"); font-weight: 100 900; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
 @font-face { font-family: Inter; src: url(${FONT_EXT}) format("woff2"); font-weight: 100 900; unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1EFF, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: Inter; src: url(${FONT_CYR}) format("woff2"); font-weight: 100 900; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: Inter; src: url(${FONT_CYR_EXT}) format("woff2"); font-weight: 100 900; unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html, body { width: 1200px; height: 630px; }
 body { font-family: Inter, sans-serif; color: #1d1d1f; -webkit-font-smoothing: antialiased; position: relative; overflow: hidden; background: #f3eefc; }
@@ -242,6 +317,7 @@ h1 { margin-top: 26px; font-size: 62px; line-height: 1.04; font-weight: 750; let
   position: absolute; background: #1d1d1f; color: #fff; border-radius: 999px; padding: 14px 22px;
   font-size: 17px; font-weight: 600; box-shadow: 0 20px 40px -18px rgba(0,0,0,0.5); white-space: nowrap;
 }
+.chip.long { white-space: normal; max-width: 470px; line-height: 1.3; border-radius: 22px; }
 .chip b { color: #cdb5ff; font-weight: 800; }
 .float-a { left: 90px; bottom: 74px; transform: rotate(1.5deg); }
 .float-b { right: 70px; bottom: 92px; transform: rotate(2deg); }
@@ -278,38 +354,72 @@ h1 { margin-top: 26px; font-size: 62px; line-height: 1.04; font-weight: 750; let
 <body>
   <div class="panel">
     <div class="mark">${MARK}</div>
-    <div class="topic">${c.topic}</div>
-    <h1>${c.title}</h1>
-    ${c.sub ? `<p class="sub">${c.sub}</p>` : ""}
-    <div class="foot"><div class="logo">${LOGO}</div><span>Blog</span></div>
+    <div class="topic">${t.topic}</div>
+    <h1>${t.title}</h1>
+    ${t.sub ? `<p class="sub">${t.sub}</p>` : ""}
+    <div class="foot"><div class="logo">${LOGO}</div><span>${BLOG[lang]}</span></div>
   </div>
   ${
     c.photo
       ? `<div class="side photo"><img src="${photo(c.photo)}" style="object-position:${c.position ?? "center"}" alt=""></div>`
       : `<div class="side field"></div>`
   }
-  <div class="stage">${c.card}</div>
+  <div class="stage">${c.card(t)}</div>
 </body></html>`;
 
 /* ── render ─────────────────────────────────────────────────────────────── */
 
+/* What to render: every cover and every translation, or only the ones
+   named – "<slug>" is the cover in the article's language, "<slug>.<lang>"
+   one translation, "<slug>.*" all of an article's. */
+const all = Object.entries(COVERS).flatMap(([slug, c]) => [
+  { slug, lang: c.lang ?? "en", t: c.text, out: `${slug}-1200x630.png` },
+  ...Object.entries(I18N[slug] ?? {}).map(([lang, t]) => ({ slug, lang, t, out: `${slug}-${lang}-1200x630.png` })),
+]);
 const only = process.argv.slice(2);
-const slugs = only.length ? only : Object.keys(COVERS);
-const unknown = slugs.filter((s) => !COVERS[s]);
+const jobs = only.length
+  ? all.filter((j) => only.some((o) => o === j.slug || o === `${j.slug}.${j.lang}` || o === `${j.slug}.*`))
+  : all;
+const unknown = only.filter((o) => !all.some((j) => o === j.slug || o === `${j.slug}.${j.lang}` || o === `${j.slug}.*`));
 if (unknown.length) {
   console.error(`No cover defined for: ${unknown.join(", ")}`);
   process.exit(1);
 }
+for (const j of jobs) {
+  const missing = Object.keys(COVERS[j.slug].text).filter((k) => !j.t[k]);
+  if (missing.length) {
+    console.error(`${j.slug}.${j.lang}: no text for ${missing.join(", ")}`);
+    process.exit(1);
+  }
+}
 
 const browser = await chromium.launch();
 const tab = await browser.newPage({ viewport: { width: 1200, height: 630 }, deviceScaleFactor: 1 });
-for (const slug of slugs) {
-  await tab.setContent(page(COVERS[slug]), { waitUntil: "load" });
+for (const j of jobs) {
+  await tab.setContent(page(COVERS[j.slug], j.lang, j.t), { waitUntil: "load" });
   await tab.evaluate(() => document.fonts.ready);
-  const out = pub(`blog/img/${slug}-1200x630.png`);
+  /* A longer title (translations run longer than English) steps the headline
+     down until the panel has room for it, and a long chip may wrap. */
+  const fit = await tab.evaluate(() => {
+    const h1 = document.querySelector("h1");
+    const last = document.querySelector(".sub") ?? h1;
+    const foot = document.querySelector(".foot");
+    const fits = () => last.getBoundingClientRect().bottom + 30 <= foot.getBoundingClientRect().top;
+    let size = 62;
+    while (!fits() && size > 40) h1.style.fontSize = `${(size -= 2)}px`;
+    for (const chip of document.querySelectorAll(".chip"))
+      if (chip.getBoundingClientRect().right > 1170) chip.classList.add("long");
+    const over = [...document.querySelectorAll(".card, .chip")].some((el) => {
+      const r = el.getBoundingClientRect();
+      return r.top < 10 || r.bottom > 620 || r.right > 1190;
+    });
+    return { size, fits: fits(), over };
+  });
+  if (!fit.fits || fit.over) console.warn(`! ${j.out}: ${!fit.fits ? "the title doesn't fit the panel" : "the card runs off the image"}`);
+  const out = pub(`blog/img/${j.out}`);
   const shot = await tab.screenshot({ clip: { x: 0, y: 0, width: 1200, height: 630 } });
   // the same pixels, compressed harder: about half the size of the screenshot
   const { size } = await sharp(shot).png({ compressionLevel: 9, adaptiveFiltering: true, effort: 10 }).toFile(out);
-  console.log(`✓ ${out.slice(ROOT.length + 1)}  ${Math.round(size / 1024)} KB`);
+  console.log(`✓ ${out.slice(ROOT.length + 1)}  ${Math.round(size / 1024)} KB${fit.size < 62 ? `  (title at ${fit.size}px)` : ""}`);
 }
 await browser.close();
