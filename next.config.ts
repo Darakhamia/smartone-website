@@ -47,6 +47,13 @@ const hsts = process.env.ENABLE_HSTS !== "0";
    www.google.com/pagead/1p-conversion/…), hence www.googleadservices.com in
    connect-src too (Nadya, 02.11).
 
+   GA4 itself now sends its hits to analytics.google.com/g/collect – the bare
+   host, which *.analytics.google.com does not cover – so until 17.12.2026
+   the browser blocked every GA4 hit (page views, scrolls, in-site
+   navigation) while the container, Ads and the pixel worked. It is listed in
+   connect-src and img-src. With consent, the Ads tag also loads a pixel from
+   ad.doubleclick.net/ccm/s/collect (img-src).
+
    td.doubleclick.net is deliberately absent: it is needed only by the Ads
    remarketing tag, for syncing audiences through an iframe, and audiences are
    not being collected. If that changes it goes in frame-src. */
@@ -60,6 +67,7 @@ const TAG_SCRIPT = [
 const TAG_CONNECT = [
   GTM,
   "https://*.google-analytics.com",
+  "https://analytics.google.com",
   "https://*.analytics.google.com",
   "https://*.g.doubleclick.net",
   "https://ad.doubleclick.net",
@@ -70,6 +78,9 @@ const TAG_CONNECT = [
 const TAG_IMG = [
   GTM,
   "https://*.google-analytics.com",
+  "https://analytics.google.com",
+  "https://*.analytics.google.com",
+  "https://ad.doubleclick.net",
   "https://www.google.com",
   "https://*.g.doubleclick.net",
   "https://www.facebook.com",
