@@ -137,8 +137,12 @@ are imported, text untouched, into `lib/blog/content/`:
   gets an entrance instead (`.blog-rise`, article.css), which
   `components/motion-gate.tsx` switches off after the first in-site
   navigation. Everything respects `prefers-reduced-motion`.
-- **Covers** — `public/blog/img/<slug>-1200x630.png`. The current ones are
-  stand-ins in the site's colours; drop Nadya's files in under the same names.
+- **Covers** — `public/blog/img/<slug>-1200x630.png`, made by
+  `node scripts/blog-covers.mjs [slug…]` (needs Playwright with Chromium):
+  the topic and a short headline on the brand panel, a photo from the site or
+  a tinted field, and one card with something from the article. A new
+  article needs its entry in `COVERS` there. No terminal on a cover – every
+  country sees it, and each country is shown only its own model.
 - **Links from the site** — `GUIDES` in `components/blog/blog-guides.tsx`
   (max. three a page; only live articles show). Menu and footer get "Blog" once
   the first article is out.
