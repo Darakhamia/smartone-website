@@ -8,6 +8,11 @@
 //   node scripts/blog-covers.mjs                  all covers and translations
 //   node scripts/blog-covers.mjs <slug>…          only these (article's language)
 //   node scripts/blog-covers.mjs <slug>.<lang>…   one translation (<slug>.* all)
+//   node scripts/blog-covers.mjs --versions       only lib/blog/covers.json
+//
+// After every run it rewrites lib/blog/covers.json – a hash of all the cover
+// files, which the site puts in every cover's URL (?v=…) so a redrawn cover
+// reaches browsers and link previews at once. Commit it with the images.
 //
 // Needs Playwright with Chromium (preinstalled in the dev container; it is
 // not a dependency of the site).
@@ -19,7 +24,8 @@
 // – nothing the article doesn't say; numbers are the article's own examples.
 
 import { createRequire } from "node:module";
-import { readFileSync } from "node:fs";
+import { createHash } from "node:crypto";
+import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -369,6 +375,23 @@ h1 { margin-top: 26px; font-size: 62px; line-height: 1.04; font-weight: 750; let
 
 /* ── render ─────────────────────────────────────────────────────────────── */
 
+/* lib/blog/covers.json: { "v": "<hash>" }, one hash over every cover in
+   public/blog/img (names and pixels) – one version for all of them, since
+   Next allows only 25 image patterns (next.config.ts). */
+function writeVersions() {
+  const dir = pub("blog/img");
+  const files = readdirSync(dir).filter((f) => f.endsWith("-1200x630.png")).sort();
+  const hash = createHash("sha256");
+  for (const f of files) hash.update(f).update(readFileSync(join(dir, f)));
+  const v = hash.digest("hex").slice(0, 10);
+  writeFileSync(join(ROOT, "lib/blog/covers.json"), JSON.stringify({ v }, null, 2) + "\n");
+  console.log(`✓ lib/blog/covers.json  v=${v} (${files.length} covers)`);
+}
+if (process.argv.includes("--versions")) {
+  writeVersions();
+  process.exit(0);
+}
+
 /* What to render: every cover and every translation, or only the ones
    named – "<slug>" is the cover in the article's language, "<slug>.<lang>"
    one translation, "<slug>.*" all of an article's. */
@@ -423,3 +446,4 @@ for (const j of jobs) {
   console.log(`✓ ${out.slice(ROOT.length + 1)}  ${Math.round(size / 1024)} KB${fit.size < 62 ? `  (title at ${fit.size}px)` : ""}`);
 }
 await browser.close();
+writeVersions();
