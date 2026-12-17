@@ -142,7 +142,12 @@ are imported, text untouched, into `lib/blog/content/`:
   the topic and a short headline on the brand panel, a photo from the site or
   a tinted field, and one card with something from the article. A new
   article needs its entry in `COVERS` there. No terminal on a cover – every
-  country sees it, and each country is shown only its own model.
+  country sees it, and each country is shown only its own model. Each run
+  also rewrites `lib/blog/covers.json` (one hash over all covers): the site
+  serves a cover as `…png?v=<hash>`, so a redrawn cover is a new URL and
+  browsers and link previews fetch it at once instead of keeping the old one
+  for hours.
+  Commit it with the images (`--versions` rewrites only that file).
 - **Translations** — `lib/blog/content/<slug>.<lang>.json`, the same shape as
   the article (es, uk, ru of the seven English articles since 17.12.2026). An
   article keeps one URL: a reader whose language has a translation gets it

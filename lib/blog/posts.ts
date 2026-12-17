@@ -5,6 +5,7 @@
    safe to import from server and client. */
 
 import { SOURCES, TRANSLATIONS } from "@/lib/blog/content";
+import { v as COVER_VERSION } from "@/lib/blog/covers.json";
 import type { BlogSource } from "@/lib/blog/types";
 import { TERMINAL_MODELS, terminalModel, type Country, type Lang } from "@/lib/countries";
 
@@ -46,7 +47,14 @@ const dayRank = (slug: string) => {
   return i < 0 ? FIRST_OF_A_DAY.length : i;
 };
 
-export const POSTS: BlogPost[] = SOURCES.map((s) => ({ ...s, cover: `/blog/img/${s.slug}-1200x630.png` })).sort(
+/* A cover's URL carries a hash of the cover files (scripts/blog-covers.mjs
+   writes lib/blog/covers.json): redrawn, it gets a new URL, so browsers and
+   link previews don't keep the old picture. See images in next.config.ts. */
+function coverUrl(file: string): string {
+  return `/blog/img/${file}?v=${COVER_VERSION}`;
+}
+
+export const POSTS: BlogPost[] = SOURCES.map((s) => ({ ...s, cover: coverUrl(`${s.slug}-1200x630.png`) })).sort(
   (a, b) =>
     b.datePublished.localeCompare(a.datePublished) || dayRank(a.slug) - dayRank(b.slug) || a.title.localeCompare(b.title),
 );
@@ -69,7 +77,7 @@ export function localize(post: BlogPost, lang: Lang): BlogPost {
   if (post.lang === lang) return post;
   const t = TRANSLATED.get(`${post.slug}.${lang}`);
   if (!t || t.dateModified !== post.dateModified) return post;
-  return { ...t, cover: `/blog/img/${post.slug}-${lang}-1200x630.png` };
+  return { ...t, cover: coverUrl(`${post.slug}-${lang}-1200x630.png`) };
 }
 
 /* SO_BLOG_PREVIEW=1 shows held articles too – for a local look at one before

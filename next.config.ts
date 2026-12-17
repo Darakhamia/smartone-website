@@ -1,3 +1,5 @@
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
 import type { NextConfig } from "next";
 
 const isDev = process.env.NODE_ENV === "development";
@@ -151,6 +153,16 @@ const hostRedirects = [
   },
 ];
 
+/* The blog covers go out as /blog/img/<file>?v=<hash of the cover files>
+   (lib/blog/covers.json, written by scripts/blog-covers.mjs). The optimised
+   images are cached for four hours under their URL – in browsers, and in
+   link previews for longer – so covers redrawn under the same names kept
+   showing the old pictures; a new hash is a new URL. Next 16 optimises a
+   local image with a query string only when it matches a pattern: the
+   covers with exactly the current version, and every other local image, as
+   before, without a query string. */
+const COVER_VERSION: string = JSON.parse(readFileSync(join(process.cwd(), "lib/blog/covers.json"), "utf8")).v;
+
 const nextConfig: NextConfig = {
   // Standalone output for the Docker image deployed via Coolify
   output: "standalone",
@@ -162,6 +174,12 @@ const nextConfig: NextConfig = {
      before. See "Blog: animated navigation" in app/globals.css. */
   experimental: {
     viewTransition: true,
+  },
+  images: {
+    localPatterns: [
+      { pathname: "/**", search: "" },
+      { pathname: "/blog/img/*-1200x630.png", search: `?v=${COVER_VERSION}` },
+    ],
   },
   async headers() {
     return [{ source: "/:path*", headers: securityHeaders }];
