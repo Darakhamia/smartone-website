@@ -7,6 +7,7 @@ import { Logo } from "@/components/logo";
 import { useCountry } from "@/components/country/country-context";
 import { DICT, tr } from "@/lib/dictionaries";
 import { TalkToUs } from "@/components/lead/talk-to-us";
+import { LangSwitcher } from "@/components/country/lang-switcher";
 import { marketForPath, promotesRegister, terminalModel, TERMINAL_MODELS, type Lang } from "@/lib/countries";
 
 export function Brand({ light = false }: { light?: boolean }) {
@@ -294,25 +295,29 @@ export function SiteNav({ blog = false }: { blog?: boolean }) {
             </Link>
           ))}
         </nav>
-        <div className="ml-auto hidden items-center gap-4 lg:flex">
+        <div className="ml-auto flex items-center gap-3 lg:gap-4">
+          {/* language and country, top right on every screen size */}
+          <LangSwitcher />
           {/* shadow-none: btn-primary carries a violet glow that works on the
               page but reads as a smudge against the white header bar. */}
-          {landing ? (
-            <TalkToUs location="nav" page={landing} className="btn-primary px-5 py-2.5 shadow-none" />
-          ) : (
-            <Link href="/contact" className="btn-primary px-5 py-2.5 shadow-none">
-              {t.nav.getStarted}
-            </Link>
-          )}
+          <div className="hidden lg:block">
+            {landing ? (
+              <TalkToUs location="nav" page={landing} className="btn-primary px-5 py-2.5 shadow-none" />
+            ) : (
+              <Link href="/contact" className="btn-primary px-5 py-2.5 shadow-none">
+                {t.nav.getStarted}
+              </Link>
+            )}
+          </div>
+          <button
+            aria-label="Toggle menu"
+            onClick={() => setOpen(!open)}
+            className="flex size-10 flex-col items-center justify-center gap-1.5 rounded-lg border border-line-2 lg:hidden"
+          >
+            <span className={`h-0.5 w-5 bg-ink transition-transform ${open ? "translate-y-1 rotate-45" : ""}`} />
+            <span className={`h-0.5 w-5 bg-ink transition-transform ${open ? "-translate-y-1 -rotate-45" : ""}`} />
+          </button>
         </div>
-        <button
-          aria-label="Toggle menu"
-          onClick={() => setOpen(!open)}
-          className="ml-auto flex size-10 flex-col items-center justify-center gap-1.5 rounded-lg border border-line-2 lg:hidden"
-        >
-          <span className={`h-0.5 w-5 bg-ink transition-transform ${open ? "translate-y-1 rotate-45" : ""}`} />
-          <span className={`h-0.5 w-5 bg-ink transition-transform ${open ? "-translate-y-1 -rotate-45" : ""}`} />
-        </button>
       </div>
       {open && (
         <nav className="border-t border-line bg-white px-6 py-4 lg:hidden">

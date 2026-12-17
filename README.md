@@ -122,7 +122,11 @@ are imported, text untouched, into `lib/blog/content/`:
 - **Publication** — `lib/blog/posts.ts`. An article goes out at midnight Malta
   time on its own `datePublished`, so it can be deployed ahead. `HOLD` keeps
   one out (a 404, out of lists, sitemap and links) until its line is removed —
-  E4 `verifactu-obligatorio` waits there for Mark's answer.
+  E4 `verifactu-obligatorio` waits there for Mark's answer. To move a launch
+  date, change it everywhere in the article's JSON: `datePublished` /
+  `dateModified`, the same two in `jsonLd` and the `<time>` (with its text) in
+  `html`. The first seven went out on 17.12.2026.
+- **llms.txt** — `public/llms.txt` has a Blog section; add each new article.
 - **Covers** — `public/blog/img/<slug>-1200x630.png`. The current ones are
   stand-ins in the site's colours; drop Nadya's files in under the same names.
 - **Links from the site** — `GUIDES` in `components/blog/blog-guides.tsx`

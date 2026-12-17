@@ -27,7 +27,8 @@ export function WelcomeScreen({
 
   const destination = () => {
     const from = typeof window !== "undefined" ? new URLSearchParams(window.location.search).get("from") : null;
-    return from && from.startsWith("/") ? from : "/";
+    // a path on this site only – "//host" or "/\host" would leave it
+    return from && /^\/(?![/\\])/.test(from) ? from : "/";
   };
 
   /* A full load, not router.push: the footer and <html lang> are rendered by
