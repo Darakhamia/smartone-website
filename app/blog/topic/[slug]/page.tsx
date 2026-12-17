@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { BlogHeading, BlogListJsonLd, PostGrid } from "@/components/blog/post-list";
+import { BlogHeading, BlogListJsonLd, PostSection } from "@/components/blog/post-list";
 import { getTopic, livePosts, type BlogTopic } from "@/lib/blog/posts";
 import { tr } from "@/lib/dictionaries";
 import { getActiveLang } from "@/lib/country-server";
@@ -60,11 +60,7 @@ export default async function BlogTopicPage({ params }: Props) {
           { name: topic.name },
         ]}
       />
-      <section className="pb-24">
-        <div className="mx-auto max-w-6xl px-6">
-          <PostGrid posts={posts} lang={lang} />
-        </div>
-      </section>
+      <PostSection posts={posts} lang={lang} />
     </>
   );
 }

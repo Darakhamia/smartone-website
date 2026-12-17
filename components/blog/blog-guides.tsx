@@ -29,13 +29,14 @@ export async function BlogGuides({ slugs, className = "pb-20" }: { slugs: readon
             <li key={p.slug} lang={p.lang}>
               <Link
                 href={`/blog/${p.slug}`}
-                className="group flex h-full items-start justify-between gap-4 rounded-2xl border border-line bg-white p-5 transition-colors hover:border-brand"
+                transitionTypes={["blog"]}
+                className="group flex h-full items-start justify-between gap-4 rounded-2xl border border-line bg-white p-5 transition-[border-color,translate,box-shadow] duration-300 hover:-translate-y-0.5 hover:border-brand hover:shadow-[0_14px_30px_-18px_rgba(90,25,181,0.45)] motion-reduce:transition-none motion-reduce:hover:translate-y-0"
               >
                 <span>
                   <span className="eyebrow block">{p.topicName}</span>
                   <span className="mt-2 block text-[16.5px] leading-snug font-semibold text-ink group-hover:text-brand">{p.title}</span>
                 </span>
-                <ArrowRight className="mt-6 size-4.5 shrink-0 text-brand" strokeWidth={2} aria-hidden />
+                <ArrowRight className="mt-6 size-4.5 shrink-0 text-brand transition-transform duration-300 group-hover:translate-x-1" strokeWidth={2} aria-hidden />
               </Link>
             </li>
           ))}

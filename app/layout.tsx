@@ -7,6 +7,7 @@ import "./globals.css";
 import { SiteNav } from "@/components/site-nav";
 import { SiteFooter } from "@/components/site-footer";
 import { LeadAttribution } from "@/components/lead/attribution";
+import { MotionGate } from "@/components/motion-gate";
 import { CountryProvider } from "@/components/country/country-context";
 import { CookieNotice } from "@/components/legal/cookie-notice";
 import { HideOnWelcome } from "@/components/country/hide-on-welcome";
@@ -64,6 +65,7 @@ export default async function RootLayout({
             <SiteFooter blog={blog} />
           </HideOnWelcome>
           <LeadAttribution />
+          <MotionGate />
           <CookieNotice />
           <RegionGate />
         </CountryProvider>

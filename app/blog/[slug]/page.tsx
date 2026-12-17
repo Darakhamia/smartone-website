@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { ViewTransition } from "react";
 import "../article.css";
 import { ArticleEnhancer } from "@/components/blog/article-enhancer";
 import { getPost, isLive, renderArticle } from "@/lib/blog/posts";
@@ -46,11 +47,20 @@ export default async function BlogPostPage({ params }: Props) {
   const html = renderArticle(post, await getActiveCountry());
   const ld = JSON.stringify({ "@context": "https://schema.org", "@graph": post.jsonLd }).replace(/</g, "\\u003c");
 
+  /* Opened from a blog link (transition type "blog"), the page before it
+     fades out and the article rises in (globals.css, "Blog: animated
+     navigation"); opened from outside, its header and then its text rise in
+     (article.css). The enhancer stays outside the transition: its reading
+     bar is fixed to the window. */
   return (
-    <div className="so-article" lang={post.lang}>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: ld }} />
-      <div dangerouslySetInnerHTML={{ __html: html }} />
+    <>
+      <ViewTransition enter={{ blog: "blog-in", default: "none" }} exit={{ blog: "blog-out", default: "none" }} default="none">
+        <div className="so-article" lang={post.lang}>
+          <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: ld }} />
+          <div dangerouslySetInnerHTML={{ __html: html }} />
+        </div>
+      </ViewTransition>
       <ArticleEnhancer lang={post.lang} />
-    </div>
+    </>
   );
 }

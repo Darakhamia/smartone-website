@@ -366,3 +366,84 @@ body {
   box-shadow: 0 2px 8px rgba(90, 25, 181, 0.3);
   cursor: pointer;
 }
+
+/* ── Blog: animated navigation ───────────────────────────────────────────
+   Team chat, 17.12.2026: switching topics and opening an article felt
+   "wooden". Navigations started from a blog link carry the transition type
+   "blog" (transitionTypes on the links, router.push in the article), and the
+   blog's <ViewTransition>s animate only those – back/forward and every other
+   page change exactly as before. The class names come from
+   components/blog/post-list.tsx and app/blog/[slug]/page.tsx. */
+
+/* The header stays put above whatever moves under it. */
+::view-transition-group(site-header) {
+  animation: none;
+  z-index: 100;
+}
+::view-transition-old(site-header) {
+  display: none;
+}
+::view-transition-new(site-header) {
+  animation: none;
+}
+/* What isn't wrapped (footer, the topic chips, the page itself) crossfades
+   quickly underneath. */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 0.2s;
+}
+
+/* Leaving: quick and small, out of the way. Arriving: a little later and
+   softer, rising and coming into focus. */
+::view-transition-old(.blog-out) {
+  animation: blog-vt-out 0.18s cubic-bezier(0.4, 0, 1, 1) both;
+}
+::view-transition-new(.blog-in) {
+  animation: blog-vt-in 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.12s both;
+}
+/* the grid follows the heading a moment later */
+::view-transition-new(.blog-in.blog-d2) {
+  animation-delay: 0.22s;
+}
+/* a card on both lists glides to its new place */
+::view-transition-group(.blog-move) {
+  animation-duration: 0.5s;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes blog-vt-out {
+  to {
+    opacity: 0;
+    transform: translateY(-8px);
+    filter: blur(3px);
+  }
+}
+@keyframes blog-vt-in {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+    filter: blur(6px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+}
+
+/* A blog page opened from outside (a search result, a shared link): the
+   heading, then the topics, then the cards rise in. Only on that first
+   load – after any in-site navigation <html data-nav> is set
+   (components/motion-gate.tsx) and the view transition does the work. */
+@media (prefers-reduced-motion: no-preference) {
+  html:not([data-nav]) .blog-rise {
+    opacity: 0;
+    animation: focus-in 0.8s cubic-bezier(0.22, 1, 0.36, 1) var(--rise-delay, 0s) forwards;
+  }
+  html:not([data-nav]) .blog-rise.blog-d1 { --rise-delay: 0.08s; }
+  html:not([data-nav]) .blog-rise.blog-d2 { --rise-delay: 0.16s; }
+  html:not([data-nav]) .blog-rise.blog-d3 { --rise-delay: 0.24s; }
+}

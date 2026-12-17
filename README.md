@@ -127,6 +127,16 @@ are imported, text untouched, into `lib/blog/content/`:
   `dateModified`, the same two in `jsonLd` and the `<time>` (with its text) in
   `html`. The first seven went out on 17.12.2026.
 - **llms.txt** — `public/llms.txt` has a Blog section; add each new article.
+- **Motion** — navigations from blog links carry the transition type `blog`
+  (`transitionTypes` on the links; `router.push` for links inside the article
+  HTML) and animate as view transitions (`experimental.viewTransition` in
+  `next.config.ts`, CSS under "Blog: animated navigation" in
+  `app/globals.css`): the heading and grid hand over, a card on both lists
+  glides to its place, the topic pill slides, the article rises in. Back and
+  forward and the rest of the site are untouched. A page opened from outside
+  gets an entrance instead (`.blog-rise`, article.css), which
+  `components/motion-gate.tsx` switches off after the first in-site
+  navigation. Everything respects `prefers-reduced-motion`.
 - **Covers** — `public/blog/img/<slug>-1200x630.png`. The current ones are
   stand-ins in the site's colours; drop Nadya's files in under the same names.
 - **Links from the site** — `GUIDES` in `components/blog/blog-guides.tsx`
