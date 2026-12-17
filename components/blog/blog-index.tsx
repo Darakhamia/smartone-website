@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { BlogHeading, BlogListJsonLd, Pagination, PostGrid } from "@/components/blog/post-list";
+import { BlogHeading, BlogListJsonLd, PostSection } from "@/components/blog/post-list";
 import { blogIsLive, listedPosts, PAGE_SIZE } from "@/lib/blog/posts";
 import { tr } from "@/lib/dictionaries";
 import { getActiveLang } from "@/lib/country-server";
@@ -66,12 +66,7 @@ export async function BlogIndex({ page }: { page: number }) {
         }
         current={null}
       />
-      <section className="pb-24">
-        <div className="mx-auto max-w-6xl px-6">
-          <PostGrid posts={shown} lang={lang} />
-          <Pagination lang={lang} page={page} pages={pages} />
-        </div>
-      </section>
+      <PostSection posts={shown} lang={lang} page={{ page, pages }} />
     </>
   );
 }

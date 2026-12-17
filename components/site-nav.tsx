@@ -246,7 +246,8 @@ export function SiteNav({ blog = false }: { blog?: boolean }) {
   const mobileProduct = pm.flatMap((col) => col.items.map((i) => ({ href: i.href, label: i.label, icon: i.icon })));
 
   return (
-    <header className="sticky top-0 z-40 border-b border-line bg-white/80 backdrop-blur-md">
+    // the name keeps the header still above the blog's view transitions (globals.css)
+    <header className="sticky top-0 z-40 border-b border-line bg-white/80 backdrop-blur-md" style={{ viewTransitionName: "site-header" }}>
       <div className="mx-auto flex h-16 max-w-6xl items-center gap-7 px-6">
         <Brand />
         <nav className="hidden items-center gap-6 lg:flex">
@@ -289,6 +290,7 @@ export function SiteNav({ blog = false }: { blog?: boolean }) {
             <Link
               key={l.href}
               href={l.href}
+              transitionTypes={l.href === "/blog" ? ["blog"] : undefined}
               className="text-[14.5px] font-medium text-ink-2 transition-colors hover:text-ink"
             >
               {l.label}
@@ -353,6 +355,7 @@ export function SiteNav({ blog = false }: { blog?: boolean }) {
             <Link
               key={l.href}
               href={l.href}
+              transitionTypes={l.href === "/blog" ? ["blog"] : undefined}
               onClick={() => setOpen(false)}
               className="block py-2.5 text-[15px] font-medium text-ink-2"
             >

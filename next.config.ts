@@ -156,6 +156,13 @@ const nextConfig: NextConfig = {
   output: "standalone",
   // Don't advertise the framework or its version (X-Powered-By: Next.js)
   poweredByHeader: false,
+  /* React's <ViewTransition> on route changes – the blog's animated
+     navigation (topic switch, opening an article). Only navigations that
+     carry the "blog" transition type animate; every other page changes as
+     before. See "Blog: animated navigation" in app/globals.css. */
+  experimental: {
+    viewTransition: true,
+  },
   async headers() {
     return [{ source: "/:path*", headers: securityHeaders }];
   },

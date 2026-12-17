@@ -238,3 +238,74 @@
   .so-article .summary { padding: 20px 18px; }
   .so-article .row { font-size: 0.9rem; }
 }
+
+/* ── Motion (team chat, 17.12.2026: the article felt "wooden") ───────────── */
+
+/* Opened from outside: the breadcrumbs and the header rise in one after
+   another, then the text. Not after an in-site navigation (<html data-nav>),
+   where the view transition brings the article in (globals.css). */
+@media (prefers-reduced-motion: no-preference) {
+  html:not([data-nav]) .so-article .crumbs,
+  html:not([data-nav]) .so-article header.art > * {
+    opacity: 0;
+    animation: focus-in 0.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  }
+  html:not([data-nav]) .so-article header.art > .eyebrow { display: inline-block; animation-delay: 0.06s; }
+  html:not([data-nav]) .so-article header.art > h1 { animation-delay: 0.12s; }
+  html:not([data-nav]) .so-article header.art > .dek { animation-delay: 0.2s; }
+  html:not([data-nav]) .so-article header.art > .meta { animation-delay: 0.28s; }
+  /* the text itself: no blur on something this big */
+  html:not([data-nav]) .so-article .wrap.grid {
+    opacity: 0;
+    animation: fade-up 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.36s forwards;
+  }
+
+  /* blocks below the fold rise in as they come into view
+     (components/blog/article-enhancer.tsx adds .rv, then .in) */
+  .so-article .rv {
+    opacity: 0;
+    transform: translateY(18px);
+    transition:
+      opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+      transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .so-article .rv.in {
+    opacity: 1;
+    transform: none;
+  }
+
+  /* contents: the marker moves with the reading */
+  .so-article .toc a { transition: color 0.25s, border-color 0.25s; }
+
+  /* cards and boxes answer the pointer */
+  .so-article .rel a,
+  .so-article .countries a {
+    transition: border-color 0.25s, transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s;
+  }
+  .so-article .rel a:hover,
+  .so-article .countries a:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 14px 30px -18px rgba(90, 25, 181, 0.45);
+  }
+  .so-article .btn { transition: background-color 0.2s, transform 0.2s; }
+  .so-article .btn:active { transform: scale(0.97); }
+
+  /* the FAQ opens and closes smoothly where the browser can animate a
+     height to auto; elsewhere it just opens */
+  .so-article details { interpolate-size: allow-keywords; }
+  .so-article details::details-content {
+    height: 0;
+    overflow: clip;
+    transition:
+      height 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+      content-visibility 0.35s allow-discrete;
+  }
+  .so-article details[open]::details-content { height: auto; }
+}
+
+/* a link to another blog page, clicked and on its way */
+.so-article a.is-pending { opacity: 0.55; transition: opacity 0.2s 0.1s; }
+
+@media print {
+  .so-article .rv { opacity: 1; transform: none; }
+}

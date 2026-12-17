@@ -190,6 +190,7 @@ export async function SiteFooter({ blog = false }: { blog?: boolean }) {
                   <Link
                     key={link.label}
                     href={link.href}
+                    transitionTypes={link.href.startsWith("/blog") ? ["blog"] : undefined}
                     className="block py-2.5 text-[13.5px] text-white/60 transition-colors hover:text-white sm:py-1"
                   >
                     {link.label}
