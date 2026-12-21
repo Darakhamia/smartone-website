@@ -1,0 +1,174 @@
+{
+  "slug": "fondo-de-caja",
+  "lang": "es",
+  "title": "Fondo de caja: cuánto dejar al abrir, y en qué monedas",
+  "seoTitle": "Fondo de caja: cuánto dejar al abrir y en qué monedas | SmartOne",
+  "description": "Cómo calcular el fondo de caja de tu negocio, qué billetes y monedas tener, cómo contarlo al abrir y al cerrar, y cómo evitar que se gaste como si fuera recaudación.",
+  "ogTitle": "Fondo de caja: cuánto dejar al abrir, y en qué monedas",
+  "ogDescription": "Cómo calcular el fondo de caja de tu negocio, qué billetes y monedas tener, cómo contarlo al abrir y al cerrar, y cómo evitar que se gaste como si fuera recaudación.",
+  "dek": "Con poco fondo no puedes dar cambio a las nueve de la mañana. Con demasiado, la caja es una caja fuerte. Así se llega a una cifra y así se mantiene limpia.",
+  "topic": "gestion-de-caja",
+  "topicName": "Gestión de caja",
+  "datePublished": "2027-01-06",
+  "dateModified": "2027-01-06",
+  "readMinutes": 6,
+  "jsonLd": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://smartoneglobal.com/blog/fondo-de-caja#article",
+      "headline": "Fondo de caja: cuánto dejar al abrir, y en qué monedas",
+      "description": "Cómo calcular el fondo de caja de tu negocio, qué billetes y monedas tener, cómo contarlo al abrir y al cerrar, y cómo evitar que se gaste como si fuera recaudación.",
+      "image": [
+        "https://smartoneglobal.com/blog/img/fondo-de-caja-1200x630.png"
+      ],
+      "datePublished": "2027-01-06",
+      "dateModified": "2027-01-06",
+      "inLanguage": "es",
+      "author": {
+        "@type": "Organization",
+        "name": "SmartOne",
+        "url": "https://smartoneglobal.com"
+      },
+      "publisher": {
+        "@id": "https://smartoneglobal.com/#organization"
+      },
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://smartoneglobal.com/blog#blog",
+        "name": "SmartOne Blog",
+        "url": "https://smartoneglobal.com/blog"
+      },
+      "articleSection": "Gestión de caja",
+      "keywords": [
+        "fondo de caja",
+        "cuánto dinero dejar en la caja",
+        "cambio para la caja",
+        "fondo de caja de un comercio"
+      ],
+      "mainEntityOfPage": "https://smartoneglobal.com/blog/fondo-de-caja",
+      "about": [
+        "fondo de caja",
+        "gestión de caja",
+        "manejo de efectivo"
+      ],
+      "citation": [
+        "https://www.bde.es/f/webbe/GAP/Secciones/SalaPrensa/NotasInformativas/26/presbe2026-100.pdf",
+        "https://www.ecb.europa.eu/press/use-of-cash/pdf/ecb.uccea202608.en.pdf"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://smartoneglobal.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://smartoneglobal.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Gestión de caja",
+          "item": "https://smartoneglobal.com/blog/topic/gestion-de-caja"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Fondo de caja: cuánto dejar al abrir, y en qué monedas"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Cuánto fondo de caja hay que dejar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El suficiente para dar cambio durante la primera hora sin abrir una bolsa nueva de monedas. Un punto de partida práctico es el importe del cambio que das en tu hora punta de la mañana, en billetes pequeños y monedas, y ajustarlo después de una semana de días reales."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué monedas tiene que llevar el fondo de caja?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Las que crean tus precios. Si tus precios acaban en 0,50 necesitas muchas monedas de 50 céntimos; si acaban en 0,95, necesitas monedas de 5 céntimos. Apunta durante una semana qué cambio diste de verdad y monta el fondo con eso."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿El fondo tiene que cambiar los días fuertes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Días de mercado, días de evento y el primero después de un festivo piden más cambio pequeño. Ten una segunda bolsa ya contada en vez de improvisar sacando de la caja fuerte."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿El fondo de caja forma parte de la recaudación?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. El fondo entra al abrir y sale al cerrar. La recaudación es lo que hay en el cajón por encima del fondo. Mezclarlos es el motivo más habitual de que un cierre no cuadre."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Hace falta fondo de caja si casi todo el mundo paga con tarjeta?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Normalmente sí, solo que más pequeño. El efectivo sigue siendo el medio de pago principal para buena parte de la clientela, así que un negocio sin cambio pierde la venta o regala dinero."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Quién puede cambiar el importe del fondo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Una sola persona, y por escrito. Un fondo que cambia cada mañana hace imposible comprobar el cierre de la tarde."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "name": "Cómo calcular el fondo de caja",
+      "inLanguage": "es",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Mide tu hora punta de la mañana",
+          "text": "Cuenta cuántas ventas en efectivo haces en la primera hora fuerte y con qué ticket medio."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Estima el cambio que das",
+          "text": "Calcula el cambio de esas ventas: si la clientela paga con billetes grandes, hace falta más fondo que si paga cerca del precio."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Redondea y anótalo",
+          "text": "Sube hasta una cifra que se cuente rápido y escríbela: el fondo es el mismo todas las mañanas."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Pruébalo una semana",
+          "text": "Si te quedaste sin cambio, súbelo. Si un tercio no se movió en toda la semana, bájalo."
+        }
+      ]
+    }
+  ],
+  "html": "<div class=\"wrap\">\n  <nav class=\"crumbs\" aria-label=\"Ruta\"><ol><li><a href=\"/\">Inicio</a></li><li><a href=\"/blog\">Blog</a></li><li><a href=\"/blog/topic/gestion-de-caja\">Gestión de caja</a></li></ol></nav>\n\n  <header class=\"art\">\n    <span class=\"eyebrow\">Gestión de caja</span>\n    <h1>Fondo de caja: cuánto dejar al abrir, y en qué monedas</h1>\n    <p class=\"dek\">Con poco fondo no puedes dar cambio a las nueve de la mañana. Con demasiado, la caja es una caja fuerte. Así se llega a una cifra y así se mantiene limpia.</p>\n    <div class=\"meta\"><span>Por <b>equipo de SmartOne</b></span><span>Revisado por <b>Alex Tkach, Head of Product</b></span><span>Actualizado <time datetime=\"2027-01-06\">6 de enero de 2027</time></span><span>6 min de lectura</span></div>\n    \n  </header>\n</div>\n\n<div class=\"wrap grid\">\n<article>\n  <section class=\"summary\" aria-labelledby=\"sum\">\n    <span class=\"eyebrow\" id=\"sum\">Respuesta corta</span>\n    <p class=\"answer\">El fondo de caja es el dinero que dejas en el cajón antes del primer cliente para poder dar cambio. Calcúlalo sobre tu hora punta de la mañana, tenlo sobre todo en billetes pequeños y en las monedas que piden tus precios, cuéntalo al abrir y al cerrar, y no dejes que se gaste como recaudación. Escribe la cifra y mantenla igual cada día: un fondo que cambia a diario hace imposible comprobar el cierre.</p>\n    <ul>\n      <li>Parte del cambio que diste la semana pasada, no de una cifra redonda.</li>\n      <li>El fondo entra al abrir y sale al cerrar, siempre.</li>\n      <li>Ten una segunda bolsa ya contada para los días fuertes.</li>\n    </ul>\n  </section>\n  \n\n  <h2 id=\"que\">¿Qué es el fondo de caja?</h2>\n  <p>Es el cambio con el que empiezas: billetes y monedas en el cajón antes de abrir, puestos ahí para darlos, no para ganarlos. No es facturación, no es caja chica y no es de quien esté en el turno. Al cerrar vuelve a la misma cifra, y todo lo que haya por encima es la recaudación en efectivo del día.</p>\n  <p>El efectivo sigue pesando incluso en un negocio con mucha tarjeta. En España es el medio de pago principal para el 57&nbsp;% de la población cuando compra en establecimientos físicos, y en el 31&nbsp;% de los pequeños negocios todavía representa la mayor parte de la facturación.</p>\n  <p class=\"srcline\">Fuente: Banco de España, Estudio sobre hábitos en el uso del efectivo 2026.</p>\n  \n\n  <h2 id=\"cuanto\">¿Cuánto fondo necesitas?</h2>\n  <p>No hay una cifra universal, porque depende de tus precios y de cómo arranca tu primera hora. Un método que funciona:</p>\n  <ol class=\"steps\">\n    <li>Toma tu hora punta de la mañana: cuántas ventas en efectivo y con qué ticket medio.</li>\n    <li>Estima el cambio que das en esas ventas. Donde la clientela paga con billetes grandes hace falta más fondo que donde paga cerca del precio.</li>\n    <li>Redondea hacia arriba hasta una cifra que puedas contar rápido, y anótala.</li>\n    <li>Pruébala una semana. Si te quedaste sin cambio, súbela. Si un tercio no se movió, bájala.</li>\n  </ol>\n  <div class=\"example\">\n    <span class=\"tag\">Ejemplo ilustrativo</span>\n    <p style=\"margin-top:12px\">Una panadería vende 40 artículos en su primera hora, la mitad en efectivo, a 4&nbsp;€ de media. La mayoría paga cerca del precio, pero alrededor de un tercio saca un billete de 20&nbsp;€, y cada uno de esos se lleva unos 16&nbsp;€ de cambio. Son unos 110&nbsp;€ de cambio en la primera hora, casi todo en billetes pequeños y monedas. Un fondo de 150&nbsp;€ lo cubre con margen; uno de 100&nbsp;€ se acaba antes que la cola.</p>\n  </div>\n  \n\n  <h2 id=\"monedas\">¿Qué billetes y qué monedas?</h2>\n  <p>Lo deciden tus precios, no la costumbre. Los precios que acaban en 0,50 se comen las monedas de 50 céntimos; los que acaban en 0,95, las de 5 céntimos; los precios redondos piden muchas menos monedas y más billetes pequeños.</p>\n  <ul class=\"check\">\n    <li><strong>Apunta el cambio que diste de verdad</strong> durante una semana, por denominación. Esa lista es tu fondo.</li>\n    <li><strong>Mantén el fondo en una composición fija</strong>, para que contarlo lleve un minuto y no cinco.</li>\n    <li><strong>Ten una bolsa de repuesto</strong>, contada y precintada, para los días de mercado y el día después de un festivo.</li>\n    <li><strong>Redondea tus precios</strong> si las monedas son un problema diario. Sale más barato que un segundo viaje al banco.</li>\n  </ul>\n  <p>Dar mal el cambio es lo que más preocupa a los negocios del efectivo: en la zona del euro, el 32&nbsp;% señala los errores al dar cambio, por delante de la seguridad, con un 29&nbsp;%. Un fondo montado con datos reales de cambio es la solución más simple.</p>\n  <p class=\"srcline\">Fuente: Banco Central Europeo, uso del efectivo por parte de las empresas de la zona del euro en 2026.</p>\n\n  <h2 id=\"contar\">Contarlo al abrir y al cerrar</h2>\n  <ol class=\"steps\">\n    <li><b>Al abrir:</b> cuenta el fondo dentro del cajón, por denominación, y anota el total.</li>\n    <li><b>Durante el día:</b> si sacas dinero para un proveedor o un taxi, deja una nota en el cajón con cuánto y para qué.</li>\n    <li><b>Al cerrar:</b> saca y cuenta primero el fondo, y apártalo. Lo que queda es recaudación en efectivo.</li>\n    <li><b>Después compara</b> esa recaudación con las ventas en efectivo registradas en tu caja o tu dispositivo, y anota la diferencia en lugar de taparla de tu bolsillo.</li>\n  </ol>\n  <p>La rutina completa del cierre, con tarjetas y devoluciones, está en <a href=\"/blog/arqueo-de-caja\" data-planned>Arqueo de caja: por qué no cuadran la caja, las tarjetas y el efectivo</a>.</p>\n\n  <h2 id=\"reglas\">Cuatro reglas que mantienen limpio el fondo</h2>\n  <div class=\"tpl\">\n    <div class=\"head\"><b>Para colgar junto a la caja</b><button class=\"copy\" data-for=\"r\">Copiar texto</button></div>\n    <pre id=\"r\">1. El fondo es la misma cantidad todas las mañanas. Si cambia, lo cambia el responsable y por escrito.\n2. Nada sale del cajón sin una nota dentro del cajón: cuánto, para qué y quién.\n3. El fondo se cuenta antes que la recaudación, nunca después.\n4. Las diferencias se anotan el mismo día, con el turno y quien cerró.</pre>\n  </div>\n  <div class=\"icta\">\n    <p>¿Quieres que el efectivo y la tarjeta acaben en una sola cifra?</p>\n    <a class=\"btn btn-p\" href=\"/contact\" data-talk data-track=\"cta-talk-to-us\" data-location=\"blog-mid\" data-page=\"fondo-de-caja\">Habla con nosotros</a>\n  </div>\n\n  <h2 id=\"smartone\">El efectivo en el mismo dispositivo que la tarjeta</h2>\n  <p>SmartOne registra la venta en efectivo en el mismo dispositivo que cobra la tarjeta, así que el día tiene un total en lugar de dos versiones. Tus productos y precios se cargan una vez, lo que saca la aritmética del cambio de la cola, y el día se cierra en el propio dispositivo. El Merchant Portal muestra la facturación, el ticket medio, cómo han pagado tus clientes y los productos más vendidos del periodo que elijas. Para cobrar con tarjeta, el dispositivo necesita cobertura móvil.</p>\n  \n\n  <h3 id=\"precios\">Precios de SmartOne en España</h3>\n  <p>Los precios y los planes cambian según el país, por eso los mantenemos en una página por país: <a href=\"/pricing?country=es&amp;lang=es\">precios de SmartOne en España</a>.</p>\n  <aside class=\"local\" aria-label=\"Vender en España\" style=\"margin-top:22px;border:1px solid var(--line);border-left:4px solid var(--accent,#5b3df5);border-radius:14px;padding:18px 22px\">\n    <p style=\"margin:0\"><b>¿Vendes en España?</b> SmartOne está preparado para Verifactu, así que el cobro con tarjeta, la caja y el ticket salen del mismo dispositivo. ¿Quieres saber qué pedirle a tu proveedor antes de firmar? Empieza por <a href=\"/blog/tpv-verifactu\" data-planned>qué significa que un TPV cumple VeriFactu</a>; si lo que buscas son plazos y a quién obliga, está en <a href=\"/blog/verifactu-obligatorio\" data-planned>¿VeriFactu es obligatorio?</a>.</p>\n  </aside>\n\n  <h2 id=\"faq\">Preguntas sobre el fondo de caja</h2>\n  <div>\n    <details open><summary>¿Cuánto fondo de caja hay que dejar?</summary><p>El suficiente para dar cambio durante la primera hora sin abrir una bolsa nueva de monedas. Un punto de partida práctico es el importe del cambio que das en tu hora punta de la mañana, en billetes pequeños y monedas, y ajustarlo después de una semana de días reales.</p></details>\n    <details><summary>¿Qué monedas tiene que llevar el fondo de caja?</summary><p>Las que crean tus precios. Si tus precios acaban en 0,50 necesitas muchas monedas de 50 céntimos; si acaban en 0,95, necesitas monedas de 5 céntimos. Apunta durante una semana qué cambio diste de verdad y monta el fondo con eso.</p></details>\n    <details><summary>¿El fondo tiene que cambiar los días fuertes?</summary><p>Sí. Días de mercado, días de evento y el primero después de un festivo piden más cambio pequeño. Ten una segunda bolsa ya contada en vez de improvisar sacando de la caja fuerte.</p></details>\n    <details><summary>¿El fondo de caja forma parte de la recaudación?</summary><p>No. El fondo entra al abrir y sale al cerrar. La recaudación es lo que hay en el cajón por encima del fondo. Mezclarlos es el motivo más habitual de que un cierre no cuadre.</p></details>\n    <details><summary>¿Hace falta fondo de caja si casi todo el mundo paga con tarjeta?</summary><p>Normalmente sí, solo que más pequeño. El efectivo sigue siendo el medio de pago principal para buena parte de la clientela, así que un negocio sin cambio pierde la venta o regala dinero.</p></details>\n    <details><summary>¿Quién puede cambiar el importe del fondo?</summary><p>Una sola persona, y por escrito. Un fondo que cambia cada mañana hace imposible comprobar el cierre de la tarde.</p></details>\n  </div>\n\n  <h2 id=\"sources\" style=\"font-size:1.2rem\">Fuentes</h2>\n  <ul class=\"sources\">\n    <li>Banco de España, <a href=\"https://www.bde.es/f/webbe/GAP/Secciones/SalaPrensa/NotasInformativas/26/presbe2026-100.pdf\">nota de prensa del Estudio sobre hábitos en el uso del efectivo 2026</a> (quinta edición, publicada el 26 de octubre de 2026): 5.038 entrevistas a ciudadanos y 1.619 a pequeños comercios y hostelería; el efectivo es el medio principal para el 57&nbsp;% de la población en establecimientos físicos y supone la mayor parte de la facturación en el 31&nbsp;% de los negocios. Consultado el 20 de diciembre de 2026.</li>\n    <li>Banco Central Europeo, <a href=\"https://www.ecb.europa.eu/press/use-of-cash/pdf/ecb.uccea202608.en.pdf\">Use of cash by companies in the euro area in 2026</a> (uso del efectivo por parte de las empresas de la zona del euro): 8.205 empresas, de febrero a abril de 2026; p. 5, errores al dar cambio y otras preocupaciones sobre el efectivo. Dato de la zona del euro, no de España. Consultado el 20 de diciembre de 2026.</li>\n    <li>Ejemplo del fondo: cifras ilustrativas, no una recomendación para tu negocio.</li>\n  </ul>\n\n  <section class=\"cta\" id=\"talk\" aria-labelledby=\"ctah\">\n    <div>\n      <h2 id=\"ctah\">Un dispositivo para el efectivo, la tarjeta y el cierre</h2>\n      <p>Cuéntanos cómo son tus mañanas y cómo te pagan. Te enseñamos el dispositivo y te enviamos los precios para España.</p>\n      <a class=\"btn\" href=\"/contact\" data-talk data-track=\"cta-talk-to-us\" data-location=\"blog-end\" data-page=\"fondo-de-caja\">Habla con nosotros</a>\n    </div>\n    <!--device-->\n  </section>\n</article>\n\n<aside class=\"rail\" aria-label=\"En esta página\">\n  <div class=\"rail-in\">\n    <nav class=\"toc\"><b>En esta página</b><ol>\n      <li><a href=\"#que\">Qué es el fondo de caja</a></li>\n      <li><a href=\"#cuanto\">Cuánto</a></li>\n      <li><a href=\"#monedas\">Qué billetes y monedas</a></li>\n      <li><a href=\"#contar\">Contarlo al abrir y al cerrar</a></li>\n      <li><a href=\"#reglas\">Reglas que lo mantienen limpio</a></li>\n      <li><a href=\"#smartone\">En el dispositivo</a></li>\n      <li><a href=\"#faq\">Preguntas</a></li>\n    </ol></nav>\n    <div class=\"rcta\"><strong>Efectivo y tarjeta en un solo total</strong>Registra la venta en efectivo en el mismo dispositivo que cobra la tarjeta y cierra el día una vez.<a class=\"btn btn-p\" href=\"/contact\" data-talk data-track=\"cta-talk-to-us\" data-location=\"blog-rail\" data-page=\"fondo-de-caja\">Habla con nosotros</a><a class=\"rlink\" href=\"/pricing?country=es&amp;lang=es\">Ver precios en España</a></div>\n  </div>\n</aside>\n</div>\n\n<section class=\"related\"><div class=\"wrap\">\n  <h2>Sigue leyendo</h2>\n  <div class=\"rel\">\n    <a href=\"/blog/arqueo-de-caja\" data-planned><small>Gestión de caja</small><span>Arqueo de caja: por qué no cuadra el cierre</span></a>\n    <a href=\"/blog/datafono-o-tpv\" data-planned><small>Cómo elegir datáfono</small><span>Datáfono, TPV o caja registradora: qué necesitas</span></a>\n    <a href=\"/blog/contrato-de-datafono\" data-planned><small>Cómo elegir datáfono</small><span>Contrato de datáfono: qué leer antes de firmar</span></a>\n  </div>\n</div></section>",
+  "stickyHtml": "<div class=\"mcta\"><span>¿Efectivo y tarjeta en un solo total?</span><a class=\"btn btn-p btn-s\" href=\"/contact\" data-talk data-track=\"cta-talk-to-us\" data-location=\"blog-sticky\" data-page=\"fondo-de-caja\">Habla con nosotros</a></div>"
+}

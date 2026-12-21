@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ViewTransition } from "react";
 import { PendingVeil } from "@/components/blog/link-pending";
 import { TopicChips } from "@/components/blog/topic-chips";
-import { formatDate, liveTopics, topicIn, type BlogPost } from "@/lib/blog/posts";
+import { formatDate, listedTopics, type BlogPost } from "@/lib/blog/posts";
 import { tr } from "@/lib/dictionaries";
 import type { Lang } from "@/lib/countries";
 import { SITE_URL } from "@/lib/site";
@@ -44,7 +44,7 @@ export function BlogHeading({
   current: string | null;
   crumbs?: { name: string; href?: string }[];
 }) {
-  const topics = liveTopics().map((t) => topicIn(t, lang));
+  const topics = listedTopics(lang);
   return (
     <>
       <ViewTransition enter={IN} exit={OUT} default="none">

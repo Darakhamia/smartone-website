@@ -1,0 +1,139 @@
+{
+  "slug": "tpv-verifactu",
+  "lang": "es",
+  "title": "¿Qué TPV cumple VeriFactu? Lo que hay que pedir antes de firmar",
+  "seoTitle": "¿Qué TPV cumple VeriFactu? Qué pedir al proveedor | SmartOne",
+  "description": "No existe un TPV certificado por Hacienda. Qué significa que un TPV cumple VeriFactu, qué documento pedir al proveedor y qué comprobar en el ticket antes de contratar.",
+  "ogTitle": "¿Qué TPV cumple VeriFactu? Lo que hay que pedir antes de firmar",
+  "ogDescription": "No existe un TPV certificado por Hacienda. Qué significa que un TPV cumple VeriFactu, qué documento pedir al proveedor y qué comprobar en el ticket antes de contratar.",
+  "dek": "«TPV homologado por Hacienda» no existe. Lo que sí existe es la declaración responsable del fabricante, y unas cuantas preguntas que conviene hacer antes de firmar nada.",
+  "topic": "verifactu",
+  "topicName": "VeriFactu",
+  "datePublished": "2026-12-22",
+  "dateModified": "2026-12-22",
+  "readMinutes": 7,
+  "jsonLd": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://smartoneglobal.com/blog/tpv-verifactu#article",
+      "headline": "¿Qué TPV cumple VeriFactu? Lo que hay que pedir antes de firmar",
+      "description": "No existe un TPV certificado por Hacienda. Qué significa que un TPV cumple VeriFactu, qué documento pedir al proveedor y qué comprobar en el ticket antes de contratar.",
+      "image": [
+        "https://smartoneglobal.com/blog/img/tpv-verifactu-1200x630.png"
+      ],
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "inLanguage": "es",
+      "author": {
+        "@type": "Organization",
+        "name": "SmartOne",
+        "url": "https://smartoneglobal.com"
+      },
+      "publisher": {
+        "@id": "https://smartoneglobal.com/#organization"
+      },
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://smartoneglobal.com/blog#blog",
+        "name": "SmartOne Blog",
+        "url": "https://smartoneglobal.com/blog"
+      },
+      "articleSection": "VeriFactu",
+      "keywords": [
+        "tpv verifactu",
+        "verifactu software tpv",
+        "tpv con verifactu",
+        "caja registradora verifactu"
+      ],
+      "mainEntityOfPage": "https://smartoneglobal.com/blog/tpv-verifactu",
+      "about": [
+        "VeriFactu",
+        "TPV",
+        "sistemas informáticos de facturación"
+      ],
+      "citation": [
+        "https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu/preguntas-frecuentes/certificacion-sistemas-informaticos-declaracion-responsable.html",
+        "https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu/preguntas-frecuentes/cuestiones-generales-objeto.html",
+        "https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu/preguntas-frecuentes/sistemas-verifactu.html",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2023-24840",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2024-22138",
+        "https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu/nota-informativa-ampliacion-plazo-adaptacion-facturacion.html"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://smartoneglobal.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://smartoneglobal.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "VeriFactu",
+          "item": "https://smartoneglobal.com/blog/topic/verifactu"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "¿Qué TPV cumple VeriFactu? Lo que hay que pedir antes de firmar"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Existe un TPV homologado o certificado por Hacienda?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. La Agencia Tributaria no certifica ni homologa programas ni equipos, y no hay un registro previo. Es el fabricante quien declara que su sistema cumple el reglamento mediante una declaración responsable."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué le pido a mi proveedor de TPV?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La declaración responsable del fabricante para la versión que vas a usar, en qué modalidad funciona (VERI*FACTU o no VERI*FACTU), si los tickets llevan QR y si la adaptación está incluida en el precio o se cobra aparte."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Mi caja registradora actual vale para VeriFactu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depende del fabricante: si emite facturas o tickets con un programa informático, ese programa tiene que estar adaptado. Pregunta a tu proveedor si habrá actualización para tu modelo y en qué fecha."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿El ticket tiene que llevar un código QR?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, cuando el sistema esté adaptado. En modalidad VERI*FACTU el documento lleva además la frase «Factura verificable en la sede electrónica de la AEAT» o «VERI*FACTU»."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Hasta cuándo tengo tiempo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Según el plazo vigente que publica la Agencia Tributaria, los sistemas de facturación deben estar adaptados antes del 6 de octubre de 2028. Adaptarse antes es voluntario. El plazo ya se ha movido varias veces, así que comprueba la fecha vigente antes de planificar la inversión."
+          }
+        }
+      ]
+    }
+  ],
+  "html": "<div class=\"wrap\">\n  <nav class=\"crumbs\" aria-label=\"Ruta\"><ol><li><a href=\"/\">Inicio</a></li><li><a href=\"/blog\">Blog</a></li><li><a href=\"/blog/topic/verifactu\">VeriFactu</a></li></ol></nav>\n\n  <header class=\"art\">\n    <span class=\"eyebrow\">VeriFactu</span>\n    <h1>¿Qué TPV cumple VeriFactu? Lo que hay que pedir antes de firmar</h1>\n    <p class=\"dek\">«TPV homologado por Hacienda» no existe. Lo que sí existe es la declaración responsable del fabricante, y unas cuantas preguntas que conviene hacer antes de firmar nada.</p>\n    <div class=\"meta\"><span>Por <b>equipo de SmartOne</b></span><span>Revisado por <b>Alex Tkach, Head of Product</b></span><span>Actualizado <time datetime=\"2026-12-22\">22 de diciembre de 2026</time></span><span>7 min de lectura</span></div>\n    \n  </header>\n</div>\n\n<div class=\"wrap grid\">\n<article>\n  <section class=\"summary\" aria-labelledby=\"sum\">\n    <span class=\"eyebrow\" id=\"sum\">Respuesta corta</span>\n    <p class=\"answer\">Ningún TPV está «homologado por Hacienda»: la Agencia Tributaria no certifica ni homologa programas. Un TPV cumple VeriFactu cuando su fabricante firma una declaración responsable de que el sistema cumple el reglamento, genera los registros de facturación con su huella, imprime el código QR en la factura o el ticket y funciona en una de las dos modalidades. Eso es lo que hay que pedir por escrito antes de firmar.</p>\n    <ul>\n      <li>Pide la declaración responsable del fabricante, no un «certificado».</li>\n      <li>Pregunta en qué modalidad funciona: VERI*FACTU o no VERI*FACTU.</li>\n      <li>Comprueba que el ticket sale con QR y que la adaptación está incluida.</li>\n    </ul>\n  </section>\n  \n\n  <h2 id=\"homologado\">¿Existe un TPV homologado por Hacienda?</h2>\n  <p>No. A la pregunta de si un sistema informático de facturación necesita algún tipo de certificación externa, la Agencia Tributaria responde que no: no certifica ni homologa programas, y tampoco existe un registro previo de sistemas autorizados. Lo que el reglamento exige es una <b>declaración responsable</b> del productor, es decir, una auto-certificación del propio fabricante.</p>\n  <p>Por eso, cuando un anuncio dice «TPV homologado por la Agencia Tributaria», está vendiendo algo que no existe. No significa que el TPV no sirva; significa que esa frase no prueba nada.</p>\n  \n\n  <h2 id=\"cumple\">¿Qué significa que un TPV cumple VeriFactu?</h2>\n  <p>Que el sistema hace lo que pide el Real Decreto 1007/2023 y la Orden HAC/1177/2024. En la práctica, cuatro cosas:</p>\n  <ul class=\"check\">\n    <li><strong>Genera un registro de facturación por cada factura o ticket</strong>, encadenado con el anterior mediante una huella o «hash».</li>\n    <li><strong>No permite alterar ni borrar</strong> esos registros una vez creados.</li>\n    <li><strong>Imprime el código QR</strong> en la factura y en el ticket, para que el cliente pueda comprobarlos en la sede electrónica.</li>\n    <li><strong>Funciona en una de las dos modalidades:</strong> enviando los registros a la Agencia Tributaria (VERI*FACTU) o conservándolos firmados en el propio sistema, con registro de eventos (no VERI*FACTU).</li>\n  </ul>\n  <div class=\"tbl\"><table>\n    <thead><tr><th></th><th>Modalidad VERI*FACTU</th><th>Modalidad no VERI*FACTU</th></tr></thead>\n    <tbody>\n      <tr><td>Registros de facturación</td><td>Se envían automáticamente a la Agencia Tributaria.</td><td>Se guardan en el sistema, sin enviarse.</td></tr>\n      <tr><td>Firma electrónica</td><td>No hace falta: basta la huella.</td><td>Obligatoria.</td></tr>\n      <tr><td>Registro de eventos</td><td>No hace falta.</td><td>Obligatorio.</td></tr>\n      <tr><td>En el documento</td><td>QR y la frase «Factura verificable en la sede electrónica de la AEAT» o «VERI*FACTU».</td><td>QR.</td></tr>\n    </tbody>\n    <caption>Fuente: Real Decreto 1007/2023, artículo 16; Orden HAC/1177/2024, artículo 20; preguntas frecuentes de la AEAT.</caption>\n  </table></div>\n  <p>Las dos modalidades cumplen. Cuál te conviene depende de cómo lleves la contabilidad, así que decídelo con tu gestoría y no con el comercial del TPV.</p>\n\n  <h2 id=\"pedir\">¿Qué hay que pedirle al proveedor?</h2>\n  <ol class=\"steps\">\n    <li><b>La declaración responsable del fabricante</b>, referida a la versión del sistema que vas a usar. Por escrito, no de palabra.</li>\n    <li><b>La modalidad</b> en la que funciona el sistema, y si se puede cambiar más adelante.</li>\n    <li><b>Un ticket de ejemplo</b> ya adaptado, con el QR impreso.</li>\n    <li><b>La fecha de la actualización</b> si el sistema todavía no está adaptado, y qué pasa con tu equipo actual.</li>\n    <li><b>El precio</b>: si la adaptación va incluida, si sube la cuota mensual y durante cuánto tiempo mantienen esa cuota.</li>\n    <li><b>Qué pasa si te vas</b>: cómo exportas tus registros de facturación y en qué formato.</li>\n  </ol>\n  <div class=\"icta\">\n    <p>¿Quieres que revisemos juntos lo que te ha ofrecido tu proveedor?</p>\n    <a class=\"btn btn-p\" href=\"/contact\" data-talk data-track=\"cta-talk-to-us\" data-location=\"blog-mid\" data-page=\"tpv-verifactu\">Habla con nosotros</a>\n  </div>\n\n  <h2 id=\"ticket\">¿Qué se ve en el ticket cuando el sistema cumple?</h2>\n  <p>El cliente ve un código QR. Con él puede comprobar el documento en la sede electrónica de la Agencia Tributaria. En modalidad VERI*FACTU, además, aparece la frase «Factura verificable en la sede electrónica de la AEAT» o la palabra «VERI*FACTU».</p>\n  <p>El ticket de caja es una factura simplificada, así que el TPV que lo emite entra en el reglamento igual que el programa que hace facturas completas. Si vendes en mostrador, esto te afecta aunque no emitas una sola factura con todos los datos del cliente.</p>\n  <p class=\"srcline\">Fuente: preguntas frecuentes de la Agencia Tributaria; Real Decreto 1007/2023.</p>\n\n  <h2 id=\"lista\">Lista de comprobación antes de firmar</h2>\n  <div class=\"tpl\">\n    <div class=\"head\"><b>Para llevar a la reunión con el proveedor</b><button class=\"copy\" data-for=\"chk\">Copiar texto</button></div>\n    <pre id=\"chk\">1. ¿Me entregáis la declaración responsable del fabricante, por escrito, para la versión que voy a usar?\n2. ¿En qué modalidad funciona: VERI*FACTU o no VERI*FACTU? ¿Puedo cambiar después?\n3. ¿Me enseñáis un ticket real ya adaptado, con el QR?\n4. Si mi equipo actual no se adapta, ¿qué me ofrecéis y en qué fecha?\n5. ¿La adaptación está incluida en el precio o se cobra aparte?\n6. ¿Cómo exporto mis registros de facturación si cambio de proveedor?\n7. ¿Qué pasa si el sistema se queda sin conexión durante el servicio?</pre>\n  </div>\n  \n\n  <h2 id=\"smartone\">SmartOne: cobro, caja y ticket en un dispositivo</h2>\n  <p>SmartOne es un terminal de pago, una caja y una impresora de tickets en un solo dispositivo de mano. El cliente paga con tarjeta, con el móvil o en efectivo, y el ticket se imprime en el acto desde el mismo aparato. Tus productos y precios se cargan una vez, así que cobrar es cuestión de dos toques. En el Merchant Portal ves la facturación, el ticket medio, cómo han pagado tus clientes y los productos más vendidos del periodo que elijas, y cada liquidación aparece como importe bruto, comisión e importe neto. Los pagos con tarjeta se envían a tu cuenta bancaria de siempre al siguiente día hábil. El dispositivo necesita cobertura móvil para cobrar con tarjeta.</p>\n  <p><b>VeriFactu:</b> SmartOne está preparado para VeriFactu. Cuéntanos cómo emites tus tickets hoy y lo repasamos contigo punto por punto, con esta misma lista.</p>\n  \n\n  <h3 id=\"precios\">Precios de SmartOne en España</h3>\n  <p>Los precios y los planes cambian según el país, por eso los mantenemos en una página por país: <a href=\"/pricing?country=es&amp;lang=es\">precios de SmartOne en España</a>.</p>\n\n  <h2 id=\"faq\">Preguntas frecuentes</h2>\n  <div>\n    <details open><summary>¿Existe un TPV homologado o certificado por Hacienda?</summary><p>No. La Agencia Tributaria no certifica ni homologa programas ni equipos, y no hay un registro previo. Es el fabricante quien declara que su sistema cumple el reglamento mediante una declaración responsable.</p></details>\n    <details><summary>¿Qué le pido a mi proveedor de TPV?</summary><p>La declaración responsable del fabricante para la versión que vas a usar, en qué modalidad funciona (VERI*FACTU o no VERI*FACTU), si los tickets llevan QR y si la adaptación está incluida en el precio o se cobra aparte.</p></details>\n    <details><summary>¿Mi caja registradora actual vale para VeriFactu?</summary><p>Depende del fabricante: si emite facturas o tickets con un programa informático, ese programa tiene que estar adaptado. Pregunta a tu proveedor si habrá actualización para tu modelo y en qué fecha.</p></details>\n    <details><summary>¿El ticket tiene que llevar un código QR?</summary><p>Sí, cuando el sistema esté adaptado. En modalidad VERI*FACTU el documento lleva además la frase «Factura verificable en la sede electrónica de la AEAT» o «VERI*FACTU».</p></details>\n    <details><summary>¿Hasta cuándo tengo tiempo?</summary><p>Según el plazo vigente que publica la Agencia Tributaria, los sistemas de facturación deben estar adaptados antes del 6 de octubre de 2028. Adaptarse antes es voluntario. El plazo ya se ha movido varias veces, así que comprueba la fecha vigente antes de planificar la inversión.</p></details>\n  </div>\n\n  <h2 id=\"sources\" style=\"font-size:1.2rem\">Fuentes</h2>\n  <ul class=\"sources\">\n    <li>Agencia Tributaria, <a href=\"https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu/preguntas-frecuentes/certificacion-sistemas-informaticos-declaracion-responsable.html\">preguntas frecuentes sobre certificación de los sistemas informáticos y declaración responsable</a>: Hacienda no certifica ni homologa programas; la declaración responsable es una auto-certificación del productor. Consultado el 11 de diciembre de 2026.</li>\n    <li>Agencia Tributaria, <a href=\"https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu/preguntas-frecuentes/cuestiones-generales-objeto.html\">preguntas frecuentes, cuestiones generales y objeto</a>: el reglamento se aplica a los sistemas usados para expedir facturas, incluidas las facturas simplificadas. Consultado el 11 de diciembre de 2026.</li>\n    <li>Agencia Tributaria, <a href=\"https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu/preguntas-frecuentes/sistemas-verifactu.html\">preguntas frecuentes sobre los sistemas VERI*FACTU</a>: diferencias entre las dos modalidades. Consultado el 11 de diciembre de 2026.</li>\n    <li><a href=\"https://www.boe.es/buscar/act.php?id=BOE-A-2023-24840\">Real Decreto 1007/2023</a>, reglamento de los sistemas informáticos de facturación: requisitos de los registros, huella y QR. Consultado el 11 de diciembre de 2026.</li>\n    <li><a href=\"https://www.boe.es/buscar/act.php?id=BOE-A-2024-22138\">Orden HAC/1177/2024</a>: especificaciones técnicas, contenido del QR y menciones en el documento. Consultado el 11 de diciembre de 2026.</li>\n    <li>Agencia Tributaria, <a href=\"https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu/nota-informativa-ampliacion-plazo-adaptacion-facturacion.html\">nota informativa sobre la ampliación del plazo de adaptación</a>: plazo vigente, antes del 6 de octubre de 2028, fijado por el Real Decreto-ley 43/2026. Consultado el 20 de diciembre de 2026; la convalidación del real decreto-ley no constaba en el BOE en esa fecha.</li>\n  </ul>\n\n  <section class=\"cta\" id=\"talk\" aria-labelledby=\"ctah\">\n    <div>\n      <h2 id=\"ctah\">Un dispositivo para cobrar y para el ticket</h2>\n      <p>Cuéntanos qué vendes y cómo te pagan tus clientes. Te enseñamos el dispositivo y te enviamos los precios de España.</p>\n      <a class=\"btn\" href=\"/contact\" data-talk data-track=\"cta-talk-to-us\" data-location=\"blog-end\" data-page=\"tpv-verifactu\">Habla con nosotros</a>\n    </div>\n    <!--device-->\n  </section>\n</article>\n\n<aside class=\"rail\" aria-label=\"En esta página\">\n  <div class=\"rail-in\">\n    <nav class=\"toc\"><b>En esta página</b><ol>\n      <li><a href=\"#homologado\">El TPV «homologado» no existe</a></li>\n      <li><a href=\"#cumple\">Qué significa que cumple</a></li>\n      <li><a href=\"#pedir\">Qué pedir al proveedor</a></li>\n      <li><a href=\"#ticket\">Qué mirar en el ticket</a></li>\n      <li><a href=\"#lista\">Lista antes de firmar</a></li>\n      <li><a href=\"#smartone\">SmartOne</a></li>\n      <li><a href=\"#faq\">Preguntas</a></li>\n    </ol></nav>\n    <div class=\"rcta\"><strong>Cobro, caja y ticket en un solo dispositivo</strong>Tarjeta, móvil y efectivo, con el ticket impreso en el momento.<a class=\"btn btn-p\" href=\"/contact\" data-talk data-track=\"cta-talk-to-us\" data-location=\"blog-rail\" data-page=\"tpv-verifactu\">Habla con nosotros</a><a class=\"rlink\" href=\"/pricing?country=es&amp;lang=es\">Ver precios en España</a></div>\n  </div>\n</aside>\n</div>\n\n<section class=\"related\"><div class=\"wrap\">\n  <h2>Sigue leyendo</h2>\n  <div class=\"rel\">\n    <a href=\"/blog/verifactu-obligatorio\" data-planned><small>VeriFactu</small><span>¿VeriFactu es obligatorio? Cuándo y para quién</span></a>\n    <a href=\"/blog/datafono-o-tpv\" data-planned><small>Cómo elegir datáfono</small><span>Datáfono, TPV o caja registradora: qué necesitas</span></a>\n    <a href=\"/blog/contrato-de-datafono\" data-planned><small>Cómo elegir datáfono</small><span>Contrato de datáfono: qué leer antes de firmar</span></a>\n  </div>\n</div></section>",
+  "stickyHtml": "<div class=\"mcta\"><span>¿Buscas un TPV para VeriFactu?</span><a class=\"btn btn-p btn-s\" href=\"/contact\" data-talk data-track=\"cta-talk-to-us\" data-location=\"blog-sticky\" data-page=\"tpv-verifactu\">Habla con nosotros</a></div>"
+}

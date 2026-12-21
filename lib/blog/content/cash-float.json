@@ -1,0 +1,135 @@
+{
+  "slug": "cash-float",
+  "lang": "en",
+  "title": "Cash float: how much to start the day with, and in what coins",
+  "seoTitle": "How much cash float should a till start with? | SmartOne",
+  "description": "How to size the cash float for your till, which notes and coins to hold, how to count it in and out, and how to stop the float from being spent as takings.",
+  "ogTitle": "Cash float: how much to start the day with, and in what coins",
+  "ogDescription": "How to size the cash float for your till, which notes and coins to hold, how to count it in and out, and how to stop the float from being spent as takings.",
+  "dek": "Too little float and you cannot give change at nine in the morning. Too much and the till is a cash box. Here is how to land on a number and keep it honest.",
+  "topic": "running-the-till",
+  "topicName": "Running the till",
+  "datePublished": "2027-01-06",
+  "dateModified": "2027-01-06",
+  "readMinutes": 6,
+  "jsonLd": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://smartoneglobal.com/blog/cash-float#article",
+      "headline": "Cash float: how much to start the day with, and in what coins",
+      "description": "How to size the cash float for your till, which notes and coins to hold, how to count it in and out, and how to stop the float from being spent as takings.",
+      "image": [
+        "https://smartoneglobal.com/blog/img/cash-float-1200x630.png"
+      ],
+      "datePublished": "2027-01-06",
+      "dateModified": "2027-01-06",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Organization",
+        "name": "SmartOne",
+        "url": "https://smartoneglobal.com"
+      },
+      "publisher": {
+        "@id": "https://smartoneglobal.com/#organization"
+      },
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://smartoneglobal.com/blog#blog",
+        "name": "SmartOne Blog",
+        "url": "https://smartoneglobal.com/blog"
+      },
+      "articleSection": "Running the till",
+      "keywords": [
+        "cash float",
+        "how much float in a till",
+        "till float",
+        "starting cash in till"
+      ],
+      "mainEntityOfPage": "https://smartoneglobal.com/blog/cash-float",
+      "about": [
+        "cash float",
+        "till management",
+        "cash handling"
+      ],
+      "citation": [
+        "https://www.ecb.europa.eu/stats/ecb_surveys/space/shared/pdf/ecb.space2026.en.pdf",
+        "https://www.ecb.europa.eu/press/use-of-cash/pdf/ecb.uccea202608.en.pdf"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://smartoneglobal.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://smartoneglobal.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Running the till",
+          "item": "https://smartoneglobal.com/blog/topic/running-the-till"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Cash float: how much to start the day with, and in what coins"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much cash float should I start with?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Enough to give change for the first hour without opening a new note bag. A practical starting point is the value of your busiest early hour in small notes and coins, then adjust after a week of real days."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What coins should be in a till float?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The ones your prices create. If your prices end in .50 you need a lot of 50-cent pieces; if they end in .95 you need 5-cent pieces. Count what you actually gave as change for a week and build the float from that."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should the float change on busy days?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Market days, event days and the first day after a holiday need more small change. Keep a second, pre-counted bag rather than improvising from the safe."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the float part of the takings?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The float goes in at open and comes out at close. Takings are what is in the drawer above the float. Mixing them is the most common reason an evening does not balance."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I still need a float if most customers pay by card?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually yes, just a smaller one. Cash is still used for a large share of small purchases, so a shop with no change loses the sale or gives money away."
+          }
+        }
+      ]
+    }
+  ],
+  "html": "<div class=\"wrap\">\n  <nav class=\"crumbs\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/\">Home</a></li><li><a href=\"/blog\">Blog</a></li><li><a href=\"/blog/topic/running-the-till\">Running the till</a></li></ol></nav>\n\n  <header class=\"art\">\n    <span class=\"eyebrow\">Running the till</span>\n    <h1>Cash float: how much to start the day with, and in what coins</h1>\n    <p class=\"dek\">Too little float and you cannot give change at nine in the morning. Too much and the till is a cash box. Here is how to land on a number and keep it honest.</p>\n    <div class=\"meta\"><span>By <b>SmartOne team</b></span><span>Reviewed by <b>Alex Tkach, Head of Product</b></span><span>Updated <time datetime=\"2027-01-06\">6 January 2027</time></span><span>6 min read</span></div>\n    \n  </header>\n</div>\n\n<div class=\"wrap grid\">\n<article>\n  <section class=\"summary\" aria-labelledby=\"sum\">\n    <span class=\"eyebrow\" id=\"sum\">Short answer</span>\n    <p class=\"answer\">A cash float is the money you put in the drawer before the first customer, so you can give change. Size it on your busiest early hour, hold it mostly in small notes and the coins your prices actually need, count it in at open and out at close, and never let it be spent as takings. Write the number down and keep it the same every day: a float that changes daily makes the evening impossible to check.</p>\n    <ul>\n      <li>Start from the change you gave last week, not from a round number.</li>\n      <li>The float goes in at open and comes out at close, always.</li>\n      <li>Keep a second pre-counted bag for busy days.</li>\n    </ul>\n  </section>\n  \n\n  <h2 id=\"what\">What is a cash float?</h2>\n  <p>It is the working change you start with: notes and coins in the drawer before trading, there to be given out, not earned. It is not revenue, it is not petty cash, and it does not belong to whoever is on shift. At the end of the day it goes back to the same amount, and everything above it is the day's cash takings.</p>\n  <p>Cash still matters even in a card-heavy business. In cafés, bars and restaurants, nearly half of payments were still made in cash in the ECB's 2026 survey, and small purchases are the most likely to be paid that way.</p>\n  <p class=\"srcline\">Source: European Central Bank, SPACE 2026, euro area.</p>\n\n  <h2 id=\"much\">How much float do you need?</h2>\n  <p>There is no universal number, because it depends on your prices and on how your first hour runs. A method that works:</p>\n  <ol class=\"steps\">\n    <li>Take your busiest early hour: how many cash sales, at what average ticket.</li>\n    <li>Estimate the change you give on those sales. A shop where customers pay with large notes needs more float than one where they pay close to the price.</li>\n    <li>Round up to a number you can count quickly, and write it down.</li>\n    <li>Run it for a week. If you ran out, raise it. If a third of it never moved, lower it.</li>\n  </ol>\n  <div class=\"example\">\n    <span class=\"tag\">Illustrative example</span>\n    <p style=\"margin-top:12px\">A bakery sells 40 items in its first hour, half of them in cash, at an average of 4. Most customers pay close to the price, but about a third hand over a 20, and each of those takes roughly 16 in change. That is around 110 of change in the first hour, most of it in small notes and coins. A float of 150 covers it with room to spare; 100 runs out before the rush does.</p>\n  </div>\n  \n\n  <h2 id=\"coins\">Which notes and coins?</h2>\n  <p>Your prices decide this, not tradition. Prices ending in .50 eat 50-cent pieces; prices ending in .95 eat 5-cent pieces; round prices need far fewer coins and more small notes.</p>\n  <ul class=\"check\">\n    <li><strong>Count the change you actually gave</strong> for a week, by denomination. That list is your float.</li>\n    <li><strong>Hold the float in a fixed mix</strong>, so counting it takes a minute, not five.</li>\n    <li><strong>Keep a spare bag</strong>, pre-counted and sealed, for market days and the day after a holiday.</li>\n    <li><strong>Round your prices</strong> if coins are a daily problem. It is cheaper than a second trip to the bank.</li>\n  </ul>\n  <p>Giving the wrong change is the thing businesses worry about most with cash: 32% name mistakes when giving change, ahead of safety at 29%. A float built from real change data is the simplest fix.</p>\n  <p class=\"srcline\">Source: European Central Bank, Use of cash by companies in the euro area in 2026.</p>\n\n  <h2 id=\"count\">Counting it in and out</h2>\n  <ol class=\"steps\">\n    <li><b>At open:</b> count the float into the drawer, by denomination, and record the total.</li>\n    <li><b>During the day:</b> if you take money out for a supplier or a taxi, put a note in the drawer saying how much and why.</li>\n    <li><b>At close:</b> count the float back out first and set it aside. What remains is cash takings.</li>\n    <li><b>Then compare</b> cash takings with the cash sales recorded on your till or device, and write down any difference instead of correcting it from your own pocket.</li>\n  </ol>\n  <p>The full closing routine, including cards and refunds, is in <a href=\"/blog/end-of-day-close\" data-planned>End of day: why the till, the cards and the cash do not match</a>.</p>\n\n  <h2 id=\"rules\">Four rules that keep a float honest</h2>\n  <div class=\"tpl\">\n    <div class=\"head\"><b>Pin this by the till</b><button class=\"copy\" data-for=\"r\">Copy text</button></div>\n    <pre id=\"r\">1. The float is the same amount every morning. If it changes, the manager changes it, in writing.\n2. Nothing leaves the drawer without a note in the drawer: how much, what for, who.\n3. The float is counted out before takings are counted, never after.\n4. Differences are written down the same day, with the shift and the person who closed.</pre>\n  </div>\n  <div class=\"icta\">\n    <p>Want the cash side and the card side to end up in one number?</p>\n    <a class=\"btn btn-p\" href=\"/contact\" data-talk data-track=\"cta-talk-to-us\" data-location=\"blog-mid\" data-page=\"cash-float\">Talk to us</a>\n  </div>\n\n  <h2 id=\"smartone\">Cash on the same device as the card</h2>\n  <p>SmartOne records a cash sale on the same device that takes the card, so the day has one total instead of two stories. Your products and prices are set up once, which keeps the change arithmetic out of the queue, and you close the day on the device. The Merchant Portal shows revenue, average ticket, how customers paid and your top-selling items for any period you pick. The device needs mobile signal to take card payments.</p>\n  \n\n  <h3 id=\"prices\">SmartOne prices in your country</h3>\n  <p>What a device costs depends on the country you trade in, so each one has its own price page.</p>\n  <div class=\"countries\" role=\"list\">\n    <a role=\"listitem\" href=\"/pricing?country=mt&amp;lang=en\"><b>Malta</b><span>Prices in euros</span></a>\n    <a role=\"listitem\" href=\"/pricing?country=es&amp;lang=es\"><b>España</b><span>Precios en euros</span></a>\n    <a role=\"listitem\" href=\"/pricing?country=cy&amp;lang=en\"><b>Cyprus</b><span>Prices in euros</span></a>\n    <a role=\"listitem\" href=\"/pricing?country=sk&amp;lang=en\"><b>Slovakia</b><span>Prices in euros</span></a>\n    <a role=\"listitem\" href=\"/pricing?country=uk&amp;lang=en\"><b>United Kingdom</b><span>Prices in pounds</span></a>\n  </div>\n  <aside class=\"local\" aria-label=\"Trading in Malta\" style=\"margin-top:22px;border:1px solid var(--line);border-left:4px solid var(--accent,#5b3df5);border-radius:14px;padding:18px 22px\">\n    <p style=\"margin:0\"><b>Trading in Malta?</b> SmartOne is approved by Malta's tax authority (MTCA) as a fiscal cash register (Government Gazette, 10 January 2025, Notice 46), so the card terminal, till and fiscal receipt are one device. <a href=\"/malta/compare\">See what the first year costs against a separate till and terminal</a>. Weighing a receipt book against a register? Start with <a href=\"/blog/vat-receipt-books-malta\" data-planned>how receipt books work in Malta</a>; if your till is a computer, see <a href=\"/blog/exo-number-malta\" data-planned>what an EXO application involves</a>.</p>\n  </aside>\n\n  <h2 id=\"faq\">Questions owners ask about the float</h2>\n  <div>\n    <details open><summary>How much cash float should I start with?</summary><p>Enough to give change for the first hour without opening a new note bag. A practical starting point is the value of your busiest early hour in small notes and coins, then adjust after a week of real days.</p></details>\n    <details><summary>What coins should be in a till float?</summary><p>The ones your prices create. If your prices end in .50 you need a lot of 50-cent pieces; if they end in .95 you need 5-cent pieces. Count what you actually gave as change for a week and build the float from that.</p></details>\n    <details><summary>Should the float change on busy days?</summary><p>Yes. Market days, event days and the first day after a holiday need more small change. Keep a second, pre-counted bag rather than improvising from the safe.</p></details>\n    <details><summary>Is the float part of the takings?</summary><p>No. The float goes in at open and comes out at close. Takings are what is in the drawer above the float. Mixing them is the most common reason an evening does not balance.</p></details>\n    <details><summary>Do I still need a float if most customers pay by card?</summary><p>Usually yes, just a smaller one. Cash is still used for a large share of small purchases, so a shop with no change loses the sale or gives money away.</p></details>\n  </div>\n\n  <h2 id=\"sources\" style=\"font-size:1.2rem\">Sources</h2>\n  <ul class=\"sources\">\n    <li>European Central Bank, <a href=\"https://www.ecb.europa.eu/stats/ecb_surveys/space/shared/pdf/ecb.space2026.en.pdf\">Study on the payment attitudes of consumers in the euro area (SPACE) 2026</a>: 43,937 respondents, euro area; p. 29, cash in cafés, bars and restaurants; fieldwork September 2025 to May 2026; published 25 November 2026. Checked 19 December 2026.</li>\n    <li>European Central Bank, <a href=\"https://www.ecb.europa.eu/press/use-of-cash/pdf/ecb.uccea202608.en.pdf\">Use of cash by companies in the euro area in 2026</a>: 8,205 companies, February–April 2026; p. 5, mistakes when giving change and other concerns about cash. Checked 19 December 2026.</li>\n    <li>Float example: illustrative amounts, not a recommendation for your business.</li>\n  </ul>\n\n  <section class=\"cta\" id=\"talk\" aria-labelledby=\"ctah\">\n    <div>\n      <h2 id=\"ctah\">One device for cash, card and the close</h2>\n      <p>Tell us how your mornings run and how customers pay. We will show you the device and send prices for your country.</p>\n      <a class=\"btn\" href=\"/contact\" data-talk data-track=\"cta-talk-to-us\" data-location=\"blog-end\" data-page=\"cash-float\">Talk to us</a>\n    </div>\n    <!--device-->\n  </section>\n</article>\n\n<aside class=\"rail\" aria-label=\"On this page\">\n  <div class=\"rail-in\">\n    <nav class=\"toc\"><b>On this page</b><ol>\n      <li><a href=\"#what\">What a float is</a></li>\n      <li><a href=\"#much\">How much</a></li>\n      <li><a href=\"#coins\">Which notes and coins</a></li>\n      <li><a href=\"#count\">Counting it in and out</a></li>\n      <li><a href=\"#rules\">Rules that keep it honest</a></li>\n      <li><a href=\"#smartone\">On the device</a></li>\n      <li><a href=\"#faq\">Questions</a></li>\n    </ol></nav>\n    <div class=\"rcta\"><strong>Cash and card in one total</strong>Record cash sales on the same device that takes the card, and close the day once.<a class=\"btn btn-p\" href=\"/contact\" data-talk data-track=\"cta-talk-to-us\" data-location=\"blog-rail\" data-page=\"cash-float\">Talk to us</a><a class=\"rlink\" href=\"#prices\">See prices for your country</a></div>\n  </div>\n</aside>\n</div>\n\n<section class=\"related\"><div class=\"wrap\">\n  <h2>Keep reading</h2>\n  <div class=\"rel\">\n    <a href=\"/blog/end-of-day-close\" data-planned><small>Running the till</small><span>End of day: why the till, the cards and the cash do not match</span></a>\n    <a href=\"/blog/card-machine-for-small-business\" data-planned><small>Guide</small><span>Card machine for small business: what to compare</span></a>\n    <a href=\"/blog/opening-a-cafe-checklist\" data-planned><small>Industry guides</small><span>Opening a café? The money checklist</span></a>\n  </div>\n</div></section>",
+  "stickyHtml": "<div class=\"mcta\"><span>Cash and card in one total?</span><a class=\"btn btn-p btn-s\" href=\"/contact\" data-talk data-track=\"cta-talk-to-us\" data-location=\"blog-sticky\" data-page=\"cash-float\">Talk to us</a></div>"
+}

@@ -1,0 +1,186 @@
+{
+  "slug": "arqueo-de-caja",
+  "lang": "es",
+  "title": "Arqueo de caja: por qué no cuadran la caja, las tarjetas y el efectivo",
+  "seoTitle": "Arqueo de caja: por qué no cuadra el cierre del día | SmartOne",
+  "description": "Las seis razones por las que un día no cuadra, el orden en el que hacer el arqueo y una rutina de cierre que puedes dejar a quien eche la persiana.",
+  "ogTitle": "Arqueo de caja: por qué no cuadran la caja, las tarjetas y el efectivo",
+  "ogDescription": "Las seis razones por las que un día no cuadra, el orden en el que hacer el arqueo y una rutina de cierre que puedes dejar a quien eche la persiana.",
+  "dek": "Casi nunca falta dinero. Las devoluciones, una venta anulada, el fondo de caja y una liquidación de tarjetas que llega mañana explican casi todas las diferencias.",
+  "topic": "gestion-de-caja",
+  "topicName": "Gestión de caja",
+  "datePublished": "2027-01-11",
+  "dateModified": "2027-01-11",
+  "readMinutes": 7,
+  "jsonLd": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://smartoneglobal.com/blog/arqueo-de-caja#article",
+      "headline": "Arqueo de caja: por qué no cuadran la caja, las tarjetas y el efectivo",
+      "description": "Las seis razones por las que un día no cuadra, el orden en el que hacer el arqueo y una rutina de cierre que puedes dejar a quien eche la persiana.",
+      "image": [
+        "https://smartoneglobal.com/blog/img/arqueo-de-caja-1200x630.png"
+      ],
+      "datePublished": "2027-01-11",
+      "dateModified": "2027-01-11",
+      "inLanguage": "es",
+      "author": {
+        "@type": "Organization",
+        "name": "SmartOne",
+        "url": "https://smartoneglobal.com"
+      },
+      "publisher": {
+        "@id": "https://smartoneglobal.com/#organization"
+      },
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://smartoneglobal.com/blog#blog",
+        "name": "SmartOne Blog",
+        "url": "https://smartoneglobal.com/blog"
+      },
+      "articleSection": "Gestión de caja",
+      "keywords": [
+        "arqueo de caja",
+        "cierre de caja",
+        "la caja no cuadra",
+        "cómo hacer el arqueo de caja"
+      ],
+      "mainEntityOfPage": "https://smartoneglobal.com/blog/arqueo-de-caja",
+      "about": [
+        "arqueo de caja",
+        "cierre de caja",
+        "gestión de caja"
+      ],
+      "citation": [
+        "https://www.bde.es/f/webbe/GAP/Secciones/SalaPrensa/NotasInformativas/26/presbe2026-100.pdf",
+        "https://www.ecb.europa.eu/press/use-of-cash/pdf/ecb.uccea202608.en.pdf"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://smartoneglobal.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://smartoneglobal.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Gestión de caja",
+          "item": "https://smartoneglobal.com/blog/topic/gestion-de-caja"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Arqueo de caja: por qué no cuadran la caja, las tarjetas y el efectivo"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Por qué no cuadra la caja al cerrar el día?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Casi siempre por una de estas seis cosas: el fondo de caja se contó como recaudación, una devolución se dio en efectivo pero se registró como tarjeta, se anuló una venta después de cobrarla, se mezcló una propina con la venta, se sacó dinero del cajón sin dejar nota, o la liquidación de las tarjetas se abona otro día."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿En qué orden hay que hacer el arqueo de caja?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Primero fuera el fondo, luego contar el efectivo, luego los totales de tarjeta contra el informe del dispositivo, después devoluciones y anulaciones, y al final anotar la diferencia. Empezar por las tarjetas esconde los errores del fondo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué diferencia es aceptable en un arqueo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fija tu propio umbral y déjalo por escrito, por ejemplo el precio de tu artículo más barato. Por debajo, se anota y se sigue. Por encima, se revisa el mismo día, mientras la gente recuerda el turno."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Debe el personal poner de su bolsillo lo que falta?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Tapa el patrón que necesitas ver y es injusto para quien esté en el turno. Anota la diferencia y míralas todas juntas a lo largo de la semana."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿El dinero de las tarjetas llega el mismo día?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Los cobros con tarjeta se liquidan por lotes y suelen llegar al banco en un día hábil posterior, así que el total de tarjeta de hoy y el saldo del banco de hoy no tienen por qué coincidir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Arqueo de caja y cierre de caja son lo mismo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En el día a día se usan casi igual. El arqueo es contar lo que hay y compararlo con lo registrado; el cierre es toda la rutina del final del día, arqueo incluido."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "name": "Cómo hacer el arqueo de caja al cerrar el día",
+      "inLanguage": "es",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Saca el fondo de caja",
+          "text": "Cuenta el fondo fuera del cajón y apártalo. Tiene que ser la misma cantidad que por la mañana."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Cuenta el efectivo",
+          "text": "Cuenta el efectivo restante por denominación y compara el total con las ventas en efectivo de la caja o del dispositivo."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Revisa las tarjetas",
+          "text": "Compara el total de tarjeta del informe del dispositivo con las ventas registradas como tarjeta. No lo compares con el banco: las liquidaciones llegan después."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Anota devoluciones y anulaciones",
+          "text": "Apunta cada devolución y cada anulación con su motivo, y comprueba que el medio coincide con cómo se le devolvió el dinero al cliente."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Escribe la diferencia",
+          "text": "Anota la diferencia con el turno, quien cierra y cualquier cosa rara del día, en lugar de corregirla en silencio."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 6,
+          "name": "Deja el fondo preparado",
+          "text": "Aparta el fondo para la mañana siguiente, separado de la recaudación."
+        }
+      ]
+    }
+  ],
+  "html": "<div class=\"wrap\">\n  <nav class=\"crumbs\" aria-label=\"Ruta\"><ol><li><a href=\"/\">Inicio</a></li><li><a href=\"/blog\">Blog</a></li><li><a href=\"/blog/topic/gestion-de-caja\">Gestión de caja</a></li></ol></nav>\n\n  <header class=\"art\">\n    <span class=\"eyebrow\">Gestión de caja</span>\n    <h1>Arqueo de caja: por qué no cuadran la caja, las tarjetas y el efectivo</h1>\n    <p class=\"dek\">Casi nunca falta dinero. Las devoluciones, una venta anulada, el fondo de caja y una liquidación de tarjetas que llega mañana explican casi todas las diferencias.</p>\n    <div class=\"meta\"><span>Por <b>equipo de SmartOne</b></span><span>Revisado por <b>Alex Tkach, Head of Product</b></span><span>Actualizado <time datetime=\"2027-01-11\">11 de enero de 2027</time></span><span>7 min de lectura</span></div>\n    \n  </header>\n</div>\n\n<div class=\"wrap grid\">\n<article>\n  <section class=\"summary\" aria-labelledby=\"sum\">\n    <span class=\"eyebrow\" id=\"sum\">Respuesta corta</span>\n    <p class=\"answer\">Un día que no cuadra se explica casi siempre por seis cosas: el fondo contado como recaudación, una devolución en efectivo registrada como devolución con tarjeta, una venta anulada después de cobrarla, propinas mezcladas con ventas, dinero sacado del cajón sin nota y liquidaciones de tarjeta que se abonan otro día. Haz el arqueo en un orden fijo &mdash; fondo fuera, efectivo, tarjetas, devoluciones, diferencia &mdash; y anota la diferencia en vez de corregirla en silencio.</p>\n    <ul>\n      <li>El total de tarjeta de hoy no tiene por qué igualar el saldo del banco de hoy.</li>\n      <li>Cuenta el fondo fuera antes de contar la recaudación.</li>\n      <li>Anota todas las diferencias, por pequeñas que sean, con el turno y la persona.</li>\n    </ul>\n  </section>\n  \n\n  <h2 id=\"razones\">¿Por qué no cuadran las cifras?</h2>\n  <div class=\"tbl\"><table>\n    <thead><tr><th>Qué pasó</th><th>Cómo se ve por la noche</th><th>Solución</th></tr></thead>\n    <tbody>\n      <tr><td>El fondo se quedó dentro</td><td>La recaudación en efectivo sale alta justo por el importe del fondo</td><td>Sacar y contar el fondo primero, siempre</td></tr>\n      <tr><td>Una devolución en efectivo</td><td>Falta efectivo y el total de tarjeta no se mueve</td><td>Registrar las devoluciones por el medio en que se devolvió el dinero</td></tr>\n      <tr><td>Venta anulada después de cobrar</td><td>El total de la caja es menor que el dinero del cajón</td><td>Anular antes del cobro, o hacer una devolución en condiciones</td></tr>\n      <tr><td>Una propina sumada a la venta</td><td>El total de tarjeta supera al total de ventas</td><td>Registrar las propinas aparte de la venta</td></tr>\n      <tr><td>Dinero sacado para un proveedor</td><td>Falta efectivo y nadie sabe por qué</td><td>Una nota en el cajón: cuánto, para qué y quién</td></tr>\n      <tr><td>La liquidación de tarjetas llega después</td><td>El total de tarjeta no coincide con el banco</td><td>Comparar las tarjetas con el informe del dispositivo, no con el banco</td></tr>\n    </tbody>\n    <caption>Seis explicaciones que cubren la mayoría de las diferencias.</caption>\n  </table></div>\n  <p>El efectivo sigue estando en el mostrador, así que el arqueo sigue haciendo falta: en España es el medio de pago principal para el 57&nbsp;% de la población en establecimientos físicos, y en el 31&nbsp;% de los pequeños negocios representa todavía la mayor parte de la facturación.</p>\n  <p class=\"srcline\">Fuente: Banco de España, Estudio sobre hábitos en el uso del efectivo 2026.</p>\n\n  <h2 id=\"orden\">¿En qué orden conviene cerrar?</h2>\n  <ol class=\"steps\">\n    <li><b>Fondo fuera.</b> Sácalo del cajón, cuéntalo y apártalo para mañana.</li>\n    <li><b>Efectivo.</b> Cuenta lo que queda, por denominación, y compáralo con las ventas en efectivo de la caja o del dispositivo.</li>\n    <li><b>Tarjetas.</b> Compara el total de tarjeta del informe del dispositivo con las ventas registradas como tarjeta.</li>\n    <li><b>Devoluciones y anulaciones.</b> Anótalas con un motivo cada una y comprueba que el medio coincide con cómo se le devolvió el dinero al cliente.</li>\n    <li><b>Diferencia.</b> Escríbela, con el turno, quien cierra y cualquier cosa rara del día.</li>\n  </ol>\n  <p>Empezar por las tarjetas es el error habitual: hace que un fallo del fondo parezca un problema de tarjetas y te manda al informe equivocado. Cuánto fondo dejar está en <a href=\"/blog/fondo-de-caja\" data-planned>Fondo de caja: cuánto dejar al abrir, y en qué monedas</a>.</p>\n\n  <h2 id=\"rutina\">La rutina de cierre</h2>\n  <div class=\"tpl\">\n    <div class=\"head\"><b>Para dejársela a quien cierra</b><button class=\"copy\" data-for=\"cl\">Copiar texto</button></div>\n    <pre id=\"cl\">CIERRE DEL DÍA\n\n1. Saca el fondo de caja del cajón y cuéntalo. Tiene que ser el mismo que esta mañana.\n2. Cuenta el efectivo restante por denominación. Anota el total.\n3. Compara el efectivo contado con las ventas en efectivo del dispositivo.\n4. Abre o imprime el informe de tarjetas. Compara el total con las ventas con tarjeta.\n5. Anota devoluciones y anulaciones, con un motivo para cada una.\n6. Escribe la diferencia, aunque sea pequeña. Fírmala con tu nombre y el turno.\n7. Deja el fondo preparado para la mañana, separado de la recaudación.\n8. ¿Algo raro hoy? Una línea aquí, mientras lo recuerdas.</pre>\n  </div>\n  \n\n  <h2 id=\"anotar\">Qué anotar, y dónde</h2>\n  <ul class=\"check\">\n    <li><strong>Los cuatro totales:</strong> efectivo contado, ventas en efectivo, total de tarjeta y devoluciones.</li>\n    <li><strong>La diferencia</strong>, con su signo: de menos o de más. Las dos importan.</li>\n    <li><strong>Quién cerró</strong>, y en qué turno.</li>\n    <li><strong>Una línea de contexto:</strong> un datáfono averiado, un cambio de turno, un autobús de treinta personas a las cuatro.</li>\n  </ul>\n  <p>Guárdalo todo en un solo sitio, no en el reverso de los tickets. Lo que quieres a final de mes es una lista que se lea de un vistazo, no un archivo que haya que reconstruir.</p>\n\n  <h2 id=\"semana\">Leer la semana, no la noche</h2>\n  <p>Una tarde mala no dice casi nada. Una semana de tardes malas dice dónde está el agujero. Si falta siempre en el mismo turno, el problema es de proceso: el fondo, las devoluciones, el relevo. Si falta poco en días sueltos, suele ser el cambio. Y si sobra una y otra vez, es tan mala señal como si falta: alguien no está registrando bien las ventas.</p>\n  <p>Dar mal el cambio es, además, lo que más preocupa a las empresas sobre el efectivo: en la zona del euro, el 32&nbsp;% señala los errores al dar cambio, por delante de la seguridad, con un 29&nbsp;%.</p>\n  <p class=\"srcline\">Fuente: Banco Central Europeo, uso del efectivo por parte de las empresas de la zona del euro en 2026.</p>\n  <div class=\"icta\">\n    <p>¿Quieres que el cierre sea un informe en vez de tres?</p>\n    <a class=\"btn btn-p\" href=\"/contact\" data-talk data-track=\"cta-talk-to-us\" data-location=\"blog-mid\" data-page=\"arqueo-de-caja\">Habla con nosotros</a>\n  </div>\n\n  <h2 id=\"smartone\">Cerrar el día en el dispositivo</h2>\n  <p>Con SmartOne, el cobro con tarjeta y la venta en efectivo se registran en el mismo dispositivo, así que el cierre es una rutina y no un cuadre entre aparatos. El día se cierra en el propio dispositivo, y el Merchant Portal muestra la facturación, el ticket medio, cómo han pagado tus clientes y los productos más vendidos del periodo que elijas, con cada liquidación como importe bruto, comisión e importe neto. Los pagos con tarjeta se envían a tu cuenta bancaria de siempre al siguiente día hábil. Para cobrar con tarjeta, el dispositivo necesita cobertura móvil.</p>\n  \n\n  <h3 id=\"precios\">Precios de SmartOne en España</h3>\n  <p>Los precios y los planes cambian según el país, por eso los mantenemos en una página por país: <a href=\"/pricing?country=es&amp;lang=es\">precios de SmartOne en España</a>.</p>\n  <aside class=\"local\" aria-label=\"Vender en España\" style=\"margin-top:22px;border:1px solid var(--line);border-left:4px solid var(--accent,#5b3df5);border-radius:14px;padding:18px 22px\">\n    <p style=\"margin:0\"><b>¿Vendes en España?</b> SmartOne está preparado para Verifactu, así que el cobro con tarjeta, la caja y el ticket salen del mismo dispositivo. ¿Quieres saber qué pedirle a tu proveedor antes de firmar? Empieza por <a href=\"/blog/tpv-verifactu\" data-planned>qué significa que un TPV cumple VeriFactu</a>; si lo que buscas son plazos y a quién obliga, está en <a href=\"/blog/verifactu-obligatorio\" data-planned>¿VeriFactu es obligatorio?</a>.</p>\n  </aside>\n\n  <h2 id=\"faq\">Preguntas sobre el cierre</h2>\n  <div>\n    <details open><summary>¿Por qué no cuadra la caja al cerrar el día?</summary><p>Casi siempre por una de estas seis cosas: el fondo de caja se contó como recaudación, una devolución se dio en efectivo pero se registró como tarjeta, se anuló una venta después de cobrarla, se mezcló una propina con la venta, se sacó dinero del cajón sin dejar nota, o la liquidación de las tarjetas se abona otro día.</p></details>\n    <details><summary>¿En qué orden hay que hacer el arqueo de caja?</summary><p>Primero fuera el fondo, luego contar el efectivo, luego los totales de tarjeta contra el informe del dispositivo, después devoluciones y anulaciones, y al final anotar la diferencia. Empezar por las tarjetas esconde los errores del fondo.</p></details>\n    <details><summary>¿Qué diferencia es aceptable en un arqueo?</summary><p>Fija tu propio umbral y déjalo por escrito, por ejemplo el precio de tu artículo más barato. Por debajo, se anota y se sigue. Por encima, se revisa el mismo día, mientras la gente recuerda el turno.</p></details>\n    <details><summary>¿Debe el personal poner de su bolsillo lo que falta?</summary><p>No. Tapa el patrón que necesitas ver y es injusto para quien esté en el turno. Anota la diferencia y míralas todas juntas a lo largo de la semana.</p></details>\n    <details><summary>¿El dinero de las tarjetas llega el mismo día?</summary><p>No. Los cobros con tarjeta se liquidan por lotes y suelen llegar al banco en un día hábil posterior, así que el total de tarjeta de hoy y el saldo del banco de hoy no tienen por qué coincidir.</p></details>\n    <details><summary>¿Arqueo de caja y cierre de caja son lo mismo?</summary><p>En el día a día se usan casi igual. El arqueo es contar lo que hay y compararlo con lo registrado; el cierre es toda la rutina del final del día, arqueo incluido.</p></details>\n  </div>\n\n  <h2 id=\"sources\" style=\"font-size:1.2rem\">Fuentes</h2>\n  <ul class=\"sources\">\n    <li>Banco de España, <a href=\"https://www.bde.es/f/webbe/GAP/Secciones/SalaPrensa/NotasInformativas/26/presbe2026-100.pdf\">nota de prensa del Estudio sobre hábitos en el uso del efectivo 2026</a> (quinta edición, publicada el 26 de octubre de 2026): 5.038 entrevistas a ciudadanos y 1.619 a pequeños comercios y hostelería; el efectivo es el medio principal para el 57&nbsp;% de la población en establecimientos físicos y supone la mayor parte de la facturación en el 31&nbsp;% de los negocios. Consultado el 20 de diciembre de 2026.</li>\n    <li>Banco Central Europeo, <a href=\"https://www.ecb.europa.eu/press/use-of-cash/pdf/ecb.uccea202608.en.pdf\">Use of cash by companies in the euro area in 2026</a> (uso del efectivo por parte de las empresas de la zona del euro): 8.205 empresas, de febrero a abril de 2026; p. 5, errores al dar cambio y otras preocupaciones sobre el efectivo. Dato de la zona del euro, no de España. Consultado el 20 de diciembre de 2026.</li>\n  </ul>\n\n  <section class=\"cta\" id=\"talk\" aria-labelledby=\"ctah\">\n    <div>\n      <h2 id=\"ctah\">Un cierre, no tres</h2>\n      <p>Cuéntanos cómo son tus tardes y quién echa la persiana. Te enseñamos el dispositivo y te enviamos los precios para España.</p>\n      <a class=\"btn\" href=\"/contact\" data-talk data-track=\"cta-talk-to-us\" data-location=\"blog-end\" data-page=\"arqueo-de-caja\">Habla con nosotros</a>\n    </div>\n    <!--device-->\n  </section>\n</article>\n\n<aside class=\"rail\" aria-label=\"En esta página\">\n  <div class=\"rail-in\">\n    <nav class=\"toc\"><b>En esta página</b><ol>\n      <li><a href=\"#razones\">Seis razones</a></li>\n      <li><a href=\"#orden\">El orden del arqueo</a></li>\n      <li><a href=\"#rutina\">La rutina de cierre</a></li>\n      <li><a href=\"#anotar\">Qué anotar</a></li>\n      <li><a href=\"#semana\">Leer la semana</a></li>\n      <li><a href=\"#smartone\">Cerrar en el dispositivo</a></li>\n      <li><a href=\"#faq\">Preguntas</a></li>\n    </ol></nav>\n    <div class=\"rcta\"><strong>Cierra el día en un solo sitio</strong>Efectivo y tarjeta en el mismo dispositivo, un cierre por la noche y las cifras en el portal por la mañana.<a class=\"btn btn-p\" href=\"/contact\" data-talk data-track=\"cta-talk-to-us\" data-location=\"blog-rail\" data-page=\"arqueo-de-caja\">Habla con nosotros</a><a class=\"rlink\" href=\"/pricing?country=es&amp;lang=es\">Ver precios en España</a></div>\n  </div>\n</aside>\n</div>\n\n<section class=\"related\"><div class=\"wrap\">\n  <h2>Sigue leyendo</h2>\n  <div class=\"rel\">\n    <a href=\"/blog/fondo-de-caja\" data-planned><small>Gestión de caja</small><span>Fondo de caja: cuánto dejar al abrir</span></a>\n    <a href=\"/blog/datafono-o-tpv\" data-planned><small>Cómo elegir datáfono</small><span>Datáfono, TPV o caja registradora: qué necesitas</span></a>\n    <a href=\"/blog/contrato-de-datafono\" data-planned><small>Cómo elegir datáfono</small><span>Contrato de datáfono: qué leer antes de firmar</span></a>\n  </div>\n</div></section>",
+  "stickyHtml": "<div class=\"mcta\"><span>¿Estás cerrando caja ahora mismo?</span><a class=\"btn btn-p btn-s\" href=\"/contact\" data-talk data-track=\"cta-talk-to-us\" data-location=\"blog-sticky\" data-page=\"arqueo-de-caja\">Habla con nosotros</a></div>"
+}

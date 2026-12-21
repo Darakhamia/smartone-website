@@ -1,4 +1,12 @@
-# SmartOne
+import { livePosts, type BlogPost } from "@/lib/blog/posts";
+
+/* /llms.txt – the site described for language models (llmstxt.org). Its Blog
+   section lists the articles that are out, so it is built on each request
+   like the sitemap: an article dated ahead (lib/blog/posts.ts) joins the list
+   on its day, with its own title and description. The rest is fixed text. */
+export const dynamic = "force-dynamic";
+
+const SITE = `# SmartOne
 
 > SmartOne makes Android payment devices for European small businesses: a card payment terminal with a built-in receipt printer and the Merchant Portal, and in Malta a VAT-approved fiscal cash register in the same device. SmartOne serves Malta, Spain, Cyprus, Slovakia and the United Kingdom.
 
@@ -34,14 +42,24 @@ The site serves every country from the same URLs; the visitor picks a country, a
 - [Industries](https://smartoneglobal.com/industries): festivals and events, retail, cafés and HoReCa, beauty and wellness, mobile vendors
 - Malta industry pages — the VAT-approved fiscal cash register and card terminal in each trade: [Cafés & HoReCa](https://smartoneglobal.com/industries/cafes), [Retail](https://smartoneglobal.com/industries/retail), [Beauty & wellness](https://smartoneglobal.com/industries/beauty), [Bakeries](https://smartoneglobal.com/industries/bakery), [Grocery](https://smartoneglobal.com/industries/grocery), [Festivals & events](https://smartoneglobal.com/industries/events), [Mobile & street](https://smartoneglobal.com/industries/mobile), [Professional services](https://smartoneglobal.com/industries/services)
 - [Ready for Verifactu](https://smartoneglobal.com/es): SmartOne and Spain's Verifactu
-- [About](https://smartoneglobal.com/about): the company and its figures
+- [About](https://smartoneglobal.com/about): the company and its figures`;
 
-## Blog
-Guides for small businesses on choosing and paying for a card machine. Every article is at [Blog](https://smartoneglobal.com/blog).
-- [Card machine for small business: what to compare before you choose](https://smartoneglobal.com/blog/card-machine-for-small-business): the main types, six things to compare, five questions to ask every provider and guides by business type
-- [How much does a card machine cost?](https://smartoneglobal.com/blog/card-machine-cost): the device, the fee on every payment and the monthly fees, with a worked example and a calculator
-- [Card machine for cafés](https://smartoneglobal.com/blog/card-machine-for-cafes): fast contactless at the counter, cash in the same total, small tickets and an easy close at night
-- [Card machine for hairdressers and mobile beauty](https://smartoneglobal.com/blog/card-machine-for-hairdressers): card and phone payments at the chair or on home visits, receipts and product sales
-- [Card machine for market stalls and events](https://smartoneglobal.com/blog/card-machine-for-market-stalls): mobile data, battery, contactless, receipts and seasonal fees, plus a set-up checklist
-- [Opening a café? The money checklist](https://smartoneglobal.com/blog/opening-a-cafe-checklist): startup costs, pricing every cup, payments, card fees, payout day, float and a closing routine
-- [Salon cancellation policy template](https://smartoneglobal.com/blog/salon-cancellation-policy): notice period, late-cancellation and no-show fees, deposits and reminders
+const line = (p: BlogPost) => `- [${p.title}](https://smartoneglobal.com/blog/${p.slug}): ${p.description}`;
+
+export function GET() {
+  const posts = livePosts();
+  const english = posts.filter((p) => p.lang === "en");
+  const spanish = posts.filter((p) => p.lang === "es");
+  const blog = posts.length
+    ? [
+        "",
+        "## Blog",
+        "Guides for small businesses on choosing and paying for a card machine. Every article is at [Blog](https://smartoneglobal.com/blog).",
+        ...english.map(line),
+        ...(spanish.length ? ["", "In Spanish, for businesses in Spain:", ...spanish.map(line)] : []),
+      ]
+    : [];
+  return new Response([SITE, ...blog].join("\n") + "\n", {
+    headers: { "Content-Type": "text/plain; charset=utf-8" },
+  });
+}

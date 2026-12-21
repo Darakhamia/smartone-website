@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/site";
 import { INDUSTRIES } from "@/lib/industries";
-import { liveTopics, livePosts } from "@/lib/blog/posts";
+import { articleLanguages, liveTopics, livePosts } from "@/lib/blog/posts";
 
 /* Substantive, indexable routes. The /welcome and /login utility pages are
    left out on purpose (they're also disallowed in robots + noindex), and so is
@@ -42,7 +42,8 @@ export const dynamic = "force-dynamic";
 /* The blog: /blog, each topic with a live article, and each live article with
    its own dateModified as lastmod (what the article shows), so a search engine
    is told about a change only when the article says it changed. Held articles
-   and those dated later are not listed. */
+   and those dated later are not listed. An article and its Spanish version
+   name each other (hreflang), as on their pages. */
 function blogEntries(): MetadataRoute.Sitemap {
   const posts = livePosts();
   if (!posts.length) return [];
@@ -55,12 +56,16 @@ function blogEntries(): MetadataRoute.Sitemap {
       changeFrequency: "weekly" as const,
       priority: 0.5,
     })),
-    ...posts.map((p) => ({
-      url: `${SITE_URL}/blog/${p.slug}`,
-      lastModified: new Date(p.dateModified),
-      changeFrequency: "monthly" as const,
-      priority: 0.6,
-    })),
+    ...posts.map((p) => {
+      const languages = Object.fromEntries(Object.entries(articleLanguages(p)).map(([l, path]) => [l, `${SITE_URL}${path}`]));
+      return {
+        url: `${SITE_URL}/blog/${p.slug}`,
+        lastModified: new Date(p.dateModified),
+        changeFrequency: "monthly" as const,
+        priority: 0.6,
+        ...(Object.keys(languages).length ? { alternates: { languages } } : {}),
+      };
+    }),
   ];
 }
 

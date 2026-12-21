@@ -1,0 +1,160 @@
+{
+  "slug": "exo-number-malta",
+  "lang": "en",
+  "title": "How to apply for an EXO number in Malta, step by step",
+  "seoTitle": "How to apply for an EXO number in Malta: documents and steps | SmartOne",
+  "description": "What an EXO application in Malta asks for: two certificates, the online form, the published timeline — and when an approved fiscal cash register makes the application unnecessary.",
+  "ogTitle": "How to apply for an EXO number in Malta, step by step",
+  "ogDescription": "What an EXO application in Malta asks for: two certificates, the online form, the published timeline — and when an approved fiscal cash register makes the application unnecessary.",
+  "dek": "Two certificates, an online form and a wait. Here is what the EXO application asks for before your POS can issue a fiscal receipt, and the route that skips the application.",
+  "topic": "malta",
+  "topicName": "Malta",
+  "datePublished": "2026-12-22",
+  "dateModified": "2026-12-22",
+  "readMinutes": 6,
+  "jsonLd": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://smartoneglobal.com/blog/exo-number-malta#article",
+      "headline": "How to apply for an EXO number in Malta, step by step",
+      "description": "What an EXO application in Malta asks for: two certificates, the online form, the published timeline — and when an approved fiscal cash register makes the application unnecessary.",
+      "image": [
+        "https://smartoneglobal.com/blog/img/exo-number-malta-1200x630.png"
+      ],
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Organization",
+        "name": "SmartOne",
+        "url": "https://smartoneglobal.com"
+      },
+      "publisher": {
+        "@id": "https://smartoneglobal.com/#organization"
+      },
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://smartoneglobal.com/blog#blog",
+        "name": "SmartOne Blog",
+        "url": "https://smartoneglobal.com/blog"
+      },
+      "articleSection": "Malta",
+      "keywords": [
+        "how to get an exo number",
+        "exo number application malta",
+        "exo number requirements malta",
+        "apply for exo number"
+      ],
+      "mainEntityOfPage": "https://smartoneglobal.com/blog/exo-number-malta",
+      "about": [
+        "EXO number",
+        "fiscal receipts Malta",
+        "point of sale Malta"
+      ],
+      "citation": [
+        "https://mtca.gov.mt/news-results-page/2025/02/03/new-application-form-for-vat-exo-number-(point-of-sale)",
+        "https://www.servizz.gov.mt/en/Services/web-04190",
+        "https://departmentofinformation.gov.mt/gov-notice/GovNotices250110",
+        "https://mtca.gov.mt/1/top-level-menu-bar/eservices/vat/Order-VAT-Fiscal-Receipt-Books"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://smartoneglobal.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://smartoneglobal.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Malta",
+          "item": "https://smartoneglobal.com/blog/topic/malta"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "How to apply for an EXO number in Malta, step by step"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What documents does an EXO application in Malta ask for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A certificate from the point-of-sale software supplier, a certificate from an independent auditor, a copy of the fiscal receipt the system produces and a copy of its pre-bill. All four go in with the online form."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you still apply for an EXO number by email?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The Malta Tax and Customs Administration stopped accepting EXO applications by email on 10 February 2025. The application is made online."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who needs an EXO number?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A business that wants to issue fiscal receipts from its own POS software rather than from an approved fiscal cash register or a fiscal receipt book."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you need an EXO number with an approved fiscal cash register?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. An approved fiscal cash register issues fiscal receipts on its own, so there is no EXO application, no software supplier certificate and no auditor certificate."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "name": "Apply for an EXO number in Malta",
+      "inLanguage": "en",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Get the software supplier certificate",
+          "text": "Ask the supplier of your point-of-sale software for a certificate covering the system you use."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Get the auditor certificate",
+          "text": "An independent auditor checks the system against the tax administration's requirements and issues a certificate."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Apply online",
+          "text": "Submit the online application with both certificates, a copy of the fiscal receipt and a copy of the pre-bill the system produces. Applications by email have not been accepted since 10 February 2025."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Print the number on your receipts",
+          "text": "When the EXO number arrives, make sure it is printed on every receipt the system issues. Until it is, those receipts are not fiscal."
+        }
+      ]
+    }
+  ],
+  "html": "<div class=\"wrap\">\n  <nav class=\"crumbs\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/\">Home</a></li><li><a href=\"/blog\">Blog</a></li><li><a href=\"/blog/topic/malta\">Malta</a></li></ol></nav>\n\n  <header class=\"art\">\n    <span class=\"eyebrow\">Malta</span>\n    <h1>How to apply for an EXO number in Malta, step by step</h1>\n    <p class=\"dek\">Two certificates, an online form and a wait. Here is what the EXO application asks for before your POS can issue a fiscal receipt, and the route that skips the application.</p>\n    <div class=\"meta\"><span>By <b>SmartOne team</b></span><span>Reviewed by <b>Alex Tkach, Head of Product</b></span><span>Updated <time datetime=\"2026-12-22\">22 December 2026</time></span><span>6 min read</span></div>\n    \n  </header>\n</div>\n\n<div class=\"wrap grid\">\n<article>\n  <section class=\"summary\" aria-labelledby=\"sum\">\n    <span class=\"eyebrow\" id=\"sum\">Short answer</span>\n    <p class=\"answer\">An EXO number is a temporary exemption number from the Malta Tax and Customs Administration that lets a VAT-registered business use a computerised point of sale as its cash register. Printed on the receipt, it makes the receipt fiscal. You apply online with a software supplier certificate and an auditor certificate, and the published timeline is about 21 days. An approved fiscal cash register issues fiscal receipts without any of that.</p>\n    <ul>\n      <li>The EXO route exists for businesses that want to keep their own POS software.</li>\n      <li>Two certificates come before the application, not after it.</li>\n      <li>Until the number is on the receipt, the receipt is not fiscal.</li>\n    </ul>\n  </section>\n  \n\n  <h2 id=\"what\">The number in short</h2>\n  <p>Maltese VAT law gives a business three ways to issue a fiscal receipt: an approved fiscal cash register, a computerised point of sale with an EXO number, or a <a href=\"/blog/vat-receipt-books-malta\" data-planned>VAT fiscal receipt book</a>. The EXO number is the middle route. It is an exemption from using a fiscal cash register, granted so that the business can use its own POS system instead, and it is printed on every receipt that system issues.</p>\n  <p>That last part is the practical point. The number is not an internal reference: it is what tells the customer, and an inspector, that the piece of paper in their hand is a fiscal receipt. If you are weighing the EXO route against a device that needs no application, the comparison is on our page about a <a href=\"/malta/fiscal-cash-register\">VAT-approved fiscal cash register for Malta</a>. The rest of this article is the application itself.</p>\n\n  <h2 id=\"who\">Who needs an EXO number?</h2>\n  <ul class=\"check\">\n    <li><strong>Businesses running their own POS software</strong> on a computer or tablet, with a separate receipt printer and a separate card terminal.</li>\n    <li><strong>Businesses with a system they do not want to replace</strong> — a restaurant floor plan, a stock system, a booking tool that also issues the bill.</li>\n  </ul>\n  <p>If your receipts come from an approved fiscal cash register, or from a receipt book, the EXO question does not arise. Your accountant can confirm which route applies to your business.</p>\n\n  <h2 id=\"how\">How do you apply for an EXO number?</h2>\n  <ol class=\"steps\">\n    <li>Get a certificate from your POS software supplier for the system you use.</li>\n    <li>Get an auditor certificate: an independent auditor checks that the system meets the tax administration's requirements.</li>\n    <li>Apply online, attaching both certificates, a copy of the fiscal receipt and a copy of the pre-bill the system produces. Applications by email have not been accepted since 10 February 2025.</li>\n    <li>Wait for the number, then make sure it is printed on the receipts the system issues.</li>\n  </ol>\n  <p class=\"srcline\">Sources: Malta Tax and Customs Administration, new application form for VAT EXO number; Government of Malta service page for the EXO application.</p>\n  \n\n  <h2 id=\"time\">How long does it take?</h2>\n  <div class=\"stats\">\n    <div class=\"stat\"><b>21 days</b><span>published timeline from application to the EXO number</span></div>\n    <div class=\"stat\"><b>2 certificates</b><span>software supplier and auditor, before you apply</span></div>\n  </div>\n  <p class=\"srcline\">Source: Government of Malta service page for the EXO application: vetting 15 days, assessment 3, approval 2, delivery 1.</p>\n  <p>The clock starts at the application, so the two certificates sit outside it. For a business that is opening, that gap is the part worth planning: until the number is printed on the receipts, the POS is not issuing fiscal receipts.</p>\n\n  <h2 id=\"skip\">When do you not need an EXO number at all?</h2>\n  <p>When the receipt comes from a <a href=\"/malta/fiscal-cash-register\">device that is already an approved fiscal cash register</a>. The approval is given for a type of device and published in the Government Gazette, and it is the device, not your paperwork, that makes the receipt fiscal. There is then no software supplier certificate, no auditor certificate and no application to wait for: what remains is registering the device itself.</p>\n  <div class=\"tbl\"><table>\n    <thead><tr><th>Before the first fiscal receipt</th><th>POS with an EXO number</th><th>Approved fiscal cash register</th></tr></thead>\n    <tbody>\n      <tr><td>Supplier certificate</td><td>Needed</td><td>Not needed</td></tr>\n      <tr><td>Auditor certificate</td><td>Needed</td><td>Not needed</td></tr>\n      <tr><td>Application to the tax administration</td><td>Online, with both certificates</td><td>No application: the device type is already approved</td></tr>\n      <tr><td>Published timeline</td><td>About 21 days after you apply</td><td>Registration of the device as part of setup</td></tr>\n      <tr><td>Card payments</td><td>A separate terminal and acquiring contract</td><td>Built into the same device</td></tr>\n    </tbody>\n    <caption>The two routes, side by side.</caption>\n  </table></div>\n  <div class=\"icta\">\n    <p>Not sure which route your business is on?</p>\n    <a class=\"btn btn-p\" href=\"/contact\" data-talk data-track=\"cta-talk-to-us\" data-location=\"blog-mid\" data-page=\"exo-number-malta\">Talk to us</a>\n  </div>\n\n  <h2 id=\"smartone\">One approved device instead of three boxes</h2>\n  <p>SmartOne was approved by the Malta Tax and Customs Administration as a type of fiscal cash register, published in the Government Gazette on 10 January 2025. The register, the card terminal and the receipt printer are one handheld device, so the fiscal receipt prints as part of the payment, by card, by phone or in cash. There is no EXO application and no certificates to collect: fiscal registration of the device is part of your setup. You close the day with a Z-report on the device, and the Merchant Portal keeps revenue, average ticket, payment methods and best sellers for any period you choose. Card payouts are sent to the bank account you already use, next working day. The device needs mobile signal to take card payments.</p>\n  \n\n  <h3 id=\"prices\">SmartOne prices in Malta</h3>\n  <p>What it costs depends on where you trade, so the figures live on one page per country: <a href=\"/pricing?country=mt&amp;lang=en\">SmartOne prices for Malta</a>.</p>\n\n  <h2 id=\"faq\">Questions businesses in Malta ask</h2>\n  <div>\n    <details open><summary>What documents does an EXO application in Malta ask for?</summary><p>A certificate from the point-of-sale software supplier, a certificate from an independent auditor, a copy of the fiscal receipt the system produces and a copy of its pre-bill. All four go in with the online form.</p></details>\n    <details><summary>Can you still apply for an EXO number by email?</summary><p>No. The Malta Tax and Customs Administration stopped accepting EXO applications by email on 10 February 2025. The application is made online.</p></details>\n    <details><summary>Who needs an EXO number?</summary><p>A business that wants to issue fiscal receipts from its own POS software rather than from an approved fiscal cash register or a fiscal receipt book.</p></details>\n    <details><summary>Do you need an EXO number with an approved fiscal cash register?</summary><p>No. An approved fiscal cash register issues fiscal receipts on its own, so there is no EXO application, no software supplier certificate and no auditor certificate.</p></details>\n  </div>\n\n  <h2 id=\"sources\" style=\"font-size:1.2rem\">Sources</h2>\n  <ul class=\"sources\">\n    <li>Malta Tax and Customs Administration, <a href=\"https://mtca.gov.mt/news-results-page/2025/02/03/new-application-form-for-vat-exo-number-(point-of-sale)\">New application form for VAT EXO number (point of sale)</a>: the application is made online; applications by email are not accepted from 10 February 2025. Checked 19 December 2026.</li>\n    <li>Government of Malta, <a href=\"https://www.servizz.gov.mt/en/Services/web-04190\">Application for exemption from the use of a fiscal cash register (EXO)</a>: what the application asks for and the published processing times. Checked 19 December 2026.</li>\n    <li>Malta Tax and Customs Administration, <a href=\"https://mtca.gov.mt/1/top-level-menu-bar/eservices/vat/Order-VAT-Fiscal-Receipt-Books\">Order VAT Fiscal Receipt Books</a>: the third route, for businesses that issue receipts from a book. Checked 19 December 2026.</li>\n    <li>Malta Government Gazette No. 21,373 of 10 January 2025, <a href=\"https://departmentofinformation.gov.mt/gov-notice/GovNotices250110\">Government Notice No. 46</a> (Malta Tax and Customs Administration, approval of a type of fiscal cash register under regulation 13(1)(b) of the Thirteenth Schedule to the VAT Act); <a href=\"https://departmentofinformation.gov.mt/media/imported/DOI/Government%20Gazette/Documents/2025/01/Government%20Gazette%20-%2010th%20January.pdf\">full issue as PDF</a>, p. 11. Checked 19 December 2026.</li>\n  </ul>\n\n  <section class=\"cta\" id=\"talk\" aria-labelledby=\"ctah\">\n    <div>\n      <h2 id=\"ctah\">Fiscal receipts without the application</h2>\n      <p>Tell us what you sell and how your customers pay. Our partner in Malta calls you back, helps with registration and brings the device.</p>\n      <a class=\"btn\" href=\"/contact\" data-talk data-track=\"cta-talk-to-us\" data-location=\"blog-end\" data-page=\"exo-number-malta\">Talk to us</a>\n    </div>\n    <!--device-->\n  </section>\n</article>\n\n<aside class=\"rail\" aria-label=\"On this page\">\n  <div class=\"rail-in\">\n    <nav class=\"toc\"><b>On this page</b><ol>\n      <li><a href=\"#what\">The number in short</a></li>\n      <li><a href=\"#who\">Who needs one</a></li>\n      <li><a href=\"#how\">How to apply</a></li>\n      <li><a href=\"#time\">How long it takes</a></li>\n      <li><a href=\"#skip\">When you do not need one</a></li>\n      <li><a href=\"#smartone\">One device</a></li>\n      <li><a href=\"#faq\">Questions</a></li>\n    </ol></nav>\n    <div class=\"rcta\"><strong>No EXO application</strong>An approved fiscal cash register, card terminal and printer in one device. Fiscal registration is part of setup.<a class=\"btn btn-p\" href=\"/contact\" data-talk data-track=\"cta-talk-to-us\" data-location=\"blog-rail\" data-page=\"exo-number-malta\">Talk to us</a><a class=\"rlink\" href=\"/malta/fiscal-cash-register\">Fiscal cash register for Malta</a><a class=\"rlink\" href=\"#prices\">See prices for Malta</a></div>\n  </div>\n</aside>\n</div>\n\n<section class=\"related\"><div class=\"wrap\">\n  <h2>Keep reading</h2>\n  <div class=\"rel\">\n    <a href=\"/blog/vat-receipt-books-malta\" data-planned><small>Malta</small><span>VAT receipt books or a fiscal cash register: what Malta expects</span></a>\n    <a href=\"/blog/card-terminal-vs-cash-register\" data-planned><small>Guide</small><span>Card terminal, cash register or receipt printer: what you actually need</span></a>\n    <a href=\"/blog/card-machine-for-small-business\" data-planned><small>Guide</small><span>Card machine for small business: what to compare</span></a>\n  </div>\n</div></section>",
+  "stickyHtml": "<div class=\"mcta\"><span>Skip the EXO paperwork?</span><a class=\"btn btn-p btn-s\" href=\"/contact\" data-talk data-track=\"cta-talk-to-us\" data-location=\"blog-sticky\" data-page=\"exo-number-malta\">Talk to us</a></div>"
+}
