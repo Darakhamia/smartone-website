@@ -1,0 +1,137 @@
+{
+  "slug": "vat-receipt-books-malta",
+  "lang": "en",
+  "title": "VAT receipt books or a fiscal cash register: what Malta expects on the counter",
+  "seoTitle": "VAT receipt books in Malta: when a book is enough | SmartOne",
+  "description": "How VAT fiscal receipt books work in Malta, how to order and return them, and what changes when a fiscal cash register prints the receipt instead.",
+  "ogTitle": "VAT receipt books or a fiscal cash register: what Malta expects on the counter",
+  "ogDescription": "How VAT fiscal receipt books work in Malta, how to order and return them, and what changes when a fiscal cash register prints the receipt instead.",
+  "dek": "Writing receipts by hand after closing is still legal in Malta, and still slow. Here is how the book works, how it is ordered, and what a fiscal cash register does differently.",
+  "topic": "malta",
+  "topicName": "Malta",
+  "datePublished": "2026-12-21",
+  "dateModified": "2026-12-21",
+  "readMinutes": 7,
+  "jsonLd": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://smartoneglobal.com/blog/vat-receipt-books-malta#article",
+      "headline": "VAT receipt books or a fiscal cash register: what Malta expects on the counter",
+      "description": "How VAT fiscal receipt books work in Malta, how to order and return them, and what changes when a fiscal cash register prints the receipt instead.",
+      "image": [
+        "https://smartoneglobal.com/blog/img/vat-receipt-books-malta-1200x630.png"
+      ],
+      "datePublished": "2026-12-21",
+      "dateModified": "2026-12-21",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Organization",
+        "name": "SmartOne",
+        "url": "https://smartoneglobal.com"
+      },
+      "publisher": {
+        "@id": "https://smartoneglobal.com/#organization"
+      },
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://smartoneglobal.com/blog#blog",
+        "name": "SmartOne Blog",
+        "url": "https://smartoneglobal.com/blog"
+      },
+      "articleSection": "Malta",
+      "keywords": [
+        "vat receipt books",
+        "vat receipt books malta",
+        "fiscal receipt book malta",
+        "vat receipt malta"
+      ],
+      "mainEntityOfPage": "https://smartoneglobal.com/blog/vat-receipt-books-malta",
+      "about": [
+        "VAT fiscal receipt book",
+        "fiscal cash register Malta",
+        "fiscal receipts"
+      ],
+      "citation": [
+        "https://mtca.gov.mt/1/top-level-menu-bar/eservices/vat/Order-VAT-Fiscal-Receipt-Books",
+        "https://mtca.gov.mt/news-results-page/2025/02/03/new-application-form-for-vat-exo-number-(point-of-sale)",
+        "https://departmentofinformation.gov.mt/gov-notice/GovNotices250110",
+        "https://www.servizz.gov.mt/en/Services/web-04190"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://smartoneglobal.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://smartoneglobal.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Malta",
+          "item": "https://smartoneglobal.com/blog/topic/malta"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "VAT receipt books or a fiscal cash register: what Malta expects on the counter"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is a VAT fiscal receipt book in Malta?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A book of numbered receipts issued by the Malta Tax and Customs Administration. You write the sale in the book by hand and give the customer their copy, and that copy is the fiscal receipt."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I order VAT fiscal receipt books?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Through the online form on the Malta Tax and Customs Administration site. You are notified when the books are ready, usually within about a week, and you collect them at the Maltapost branch you chose when you applied."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can someone else collect my receipt books?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A taxpayer may give a third party a power of attorney to collect the books, and the tax administration publishes a standard form for it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What do I do with used receipt books?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Maltapost accepts used books, and unused books you no longer need, for return to the Office of the Commissioner for Tax and Customs. Total the sales for the receipts in the book on the form on its last page."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I still need receipt books if I have a fiscal cash register?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An approved fiscal cash register prints the fiscal receipt itself, so the book is not how you issue receipts day to day. Many businesses keep a book as a fallback. Your accountant can confirm what applies to your business."
+          }
+        }
+      ]
+    }
+  ],
+  "html": "<div class=\"wrap\">\n  <nav class=\"crumbs\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/\">Home</a></li><li><a href=\"/blog\">Blog</a></li><li><a href=\"/blog/topic/malta\">Malta</a></li></ol></nav>\n\n  <header class=\"art\">\n    <span class=\"eyebrow\">Malta</span>\n    <h1>VAT receipt books or a fiscal cash register: what Malta expects on the counter</h1>\n    <p class=\"dek\">Writing receipts by hand after closing is still legal in Malta, and still slow. Here is how the book works, how it is ordered, and what a fiscal cash register does differently.</p>\n    <div class=\"meta\"><span>By <b>SmartOne team</b></span><span>Reviewed by <b>Alex Tkach, Head of Product</b></span><span>Updated <time datetime=\"2026-12-21\">21 December 2026</time></span><span>7 min read</span></div>\n    \n  </header>\n</div>\n\n<div class=\"wrap grid\">\n<article>\n  <section class=\"summary\" aria-labelledby=\"sum\">\n    <span class=\"eyebrow\" id=\"sum\">Short answer</span>\n    <p class=\"answer\">In Malta a fiscal receipt can come from an <a href=\"/malta/fiscal-cash-register\">approved fiscal cash register</a>, from a computerised point of sale with an EXO number, or from a VAT fiscal receipt book. The book is ordered from the tax administration, collected at Maltapost and written by hand. A register prints the receipt as part of the sale, keeps cash and card in the same shift and closes the day with a Z-report.</p>\n    <ul>\n      <li>Books are ordered online and are usually ready in about a week.</li>\n      <li>Used and unused books go back through Maltapost, with the sales totalled.</li>\n      <li>A register removes the evening writing-up, not the record keeping.</li>\n    </ul>\n  </section>\n  \n\n  <h2 id=\"ways\">What are the three ways to issue a fiscal receipt in Malta?</h2>\n  <p>Maltese VAT law gives a business three ways to issue a fiscal receipt: an approved fiscal cash register, a computerised point of sale that has been given an EXO number, or a VAT fiscal receipt book. Which of them fits a business depends on how it sells, and your accountant can confirm what applies to yours.</p>\n  <div class=\"tbl\"><table>\n    <thead><tr><th>Route</th><th>What issues the receipt</th><th>What you arrange first</th></tr></thead>\n    <tbody>\n      <tr><td>Approved fiscal cash register</td><td>The device prints the receipt as part of the sale.</td><td>Fiscal registration of the device.</td></tr>\n      <tr><td>Point of sale with an EXO number</td><td>Your own POS software, with the EXO number printed on the receipt.</td><td>A software supplier certificate, an auditor certificate and an application to the tax administration.</td></tr>\n      <tr><td>VAT fiscal receipt book</td><td>You, by hand, from a numbered book.</td><td>An order for books, and a Maltapost branch to collect them from.</td></tr>\n    </tbody>\n    <caption>Three routes to a fiscal receipt in Malta.</caption>\n  </table></div>\n  <p>The EXO route is for businesses that want to keep running their own POS software; it is covered in <a href=\"/blog/exo-number-malta\" data-planned>What is an EXO number in Malta</a>.</p>\n\n  <h2 id=\"book\">How does a VAT fiscal receipt book work?</h2>\n  <p>Each receipt in the book is numbered and comes in copies: the customer takes one, the book keeps the other. You write what was sold and the amount at the moment of the sale, not at the end of the week. The book is the record, so it has to be kept safe, legible and complete, and the sales in it have to agree with what you declare.</p>\n  <ul class=\"check\">\n    <li><strong>One line per sale, written at the counter.</strong> Not reconstructed from memory after closing.</li>\n    <li><strong>Numbers stay in order.</strong> A missing or spoiled receipt still belongs in the book.</li>\n    <li><strong>Totals are added up per book</strong> on the form on the last page, before the book goes back.</li>\n  </ul>\n  \n\n  <h2 id=\"order\">How do you order and return receipt books?</h2>\n  <ol class=\"steps\">\n    <li>Fill in the online order form on the tax administration site, with a correct phone number and email address.</li>\n    <li>Wait for the notification that the books are ready. It comes by email, or by post if you have no email on file, and should arrive within about a week.</li>\n    <li>Collect the books at the Maltapost branch you chose on the application. Someone else can collect them for you with a power of attorney, on the standard form.</li>\n    <li>Need more books than your quota allows? There is a separate request to increase the quota.</li>\n    <li>Return used books, and unused books you no longer need, through Maltapost, with the sales for that book totalled on its last page.</li>\n  </ol>\n  <p class=\"srcline\">Source: Malta Tax and Customs Administration, Order VAT Fiscal Receipt Books.</p>\n\n  <h2 id=\"compare\">Book or register: what is the real difference?</h2>\n  <div class=\"tbl\"><table>\n    <thead><tr><th>Day to day</th><th>Receipt book</th><th>Approved fiscal cash register</th></tr></thead>\n    <tbody>\n      <tr><td>Issuing the receipt</td><td>Written by hand, one at a time</td><td>Printed with the sale</td></tr>\n      <tr><td>Busy hour</td><td>The queue waits for the pen</td><td>The queue waits for the tap</td></tr>\n      <tr><td>Card payments</td><td>A separate card terminal, so two records of the same sale</td><td>Card, phone and cash on the same device</td></tr>\n      <tr><td>End of day</td><td>Add up the receipts by hand</td><td>Close the day with a Z-report on the device</td></tr>\n      <tr><td>What you keep</td><td>The physical books</td><td>The device record, plus whatever your accountant asks for</td></tr>\n      <tr><td>Mistakes</td><td>Handwriting, arithmetic, a missing copy</td><td>The amount comes from the sale itself</td></tr>\n    </tbody>\n    <caption>The same shop, two ways of issuing the receipt.</caption>\n  </table></div>\n  <p>Neither route changes what you owe. What changes is how much of your evening goes into paperwork, and how often the till, the card terminal and the book disagree.</p>\n\n  <h2 id=\"switch\">What changes on the counter</h2>\n  <p>Shops that move from a book to a register usually notice three things in the first week. The writing-up after closing disappears, because the receipt was issued when the sale happened. Card and cash stop being two separate stories, because they are recorded on the same device. And the end of the day becomes one report instead of an addition exercise.</p>\n  <div class=\"icta\">\n    <p>Want to see what your counter looks like without the book?</p>\n    <a class=\"btn btn-p\" href=\"/contact\" data-talk data-track=\"cta-talk-to-us\" data-location=\"blog-mid\" data-page=\"vat-receipt-books-malta\">Talk to us</a>\n  </div>\n\n  <h2 id=\"smartone\">One approved device instead of three</h2>\n  <p>SmartOne is approved by the Malta Tax and Customs Administration as a type of fiscal cash register, published in the Government Gazette on 10 January 2025. It is the register, the card terminal and the receipt printer in one handheld device. The fiscal receipt prints as part of the payment, whether the customer paid by card, by phone or in cash. There is no EXO application, no software supplier certificate and no auditor certificate: fiscal registration of the device is part of your setup. You close the day with a Z-report on the device, and the Merchant Portal holds revenue, average ticket, payment methods and best sellers for whatever period you choose. Card payouts are sent to the bank account you already use, next working day. The device needs mobile signal to take card payments.</p>\n  \n\n  <h3 id=\"prices\">SmartOne prices in Malta</h3>\n  <p>Plans are priced per country. For the Maltese ones, see <a href=\"/pricing?country=mt&amp;lang=en\">SmartOne prices for Malta</a>.</p>\n\n  <h2 id=\"faq\">Questions businesses in Malta ask</h2>\n  <div>\n    <details open><summary>What is a VAT fiscal receipt book in Malta?</summary><p>A book of numbered receipts issued by the Malta Tax and Customs Administration. You write the sale in the book by hand and give the customer their copy, and that copy is the fiscal receipt.</p></details>\n    <details><summary>How do I order VAT fiscal receipt books?</summary><p>Through the online form on the Malta Tax and Customs Administration site. You are notified when the books are ready, usually within about a week, and you collect them at the Maltapost branch you chose when you applied.</p></details>\n    <details><summary>Can someone else collect my receipt books?</summary><p>Yes. A taxpayer may give a third party a power of attorney to collect the books, and the tax administration publishes a standard form for it.</p></details>\n    <details><summary>What do I do with used receipt books?</summary><p>Maltapost accepts used books, and unused books you no longer need, for return to the Office of the Commissioner for Tax and Customs. Total the sales for the receipts in the book on the form on its last page.</p></details>\n    <details><summary>Do I still need receipt books if I have a fiscal cash register?</summary><p>An approved fiscal cash register prints the fiscal receipt itself, so the book is not how you issue receipts day to day. Many businesses keep a book as a fallback. Your accountant can confirm what applies to your business.</p></details>\n  </div>\n\n  <h2 id=\"sources\" style=\"font-size:1.2rem\">Sources</h2>\n  <ul class=\"sources\">\n    <li>Malta Tax and Customs Administration, <a href=\"https://mtca.gov.mt/1/top-level-menu-bar/eservices/vat/Order-VAT-Fiscal-Receipt-Books\">Order VAT Fiscal Receipt Books</a>: ordering online, notification when books are ready, about a week, collection at a Maltapost branch, power of attorney for collection by a third party, increasing the quota and returning used or unused books. Checked 19 December 2026.</li>\n    <li>Malta Tax and Customs Administration, <a href=\"https://mtca.gov.mt/news-results-page/2025/02/03/new-application-form-for-vat-exo-number-(point-of-sale)\">New application form for VAT EXO number (point of sale)</a>: online application form; applications by email are not accepted from 10 February 2025. Checked 19 December 2026.</li>\n    <li>Government of Malta, <a href=\"https://www.servizz.gov.mt/en/Services/web-04190\">Application for exemption from the use of a fiscal cash register (EXO)</a>: the service page for the EXO route. Checked 19 December 2026.</li>\n    <li>Malta Government Gazette No. 21,373 of 10 January 2025, <a href=\"https://departmentofinformation.gov.mt/gov-notice/GovNotices250110\">Government Notice No. 46</a> (Malta Tax and Customs Administration, approval of a type of fiscal cash register under regulation 13(1)(b) of the Thirteenth Schedule to the VAT Act); <a href=\"https://departmentofinformation.gov.mt/media/imported/DOI/Government%20Gazette/Documents/2025/01/Government%20Gazette%20-%2010th%20January.pdf\">full issue as PDF</a>, p. 11. Checked 19 December 2026.</li>\n  </ul>\n\n  <section class=\"cta\" id=\"talk\" aria-labelledby=\"ctah\">\n    <div>\n      <h2 id=\"ctah\">Fiscal receipts without the handwriting</h2>\n      <p>Tell us what you sell and how your customers pay. Our partner in Malta calls you back, helps with registration and brings the device.</p>\n      <a class=\"btn\" href=\"/contact\" data-talk data-track=\"cta-talk-to-us\" data-location=\"blog-end\" data-page=\"vat-receipt-books-malta\">Talk to us</a>\n    </div>\n    <!--device-->\n  </section>\n</article>\n\n<aside class=\"rail\" aria-label=\"On this page\">\n  <div class=\"rail-in\">\n    <nav class=\"toc\"><b>On this page</b><ol>\n      <li><a href=\"#ways\">Three ways to issue a receipt</a></li>\n      <li><a href=\"#book\">How the book works</a></li>\n      <li><a href=\"#order\">Ordering and returning books</a></li>\n      <li><a href=\"#compare\">Book or register</a></li>\n      <li><a href=\"#switch\">What changes on the counter</a></li>\n      <li><a href=\"#smartone\">One device</a></li>\n      <li><a href=\"#faq\">Questions</a></li>\n    </ol></nav>\n    <div class=\"rcta\"><strong>Receipts that print themselves</strong>An approved fiscal cash register, card terminal and printer in one device, registered for you at setup.<a class=\"btn btn-p\" href=\"/contact\" data-talk data-track=\"cta-talk-to-us\" data-location=\"blog-rail\" data-page=\"vat-receipt-books-malta\">Talk to us</a><a class=\"rlink\" href=\"/malta/fiscal-cash-register\">Fiscal cash register for Malta</a><a class=\"rlink\" href=\"#prices\">See prices for Malta</a></div>\n  </div>\n</aside>\n</div>\n\n<section class=\"related\"><div class=\"wrap\">\n  <h2>Keep reading</h2>\n  <div class=\"rel\">\n    <a href=\"/blog/exo-number-malta\" data-planned><small>Malta</small><span>What is an EXO number in Malta, and when you do not need one</span></a>\n    <a href=\"/blog/card-machine-for-small-business\" data-planned><small>Guide</small><span>Card machine for small business: what to compare</span></a>\n    <a href=\"/blog/card-machine-cost\" data-planned><small>Costs and fees</small><span>How much does a card machine cost?</span></a>\n  </div>\n</div></section>",
+  "stickyHtml": "<div class=\"mcta\"><span>Receipts without the book?</span><a class=\"btn btn-p btn-s\" href=\"/contact\" data-talk data-track=\"cta-talk-to-us\" data-location=\"blog-sticky\" data-page=\"vat-receipt-books-malta\">Talk to us</a></div>"
+}

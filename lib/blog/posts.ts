@@ -15,18 +15,15 @@ export type BlogPost = BlogSource & { cover: string };
    article is a 404, stays out of the lists, the sitemap and every link (links
    to it read as plain text) until its line here is removed. */
 const HOLD: Partial<Record<string, string>> = {
-  /* Review of 14.12.2026: does SmartOne have a declaración responsable for the
-     device software? Alex is asking Mark. If yes, keep "Está preparado para
-     VeriFactu" and bring back "pídenos la declaración responsable"; if no,
-     delete the sentence "Está preparado para VeriFactu." Before it goes out,
-     also settle the 2027 dates in its table with Alex – the rest of the
-     Spanish site dropped "Verifactu 2027" (01.12.2026). */
-  "verifactu-obligatorio": "waiting for Mark: declaración responsable",
+  /* verifactu-obligatorio was held from 14.12 to 21.12.2026 over the
+     declaración responsable: SmartOne has none, and the article promises none
+     (ES-VERSIONS, 20.12.2026, rule 4). */
 };
 
 /* An article goes out at midnight in Malta on its datePublished – the date the
    article itself shows – so the whole blog can be deployed ahead of the
-   launch and nothing is visible before its date. December dates, so CET. */
+   launch and nothing is visible before its date. Dates before the end of
+   March, so CET. */
 function launchAt(date: string): Date {
   return new Date(`${date}T00:00:00+01:00`);
 }
@@ -80,6 +77,56 @@ export function localize(post: BlogPost, lang: Lang): BlogPost {
   return { ...t, cover: coverUrl(`${post.slug}-${lang}-1200x630.png`) };
 }
 
+/* Articles about one market's own rules – Malta's law, tax office and
+   procedures (ES-VERSIONS, 20.12.2026, rule 1). They are not translated, and
+   they are listed only for readers in English: the site's other languages are
+   the Spanish market's. Their page is open to everyone, in English. */
+const ENGLISH_ONLY = new Set(["exo-number-malta", "vat-receipt-books-malta"]);
+
+/* Spanish versions of English articles (ES-VERSIONS, rule 2): written for
+   Spain by Nadya – their own slug, figures and sources – so they stand in for
+   the article in Spanish and no translation of it is made. A reader in
+   Spanish gets the version in the lists, in the links of other articles, and
+   on the English article's address (redirected); both pages name each other
+   as hreflang alternates. Only once the version is out. */
+const VERSIONS: Partial<Record<string, Partial<Record<Lang, string>>>> = {
+  "card-machine-contract": { es: "contrato-de-datafono" },
+  "cash-float": { es: "fondo-de-caja" },
+  "card-terminal-vs-cash-register": { es: "datafono-o-tpv" },
+  "end-of-day-close": { es: "arqueo-de-caja" },
+};
+
+/** The article a reader in `lang` is given for `slug`: its version in that
+    language when it has one out, else the article itself. */
+export function versionFor(slug: string, lang: Lang, now: Date = blogNow()): string {
+  const v = VERSIONS[slug]?.[lang];
+  const version = v ? getPost(v) : undefined;
+  return version && isLive(version, now) ? version.slug : slug;
+}
+
+/** The article's addresses by language, for hreflang: an article and its
+    versions name each other, with the English one as x-default; an article
+    written only in Spanish is its own x-default (ES-VERSIONS, rule 3). Empty
+    for the rest – one address, whatever the reader's language. Takes the
+    article as written (getPost), not a translation. */
+export function articleLanguages(post: BlogPost, now: Date = blogNow()): Partial<Record<Lang | "x-default", string>> {
+  const original = Object.keys(VERSIONS).find((en) => Object.values(VERSIONS[en] ?? {}).includes(post.slug));
+  const en = original ?? post.slug;
+  const versions = VERSIONS[en];
+  if (versions) {
+    const out: Partial<Record<Lang | "x-default", string>> = {};
+    for (const slug of [en, ...Object.values(versions)]) {
+      const p = getPost(slug);
+      if (p && isLive(p, now)) out[p.lang] = `/blog/${slug}`;
+    }
+    if (Object.keys(out).length < 2) return {};
+    out["x-default"] = out.en ?? `/blog/${post.slug}`;
+    return out;
+  }
+  if (post.lang !== "en") return { [post.lang]: `/blog/${post.slug}`, "x-default": `/blog/${post.slug}` };
+  return {};
+}
+
 /* SO_BLOG_PREVIEW=1 shows held articles too – for a local look at one before
    it is released. Like SO_BLOG_NOW, it can't be set on the host. */
 const showHeld = process.env.SO_BLOG_PREVIEW === "1";
@@ -101,11 +148,11 @@ export function getPost(slug: string): BlogPost | undefined {
   return POSTS.find((p) => p.slug === slug);
 }
 
-/** Live posts among `slugs`, in that order and in `lang` where translated –
-    for the link lines around the site. */
+/** Live posts among `slugs`, in that order and in `lang` where translated
+    (or as their version in `lang`) – for the link lines around the site. */
 export function liveGuides(slugs: readonly string[], lang: Lang, now: Date = blogNow()): BlogPost[] {
   return slugs
-    .map(getPost)
+    .map((slug) => getPost(versionFor(slug, lang, now)))
     .filter((p): p is BlogPost => !!p && isLive(p, now))
     .map((p) => localize(p, lang));
 }
@@ -113,9 +160,13 @@ export function liveGuides(slugs: readonly string[], lang: Lang, now: Date = blo
 /* /blog lists the English articles for everyone, translated where the reader's
    language has a translation; an article written in another language is
    listed only for readers in that language (the Spanish ones on the Spanish
-   version). The article pages themselves are open to all. */
+   version). In Spanish an article with a Spanish version is listed as the
+   version, and the Malta-only ones are left out (ENGLISH_ONLY, VERSIONS).
+   The article pages themselves are open to all. */
 export function listedPosts(lang: Lang, now: Date = blogNow()): BlogPost[] {
   return livePosts(now)
+    .filter((p) => lang === "en" || !ENGLISH_ONLY.has(p.slug))
+    .filter((p) => versionFor(p.slug, lang, now) === p.slug)
     .map((p) => localize(p, lang))
     .filter((p) => p.lang === "en" || p.lang === lang);
 }
@@ -130,6 +181,9 @@ export type BlogTopic = {
   description: string;
   /** The same in the other languages the topic's articles are translated into. */
   translations?: Partial<Record<Lang, { name: string; description: string }>>;
+  /** The topic of its own in another language, which stands in for this one
+      there once it has an article out (Nadya's Spanish topics). */
+  versions?: Partial<Record<Lang, string>>;
 };
 
 export const TOPICS: BlogTopic[] = [
@@ -138,6 +192,7 @@ export const TOPICS: BlogTopic[] = [
     name: "Choosing a card machine",
     lang: "en",
     description: "What to compare between card machines and providers before you sign.",
+    versions: { es: "como-elegir-datafono" },
     translations: {
       es: { name: "Cómo elegir un datáfono", description: "Qué comparar entre datáfonos y proveedores antes de firmar." },
       uk: {
@@ -191,6 +246,41 @@ export const TOPICS: BlogTopic[] = [
     },
   },
   {
+    slug: "running-the-till",
+    name: "Running the till",
+    lang: "en",
+    description: "Opening the till, taking card and cash through the day, and closing it so the numbers match.",
+    translations: {
+      uk: {
+        name: "Робота з касою",
+        description: "Як відкрити касу, приймати картки й готівку протягом дня і закрити її так, щоб цифри зійшлися.",
+      },
+      ru: {
+        name: "Работа с кассой",
+        description: "Как открыть кассу, принимать карты и наличные в течение дня и закрыть её так, чтобы цифры сошлись.",
+      },
+    },
+    versions: { es: "gestion-de-caja" },
+  },
+  {
+    slug: "malta",
+    name: "Malta",
+    lang: "en",
+    description: "Receipt books, fiscal cash registers, EXO numbers and what the tax office expects from a business in Malta.",
+  },
+  {
+    slug: "como-elegir-datafono",
+    name: "Cómo elegir datáfono",
+    lang: "es",
+    description: "Qué comparar entre datáfonos, TPV y proveedores antes de firmar.",
+  },
+  {
+    slug: "gestion-de-caja",
+    name: "Gestión de caja",
+    lang: "es",
+    description: "Abrir la caja, cobrar con tarjeta y en efectivo durante el día y cerrarla para que cuadre.",
+  },
+  {
     slug: "verifactu",
     name: "VeriFactu",
     lang: "es",
@@ -214,14 +304,42 @@ export function liveTopics(now: Date = blogNow()): BlogTopic[] {
   return TOPICS.filter((t) => live.some((p) => p.topic === t.slug));
 }
 
+/** The topic a reader in `lang` is given for `slug`: its own version in that
+    language when that has a page, else the topic itself. */
+export function topicVersionFor(slug: string, lang: Lang, now: Date = blogNow()): string {
+  const v = getTopic(slug)?.versions?.[lang];
+  return v && liveTopics(now).some((t) => t.slug === v) ? v : slug;
+}
+
+/** The topics of the articles /blog lists for `lang` – its topic links. */
+export function listedTopics(lang: Lang, now: Date = blogNow()): BlogTopic[] {
+  const used = new Set(listedPosts(lang, now).map((p) => topicVersionFor(p.topic, lang, now)));
+  // in TOPICS order, a version taking its topic's place
+  const order = new Set(TOPICS.map((t) => topicVersionFor(t.slug, lang, now)));
+  return [...order].filter((slug) => used.has(slug)).map((slug) => topicIn(getTopic(slug)!, lang));
+}
+
+/** A topic page's articles for a reader in `lang`: what /blog lists for them
+    under it, or – for a topic of another language's articles (the Spanish
+    ones read in English, Malta read in Spanish) – the topic's own articles. */
+export function topicPosts(slug: string, lang: Lang, now: Date = blogNow()): BlogPost[] {
+  const listed = listedPosts(lang, now).filter((p) => topicVersionFor(p.topic, lang, now) === slug);
+  if (listed.length) return listed;
+  return livePosts(now)
+    .filter((p) => p.topic === slug)
+    .map((p) => localize(p, lang));
+}
+
 /* The article HTML as it goes on the page, for one reader:
    - links to articles that are not out (held, dated later, or not written
      yet – data-planned) become plain text, as the handoff asks; a related-
      reading card pointing at one is dropped, and an emptied card row with it;
    - links to a topic page that has no live article yet become text too;
+   - a link to an article or topic with a version in the reader's language
+     (VERSIONS, BlogTopic.versions) goes to the version;
    - the device photo is the reader's country's model (one model per market,
      AGENTS.md). Cropped to the device by CSS: the photos are square. */
-export function renderArticle(post: BlogPost, country: Country, now: Date = blogNow()): string {
+export function renderArticle(post: BlogPost, country: Country, lang: Lang, now: Date = blogNow()): string {
   const live = new Set(livePosts(now).map((p) => p.slug));
   const topics = new Set(liveTopics(now).map((t) => t.slug));
 
@@ -231,7 +349,12 @@ export function renderArticle(post: BlogPost, country: Country, now: Date = blog
     const article = href.match(/^\/blog\/([a-z0-9-]+)$/)?.[1];
     const topic = href.match(/^\/blog\/topic\/([a-z0-9-]+)$/)?.[1];
     const isOut = article ? live.has(article) : topic ? topics.has(topic) : !planned;
-    if (isOut) return planned ? `<a${attrs.replace(/\sdata-planned\b/, "")}>${inner}</a>` : whole;
+    if (isOut) {
+      // the reader's own-language version of the article or topic, where there is one
+      const to = article ? `/blog/${versionFor(article, lang, now)}` : topic ? `/blog/topic/${topicVersionFor(topic, lang, now)}` : href;
+      const a = attrs.replace(/\sdata-planned\b/, "").replace(`href="${href}"`, `href="${to}"`);
+      return a === attrs ? whole : `<a${a}>${inner}</a>`;
+    }
     if (inner.includes("<small>")) return "";
     return `<span class="planned">${inner}</span>`;
   });

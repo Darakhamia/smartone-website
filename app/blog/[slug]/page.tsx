@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import { ViewTransition } from "react";
 import "../article.css";
 import { ArticleEnhancer } from "@/components/blog/article-enhancer";
-import { getPost, isLive, localize, renderArticle } from "@/lib/blog/posts";
+import { articleLanguages, getPost, isLive, localize, renderArticle, versionFor } from "@/lib/blog/posts";
 import { getActiveCountry, getActiveLang } from "@/lib/country-server";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -14,7 +14,10 @@ type Props = { params: Promise<{ slug: string }> };
    head: title, description, canonical, Open Graph and the JSON-LD graph. An
    article that isn't out yet – held, or before its date – is a 404.
    A reader in another language gets the translation, where there is one, at
-   the same URL (localize in lib/blog/posts.ts); the canonical stays this URL. */
+   the same URL (localize in lib/blog/posts.ts); the canonical stays this URL.
+   An article with a version of its own in the reader's language (Nadya's
+   Spanish ones) sends them there instead – only readers who chose that
+   language, so search engines, which carry no cookie, see both. */
 const OG_LOCALE = { en: "en_GB", es: "es_ES", uk: "uk_UA", ru: "ru_RU" } as const;
 
 async function findPost(slug: string) {
@@ -30,7 +33,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: { absolute: post.seoTitle },
     description: post.description,
-    alternates: { canonical: path },
+    alternates: { canonical: path, languages: articleLanguages(getPost(post.slug) ?? post) },
     openGraph: {
       type: "article",
       siteName: "SmartOne",
@@ -49,9 +52,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 export default async function BlogPostPage({ params }: Props) {
-  const post = await findPost((await params).slug);
+  const { slug } = await params;
+  const lang = await getActiveLang();
+  const post = await findPost(slug);
   if (!post) notFound();
-  const html = renderArticle(post, await getActiveCountry());
+  const version = versionFor(slug, lang);
+  if (version !== slug) redirect(`/blog/${version}`);
+  const html = renderArticle(post, await getActiveCountry(), lang);
   const ld = JSON.stringify({ "@context": "https://schema.org", "@graph": post.jsonLd }).replace(/</g, "\\u003c");
 
   /* Opened from a blog link (transition type "blog"), the page before it

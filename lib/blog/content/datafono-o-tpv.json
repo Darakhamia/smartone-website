@@ -1,0 +1,143 @@
+{
+  "slug": "datafono-o-tpv",
+  "lang": "es",
+  "title": "Datáfono, TPV o caja registradora: qué necesitas de verdad",
+  "seoTitle": "Diferencia entre datáfono y TPV: qué necesitas | SmartOne",
+  "description": "Qué hace un datáfono, qué hace un TPV, qué añade la impresora de tickets y cómo saber qué combinación necesita tu mostrador, o si un solo dispositivo cubre las tres cosas.",
+  "ogTitle": "Datáfono, TPV o caja registradora: qué necesitas de verdad",
+  "ogDescription": "Qué hace un datáfono, qué hace un TPV, qué añade la impresora de tickets y cómo saber qué combinación necesita tu mostrador, o si un solo dispositivo cubre las tres cosas.",
+  "dek": "Tres aparatos, tres contratos y tres juegos de números que tienen que cuadrar. Esto es para qué sirve cada uno, y cuándo necesitas menos de los tres.",
+  "topic": "como-elegir-datafono",
+  "topicName": "Cómo elegir datáfono",
+  "datePublished": "2027-01-07",
+  "dateModified": "2027-01-07",
+  "readMinutes": 7,
+  "jsonLd": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://smartoneglobal.com/blog/datafono-o-tpv#article",
+      "headline": "Datáfono, TPV o caja registradora: qué necesitas de verdad",
+      "description": "Qué hace un datáfono, qué hace un TPV, qué añade la impresora de tickets y cómo saber qué combinación necesita tu mostrador, o si un solo dispositivo cubre las tres cosas.",
+      "image": [
+        "https://smartoneglobal.com/blog/img/datafono-o-tpv-1200x630.png"
+      ],
+      "datePublished": "2027-01-07",
+      "dateModified": "2027-01-07",
+      "inLanguage": "es",
+      "author": {
+        "@type": "Organization",
+        "name": "SmartOne",
+        "url": "https://smartoneglobal.com"
+      },
+      "publisher": {
+        "@id": "https://smartoneglobal.com/#organization"
+      },
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://smartoneglobal.com/blog#blog",
+        "name": "SmartOne Blog",
+        "url": "https://smartoneglobal.com/blog"
+      },
+      "articleSection": "Cómo elegir datáfono",
+      "keywords": [
+        "diferencia entre datáfono y tpv",
+        "datáfono o tpv",
+        "qué es un tpv",
+        "tpv o caja registradora"
+      ],
+      "mainEntityOfPage": "https://smartoneglobal.com/blog/datafono-o-tpv",
+      "about": [
+        "datáfono",
+        "TPV",
+        "caja registradora"
+      ],
+      "citation": [
+        "https://www.bde.es/f/webbe/GAP/Secciones/SalaPrensa/NotasInformativas/26/presbe2026-100.pdf",
+        "https://www.ecb.europa.eu/stats/ecb_surveys/space/shared/pdf/ecb.space2026.en.pdf"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://smartoneglobal.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://smartoneglobal.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Cómo elegir datáfono",
+          "item": "https://smartoneglobal.com/blog/topic/como-elegir-datafono"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Datáfono, TPV o caja registradora: qué necesitas de verdad"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Cuál es la diferencia entre un datáfono y un TPV?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El datáfono cobra: acepta la tarjeta y el móvil y manda el dinero a tu banco. El TPV registra la venta: qué se vendió, a qué precio y cuánto suma el día. Uno responde a «ha entrado el dinero» y el otro a «qué hemos vendido»."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Necesito una caja registradora si ya tengo datáfono?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Si solo necesitas cobrar, no. Si necesitas ventas por producto, un total diario fiable y tickets que detallen lo comprado, sí necesitas la parte de caja, como segundo aparato o integrada en el mismo dispositivo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué añade la impresora de tickets?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El ticket en papel en el mostrador. Algunos datáfonos imprimen y otros solo muestran el pago en pantalla y envían el justificante en digital. Si tu clientela o tu gestoría esperan papel, compruébalo antes de contratar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Un «TPV» incluye siempre caja y software?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, y aquí está la confusión más cara: hay proveedores que llaman TPV a lo que es solo un datáfono. Pregunta qué incluye exactamente: productos y precios, informes, cuentas de empleados, impresión del ticket y cobro con tarjeta."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puede un solo dispositivo hacer las tres cosas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Un dispositivo de mano puede ser la caja, el datáfono y la impresora a la vez, lo que elimina el cuadre entre aparatos y el segundo y el tercer contrato."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Y la parte de Verifactu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Afecta al sistema con el que emites facturas y tickets, no al aparato que cobra la tarjeta. Qué pedirle al proveedor está en nuestra guía sobre qué TPV cumple VeriFactu."
+          }
+        }
+      ]
+    }
+  ],
+  "html": "<div class=\"wrap\">\n  <nav class=\"crumbs\" aria-label=\"Ruta\"><ol><li><a href=\"/\">Inicio</a></li><li><a href=\"/blog\">Blog</a></li><li><a href=\"/blog/topic/como-elegir-datafono\">Cómo elegir datáfono</a></li></ol></nav>\n\n  <header class=\"art\">\n    <span class=\"eyebrow\">Cómo elegir datáfono</span>\n    <h1>Datáfono, TPV o caja registradora: qué necesitas de verdad</h1>\n    <p class=\"dek\">Tres aparatos, tres contratos y tres juegos de números que tienen que cuadrar. Esto es para qué sirve cada uno, y cuándo necesitas menos de los tres.</p>\n    <div class=\"meta\"><span>Por <b>equipo de SmartOne</b></span><span>Revisado por <b>Alex Tkach, Head of Product</b></span><span>Actualizado <time datetime=\"2027-01-07\">7 de enero de 2027</time></span><span>7 min de lectura</span></div>\n    \n  </header>\n</div>\n\n<div class=\"wrap grid\">\n<article>\n  <section class=\"summary\" aria-labelledby=\"sum\">\n    <span class=\"eyebrow\" id=\"sum\">Respuesta corta</span>\n    <p class=\"answer\">El datáfono cobra. La caja registradora o el TPV registra qué se ha vendido y suma el día. La impresora produce el papel que se lleva el cliente. Muchos mostradores tienen los tres como aparatos separados, cada uno con su contrato y sus números. Un solo dispositivo de mano puede hacer las tres cosas y ahorrarte el cuadre entre ellas. Decídelo por lo que necesitas saber al final del día, no por lo que hay encima del mostrador.</p>\n    <ul>\n      <li>Cobrar y registrar la venta son dos trabajos distintos.</li>\n      <li>Tres aparatos son tres juegos de números que tienen que coincidir.</li>\n      <li>Si necesitas ventas por producto, necesitas la parte de caja.</li>\n    </ul>\n  </section>\n  \n\n  <h2 id=\"trabajos\">¿Qué hace cada uno?</h2>\n  <div class=\"tbl\"><table>\n    <thead><tr><th>Aparato</th><th>Su trabajo</th><th>Lo que no puede hacer solo</th></tr></thead>\n    <tbody>\n      <tr><td>Datáfono</td><td>Cobra con tarjeta y con móvil, y envía el dinero a tu banco.</td><td>Decirte qué se ha vendido, o registrar una venta en efectivo.</td></tr>\n      <tr><td>Caja registradora</td><td>Registra la venta artículo por artículo, guarda tus precios y suma el día.</td><td>Cobrar con tarjeta por su cuenta.</td></tr>\n      <tr><td>Impresora de tickets</td><td>Imprime el ticket para el cliente.</td><td>Decidir qué va escrito en él: eso viene de la caja.</td></tr>\n      <tr><td>Software de TPV</td><td>La caja, como programa en una tableta o un ordenador, normalmente con informes y cuentas de empleados.</td><td>Cobrar ni imprimir sin aparatos conectados.</td></tr>\n    </tbody>\n    <caption>Cuatro cosas a las que en el día a día se llama «la caja».</caption>\n  </table></div>\n  <p>Cobrar con tarjeta ya es lo normal: en España la tarjeta física se acepta en el 91&nbsp;% de los pequeños comercios, la hostelería y los servicios personales, y los dispositivos móviles, en el 87&nbsp;%. El 61&nbsp;% de los establecimientos cobra ya la mayor parte de sus ventas por medios electrónicos. Así que la pregunta rara vez es si aceptar tarjetas, sino cuántos aparatos hacen falta detrás.</p>\n  <p class=\"srcline\">Fuente: Banco de España, Estudio sobre hábitos en el uso del efectivo 2026.</p>\n\n  <h2 id=\"palabras\">El lío de las palabras</h2>\n  <p>En España «TPV» se usa para casi todo: para el programa de caja, para el aparato que cobra y para el conjunto. Y «datáfono» se usa a veces para equipos que además llevan caja dentro. El resultado es que dos presupuestos pueden decir «TPV» y referirse a cosas distintas.</p>\n  <p>Antes de comparar precios, iguala el vocabulario. Pregunta qué incluye exactamente cada oferta: si lleva catálogo de productos y precios, si imprime el ticket, si registra ventas en efectivo, si tiene informes y cuentas de empleados, y si el cobro con tarjeta va dentro o es un contrato aparte.</p>\n  \n\n  <h2 id=\"combinaciones\">Las combinaciones habituales</h2>\n  <ul class=\"check\">\n    <li><strong>Solo datáfono.</strong> Puestos de mercado, servicios a domicilio, quien vende cuatro cosas y lleva el registro en otro sitio.</li>\n    <li><strong>Caja más datáfono.</strong> El mostrador clásico: dos aparatos, dos informes y cifras tecleadas dos veces si no están conectados.</li>\n    <li><strong>Software de TPV más impresora más datáfono.</strong> Más informes, más cables, más cosas que actualizar y, casi siempre, una cuota mensual de software.</li>\n    <li><strong>Un solo dispositivo para las tres cosas.</strong> Caja, datáfono e impresora en uno, de modo que la venta y el cobro son el mismo registro.</li>\n  </ul>\n  <p>El efectivo no desaparece en ninguna de ellas. En 2026 seguía siendo el medio de pago más usado en el punto de venta en diez de los veintiún países de la zona del euro encuestados, con cuotas que van del 18&nbsp;% en los Países Bajos al 58&nbsp;% en Eslovenia. Elijas lo que elijas, tiene que registrar también la venta en efectivo.</p>\n  <p class=\"srcline\">Fuente: Banco Central Europeo, SPACE 2026, zona del euro.</p>\n\n  <h2 id=\"decidir\">Cómo decidir qué necesitas</h2>\n  <ol class=\"steps\">\n    <li><b>¿Qué necesitas saber al cerrar?</b> Si con «cuánto ha entrado» te vale, puede bastar un datáfono. Si necesitas «qué se ha vendido, y con qué margen», necesitas la parte de caja.</li>\n    <li><b>¿Cuántos artículos vendes?</b> Diez precios caben en la cabeza de cualquiera. Doscientos, no.</li>\n    <li><b>¿Tu clientela quiere papel?</b> Si la respuesta es sí, la impresora deja de ser opcional.</li>\n    <li><b>¿Quién más lo usa?</b> Cuando la persona del mostrador cambia cada semana, las cuentas de empleados y una pantalla simple importan más que las funciones.</li>\n    <li><b>¿Dónde vendes?</b> En mesa, en terraza, en un mercado, en casa del cliente: eso pide un dispositivo de mano, no un mostrador lleno de cajas.</li>\n  </ol>\n  <div class=\"icta\">\n    <p>¿No tienes claro qué combinación encaja en tu mostrador?</p>\n    <a class=\"btn btn-p\" href=\"/contact\" data-talk data-track=\"cta-talk-to-us\" data-location=\"blog-mid\" data-page=\"datafono-o-tpv\">Habla con nosotros</a>\n  </div>\n\n  <h2 id=\"coste\">Lo que te cuesta cada aparato, más allá de su precio</h2>\n  <p>El precio de compra es la parte visible. El resto aparece cada semana:</p>\n  <ul>\n    <li><b>El cuadre.</b> Cada aparato de más es otro juego de números que tiene que coincidir con los demás por la noche. Por qué dejan de coincidir está en <a href=\"/blog/arqueo-de-caja\" data-planned>Arqueo de caja: por qué no cuadran la caja, las tarjetas y el efectivo</a>.</li>\n    <li><b>Los contratos.</b> El del datáfono, la suscripción del software y el de soporte se renuevan en fechas distintas y con preavisos distintos. Qué leer en ellos está en <a href=\"/blog/contrato-de-datafono\" data-planned>Contrato de datáfono: las cláusulas que cuestan dinero después</a>.</li>\n    <li><b>El sitio en el mostrador y los cables.</b> En un local pequeño esto se paga en velocidad de cola.</li>\n    <li><b>La formación.</b> Tres interfaces que aprender en vez de una.</li>\n  </ul>\n\n  <h2 id=\"smartone\">Caja, datáfono e impresora en un solo dispositivo</h2>\n  <p>SmartOne es la caja, el datáfono y la impresora de tickets en un dispositivo de mano. Tus productos y precios se cargan una vez, el cliente paga con tarjeta, con el móvil o en efectivo, y el ticket se imprime desde el mismo aparato. Lleva su propia SIM y batería para el turno, así que funciona en mesa, en terraza o en un mercado igual que en el mostrador. El día se cierra en el propio dispositivo. Qué se vendió, cuánto fue el ticket medio y cómo pagaron tus clientes queda luego en el Merchant Portal para el periodo que le pidas, y cada liquidación aparece como importe bruto, comisión e importe neto. Los pagos con tarjeta se envían a tu cuenta bancaria de siempre al siguiente día hábil. Para cobrar con tarjeta hace falta cobertura móvil.</p>\n  \n\n  <h3 id=\"precios\">Precios de SmartOne en España</h3>\n  <p>Los precios y los planes cambian según el país, por eso los mantenemos en una página por país: <a href=\"/pricing?country=es&amp;lang=es\">precios de SmartOne en España</a>.</p>\n  <aside class=\"local\" aria-label=\"Vender en España\" style=\"margin-top:22px;border:1px solid var(--line);border-left:4px solid var(--accent,#5b3df5);border-radius:14px;padding:18px 22px\">\n    <p style=\"margin:0\"><b>¿Vendes en España?</b> SmartOne está preparado para Verifactu, así que el cobro con tarjeta, la caja y el ticket salen del mismo dispositivo. ¿Quieres saber qué pedirle a tu proveedor antes de firmar? Empieza por <a href=\"/blog/tpv-verifactu\" data-planned>qué significa que un TPV cumple VeriFactu</a>; si lo que buscas son plazos y a quién obliga, está en <a href=\"/blog/verifactu-obligatorio\" data-planned>¿VeriFactu es obligatorio?</a>.</p>\n  </aside>\n\n  <h2 id=\"faq\">Preguntas que hacen los dueños de negocio</h2>\n  <div>\n    <details open><summary>¿Cuál es la diferencia entre un datáfono y un TPV?</summary><p>El datáfono cobra: acepta la tarjeta y el móvil y manda el dinero a tu banco. El TPV registra la venta: qué se vendió, a qué precio y cuánto suma el día. Uno responde a «ha entrado el dinero» y el otro a «qué hemos vendido».</p></details>\n    <details><summary>¿Necesito una caja registradora si ya tengo datáfono?</summary><p>Si solo necesitas cobrar, no. Si necesitas ventas por producto, un total diario fiable y tickets que detallen lo comprado, sí necesitas la parte de caja, como segundo aparato o integrada en el mismo dispositivo.</p></details>\n    <details><summary>¿Qué añade la impresora de tickets?</summary><p>El ticket en papel en el mostrador. Algunos datáfonos imprimen y otros solo muestran el pago en pantalla y envían el justificante en digital. Si tu clientela o tu gestoría esperan papel, compruébalo antes de contratar.</p></details>\n    <details><summary>¿Un «TPV» incluye siempre caja y software?</summary><p>No, y aquí está la confusión más cara: hay proveedores que llaman TPV a lo que es solo un datáfono. Pregunta qué incluye exactamente: productos y precios, informes, cuentas de empleados, impresión del ticket y cobro con tarjeta.</p></details>\n    <details><summary>¿Puede un solo dispositivo hacer las tres cosas?</summary><p>Sí. Un dispositivo de mano puede ser la caja, el datáfono y la impresora a la vez, lo que elimina el cuadre entre aparatos y el segundo y el tercer contrato.</p></details>\n    <details><summary>¿Y la parte de Verifactu?</summary><p>Afecta al sistema con el que emites facturas y tickets, no al aparato que cobra la tarjeta. Qué pedirle al proveedor está en nuestra guía sobre qué TPV cumple VeriFactu.</p></details>\n  </div>\n\n  <h2 id=\"sources\" style=\"font-size:1.2rem\">Fuentes</h2>\n  <ul class=\"sources\">\n    <li>Banco de España, <a href=\"https://www.bde.es/f/webbe/GAP/Secciones/SalaPrensa/NotasInformativas/26/presbe2026-100.pdf\">nota de prensa del Estudio sobre hábitos en el uso del efectivo 2026</a> (quinta edición, publicada el 26 de octubre de 2026): 5.038 entrevistas a ciudadanos y 1.619 a pequeños comercios y hostelería; aceptación de la tarjeta física (91&nbsp;%) y de los dispositivos móviles (87&nbsp;%), y establecimientos que cobran la mayor parte por medios electrónicos (61&nbsp;%). Consultado el 20 de diciembre de 2026.</li>\n    <li>Banco Central Europeo, <a href=\"https://www.ecb.europa.eu/stats/ecb_surveys/space/shared/pdf/ecb.space2026.en.pdf\">Study on the payment attitudes of consumers in the euro area (SPACE) 2026</a> (estudio sobre los hábitos de pago de los consumidores de la zona del euro): 43.937 encuestados; p. 19, medio de pago más usado en el punto de venta por país y horquilla del 18&nbsp;% al 58&nbsp;%; publicado el 25 de noviembre de 2026. Dato de la zona del euro, no de España. Consultado el 20 de diciembre de 2026.</li>\n  </ul>\n\n  <section class=\"cta\" id=\"talk\" aria-labelledby=\"ctah\">\n    <div>\n      <h2 id=\"ctah\">Menos cajas en el mostrador</h2>\n      <p>Cuéntanos qué vendes y cuántos artículos tienes con precio. Te enseñamos el dispositivo y te enviamos los precios para España.</p>\n      <a class=\"btn\" href=\"/contact\" data-talk data-track=\"cta-talk-to-us\" data-location=\"blog-end\" data-page=\"datafono-o-tpv\">Habla con nosotros</a>\n    </div>\n    <!--device-->\n  </section>\n</article>\n\n<aside class=\"rail\" aria-label=\"En esta página\">\n  <div class=\"rail-in\">\n    <nav class=\"toc\"><b>En esta página</b><ol>\n      <li><a href=\"#trabajos\">Tres trabajos distintos</a></li>\n      <li><a href=\"#palabras\">El lío de las palabras</a></li>\n      <li><a href=\"#combinaciones\">Las combinaciones habituales</a></li>\n      <li><a href=\"#decidir\">Cómo decidir</a></li>\n      <li><a href=\"#coste\">Lo que cuesta cada aparato</a></li>\n      <li><a href=\"#smartone\">Un solo dispositivo</a></li>\n      <li><a href=\"#faq\">Preguntas</a></li>\n    </ol></nav>\n    <div class=\"rcta\"><strong>Caja, datáfono e impresora en uno</strong>Un dispositivo, un registro de la venta y un solo cierre al final del día.<a class=\"btn btn-p\" href=\"/contact\" data-talk data-track=\"cta-talk-to-us\" data-location=\"blog-rail\" data-page=\"datafono-o-tpv\">Habla con nosotros</a><a class=\"rlink\" href=\"/pricing?country=es&amp;lang=es\">Ver precios en España</a></div>\n  </div>\n</aside>\n</div>\n\n<section class=\"related\"><div class=\"wrap\">\n  <h2>Sigue leyendo</h2>\n  <div class=\"rel\">\n    <a href=\"/blog/contrato-de-datafono\" data-planned><small>Cómo elegir datáfono</small><span>Contrato de datáfono: qué leer antes de firmar</span></a>\n    <a href=\"/blog/tpv-verifactu\" data-planned><small>VeriFactu</small><span>¿Qué TPV cumple VeriFactu?</span></a>\n    <a href=\"/blog/arqueo-de-caja\" data-planned><small>Gestión de caja</small><span>Arqueo de caja: por qué no cuadra el cierre</span></a>\n  </div>\n</div></section>",
+  "stickyHtml": "<div class=\"mcta\"><span>¿Tres aparatos o uno?</span><a class=\"btn btn-p btn-s\" href=\"/contact\" data-talk data-track=\"cta-talk-to-us\" data-location=\"blog-sticky\" data-page=\"datafono-o-tpv\">Habla con nosotros</a></div>"
+}

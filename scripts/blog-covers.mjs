@@ -65,6 +65,18 @@ const checklist = (title, items) => `
       .join("")}</ul>
   </div>`;
 
+/* A numbered list – q1…q3, with an optional "more" line under it. */
+const numbered = (t) => `
+  <div class="card">
+    <div class="tag">${t.tag}</div>
+    <ol class="qs">
+      <li><i>1</i>${t.q1}</li>
+      <li><i>2</i>${t.q2}</li>
+      <li><i>3</i>${t.q3}</li>
+    </ol>
+    ${t.more ? `<div class="more">${t.more}</div>` : ""}
+  </div>`;
+
 /* Each cover: its texts in the article's language (`text`), and the card
    built from them. The translations of the texts are in
    blog-covers.i18n.json ({ slug: { lang: { …the same keys } } }); every
@@ -244,6 +256,217 @@ const COVERS = {
         <div class="total"><span>Total</span><b>${t.totalValue}</b></div>
         <div class="qr-line"><span class="qr">${qr()}</span><span>${t.qr}<small>VERI*FACTU</small></span></div>
       </div>`,
+  },
+  "tpv-verifactu": {
+    lang: "es",
+    text: {
+      topic: "VeriFactu",
+      title: "¿Qué TPV cumple VeriFactu?",
+      sub: "Lo que hay que pedir antes de firmar",
+      tag: "Pregunta antes de firmar",
+      q1: "¿En qué modalidad funciona?",
+      q2: "¿El ticket sale con código QR?",
+      q3: "¿La adaptación está incluida?",
+      more: "+ 4 más en la guía",
+    },
+    card: (t) => numbered(t),
+  },
+  "vat-receipt-books-malta": {
+    photo: "proof/shop.jpg",
+    position: "center 30%",
+    text: {
+      topic: "Malta",
+      title: "VAT receipt books or a fiscal cash register",
+      sub: "What Malta expects on the counter",
+      tag: "Three ways to a fiscal receipt",
+      q1: "An approved fiscal cash register",
+      q2: "A computerised POS with an EXO number",
+      q3: "A VAT fiscal receipt book, written by hand",
+    },
+    card: (t) => numbered(t),
+  },
+  "exo-number-malta": {
+    text: {
+      topic: "Malta",
+      title: "How to apply for an EXO number",
+      sub: "Step by step, for a business in Malta",
+      tag: "EXO application",
+      c1: "Software supplier certificate",
+      c2: "Auditor certificate",
+      c3: "Online application",
+      c4: "Published timeline: about 21 days",
+    },
+    card: (t) =>
+      checklist(t.tag, [
+        [t.c1, true],
+        [t.c2, true],
+        [t.c3, true],
+        [t.c4, false],
+      ]),
+  },
+  "card-machine-contract": {
+    text: {
+      topic: "Choosing a card machine",
+      title: "Card machine contract",
+      sub: "The terms that cost money later",
+      tag: "Read before you sign",
+      q1: "How long is the minimum term?",
+      q2: "Does it renew by itself?",
+      q3: "What does a quiet month cost?",
+      more: "+ 3 more in the guide",
+    },
+    card: (t) => numbered(t),
+  },
+  "contrato-de-datafono": {
+    lang: "es",
+    text: {
+      topic: "Cómo elegir datáfono",
+      title: "Contrato de datáfono",
+      sub: "Las cláusulas que cuestan dinero después",
+      tag: "Léelo antes de firmar",
+      q1: "¿Cuánto dura la permanencia?",
+      q2: "¿Se renueva solo?",
+      q3: "¿Cuánto cuesta un mes flojo?",
+      more: "+ 3 más en la guía",
+    },
+    card: (t) => numbered(t),
+  },
+  "cash-float": {
+    photo: "industries/bakery.jpg",
+    position: "center 50%",
+    text: {
+      topic: "Running the till",
+      title: "Cash float",
+      sub: "How much to start the day with, and in what coins",
+      tag: "The float, every day",
+      c1: "Sized on the busiest early hour",
+      c2: "Small notes and the coins you need",
+      c3: "Counted in at open",
+      c4: "Counted out at close",
+    },
+    card: (t) =>
+      checklist(t.tag, [
+        [t.c1, true],
+        [t.c2, true],
+        [t.c3, true],
+        [t.c4, false],
+      ]),
+  },
+  "fondo-de-caja": {
+    lang: "es",
+    photo: "industries/bakery.jpg",
+    position: "center 50%",
+    text: {
+      topic: "Gestión de caja",
+      title: "Fondo de caja",
+      sub: "Cuánto dejar al abrir, y en qué monedas",
+      tag: "El fondo, cada día",
+      c1: "Calculado sobre la hora punta",
+      c2: "Billetes pequeños y las monedas justas",
+      c3: "Contado al abrir",
+      c4: "Contado al cerrar",
+    },
+    card: (t) =>
+      checklist(t.tag, [
+        [t.c1, true],
+        [t.c2, true],
+        [t.c3, true],
+        [t.c4, false],
+      ]),
+  },
+  "card-terminal-vs-cash-register": {
+    photo: "industries/grocery.jpg",
+    position: "center 50%",
+    text: {
+      topic: "Choosing a card machine",
+      title: "Card terminal, cash register or receipt printer?",
+      sub: "What you actually need",
+      tag: "Three jobs at the counter",
+      r1: "Card terminal",
+      v1: "takes the payment",
+      r2: "Cash register",
+      v2: "records the sale",
+      r3: "Receipt printer",
+      v3: "prints the paper",
+    },
+    card: (t) => `
+      <div class="card wide">
+        <div class="tag">${t.tag}</div>
+        <div class="rows">${rows([
+          [t.r1, t.v1],
+          [t.r2, t.v2],
+          [t.r3, t.v3],
+        ])}</div>
+      </div>`,
+  },
+  "datafono-o-tpv": {
+    lang: "es",
+    photo: "industries/grocery.jpg",
+    position: "center 50%",
+    text: {
+      topic: "Cómo elegir datáfono",
+      title: "¿Datáfono, TPV o caja registradora?",
+      sub: "Qué necesitas de verdad",
+      tag: "Tres trabajos en el mostrador",
+      r1: "Datáfono",
+      v1: "cobra",
+      r2: "Caja o TPV",
+      v2: "registra la venta",
+      r3: "Impresora",
+      v3: "imprime el ticket",
+    },
+    card: (t) => `
+      <div class="card wide">
+        <div class="tag">${t.tag}</div>
+        <div class="rows">${rows([
+          [t.r1, t.v1],
+          [t.r2, t.v2],
+          [t.r3, t.v3],
+        ])}</div>
+      </div>`,
+  },
+  "end-of-day-close": {
+    text: {
+      topic: "Running the till",
+      title: "End of day",
+      sub: "Why the till, the cards and the cash do not match",
+      tag: "Close in this order",
+      c1: "Float out",
+      c2: "Cash",
+      c3: "Cards",
+      c4: "Refunds",
+      c5: "Difference written down",
+    },
+    card: (t) =>
+      checklist(t.tag, [
+        [t.c1, true],
+        [t.c2, true],
+        [t.c3, true],
+        [t.c4, true],
+        [t.c5, false],
+      ]),
+  },
+  "arqueo-de-caja": {
+    lang: "es",
+    text: {
+      topic: "Gestión de caja",
+      title: "Arqueo de caja",
+      sub: "Por qué no cuadran la caja, las tarjetas y el efectivo",
+      tag: "Cierra en este orden",
+      c1: "Fondo fuera",
+      c2: "Efectivo",
+      c3: "Tarjetas",
+      c4: "Devoluciones",
+      c5: "Diferencia anotada",
+    },
+    card: (t) =>
+      checklist(t.tag, [
+        [t.c1, true],
+        [t.c2, true],
+        [t.c3, true],
+        [t.c4, true],
+        [t.c5, false],
+      ]),
   },
 };
 

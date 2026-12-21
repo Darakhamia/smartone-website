@@ -121,12 +121,22 @@ are imported, text untouched, into `lib/blog/content/`:
 
 - **Publication** — `lib/blog/posts.ts`. An article goes out at midnight Malta
   time on its own `datePublished`, so it can be deployed ahead. `HOLD` keeps
-  one out (a 404, out of lists, sitemap and links) until its line is removed —
-  E4 `verifactu-obligatorio` waits there for Mark's answer. To move a launch
-  date, change it everywhere in the article's JSON: `datePublished` /
-  `dateModified`, the same two in `jsonLd` and the `<time>` (with its text) in
-  `html`. The first seven went out on 17.12.2026.
-- **llms.txt** — `public/llms.txt` has a Blog section; add each new article.
+  one out (a 404, out of lists, sitemap and links) until its line is removed.
+  To move a launch date, change it everywhere in the article's JSON:
+  `datePublished` / `dateModified`, the same two in `jsonLd` and the `<time>`
+  (with its text) in `html`. The first seven went out on 17.12.2026 — Nadya's
+  files carry 18.12; a re-import of one of them must keep 17.12 (or its
+  translations drop out, see below).
+- **Spanish and Malta articles** (Nadya's `ES-VERSIONS`, 20.12.2026) — in
+  `lib/blog/posts.ts`. `VERSIONS`: an English article's Spanish version (own
+  slug, written by Nadya, not translated); a Spanish reader gets the version
+  in the lists, in links and on the English address (redirect), and the two
+  are hreflang alternates. `versions` on a topic does the same for topics.
+  `ENGLISH_ONLY`: Malta's own-rules articles — never translated, listed only
+  in English. An article written only in Spanish (`lang` es, no English) is
+  listed only in Spanish and is its own hreflang x-default.
+- **llms.txt** — `app/llms.txt/route.ts`; its Blog section lists the live
+  articles by itself.
 - **Motion** — navigations from blog links carry the transition type `blog`
   (`transitionTypes` on the links; `router.push` for links inside the article
   HTML) and animate as view transitions (`experimental.viewTransition` in

@@ -1,0 +1,135 @@
+{
+  "slug": "card-terminal-vs-cash-register",
+  "lang": "en",
+  "title": "Card terminal, cash register or receipt printer: what you actually need",
+  "seoTitle": "Card terminal, cash register or POS: what do you need? | SmartOne",
+  "description": "What a card terminal does, what a cash register does, what a receipt printer adds, and how to tell which combination your counter needs — or whether one device covers all three.",
+  "ogTitle": "Card terminal, cash register or receipt printer: what you actually need",
+  "ogDescription": "What a card terminal does, what a cash register does, what a receipt printer adds, and how to tell which combination your counter needs — or whether one device covers all three.",
+  "dek": "Three boxes, three contracts and three sets of numbers to reconcile. Here is what each one is for, and when you need fewer of them.",
+  "topic": "choosing-a-card-machine",
+  "topicName": "Choosing a card machine",
+  "datePublished": "2027-01-07",
+  "dateModified": "2027-01-07",
+  "readMinutes": 7,
+  "jsonLd": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://smartoneglobal.com/blog/card-terminal-vs-cash-register#article",
+      "headline": "Card terminal, cash register or receipt printer: what you actually need",
+      "description": "What a card terminal does, what a cash register does, what a receipt printer adds, and how to tell which combination your counter needs — or whether one device covers all three.",
+      "image": [
+        "https://smartoneglobal.com/blog/img/card-terminal-vs-cash-register-1200x630.png"
+      ],
+      "datePublished": "2027-01-07",
+      "dateModified": "2027-01-07",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Organization",
+        "name": "SmartOne",
+        "url": "https://smartoneglobal.com"
+      },
+      "publisher": {
+        "@id": "https://smartoneglobal.com/#organization"
+      },
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://smartoneglobal.com/blog#blog",
+        "name": "SmartOne Blog",
+        "url": "https://smartoneglobal.com/blog"
+      },
+      "articleSection": "Choosing a card machine",
+      "keywords": [
+        "pos vs cash register",
+        "what is a pos system",
+        "card terminal vs cash register",
+        "do i need a cash register"
+      ],
+      "mainEntityOfPage": "https://smartoneglobal.com/blog/card-terminal-vs-cash-register",
+      "about": [
+        "card terminal",
+        "cash register",
+        "point of sale"
+      ],
+      "citation": [
+        "https://www.ecb.europa.eu/press/use-of-cash/pdf/ecb.uccea202608.en.pdf",
+        "https://www.ecb.europa.eu/stats/ecb_surveys/space/shared/pdf/ecb.space2026.en.pdf"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://smartoneglobal.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://smartoneglobal.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Choosing a card machine",
+          "item": "https://smartoneglobal.com/blog/topic/choosing-a-card-machine"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Card terminal, cash register or receipt printer: what you actually need"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the difference between a card terminal and a cash register?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A card terminal takes the payment. A cash register records the sale: what was sold, at what price, and the day's totals. One answers 'did the money arrive', the other answers 'what did we sell'."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need a cash register if I have a card machine?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If you only need to take payments, no. If you need item-level sales, a daily total you can trust and receipts that list what was bought, then you need the register side as well, either as a second box or built into the same device."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does a receipt printer add?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A printed receipt at the counter. Some card terminals print, some only show the payment on screen and send a digital receipt. If customers or your accountant expect paper, check this before you buy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is a POS system?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Software that acts as the register — products, prices, staff, reports — usually running on a tablet or computer, with a separate printer and a separate card terminal connected to it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can one device do all three?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A handheld device can be the register, the card terminal and the printer at once, which removes the reconciliation between them and the second and third contract."
+          }
+        }
+      ]
+    }
+  ],
+  "html": "<div class=\"wrap\">\n  <nav class=\"crumbs\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/\">Home</a></li><li><a href=\"/blog\">Blog</a></li><li><a href=\"/blog/topic/choosing-a-card-machine\">Choosing a card machine</a></li></ol></nav>\n\n  <header class=\"art\">\n    <span class=\"eyebrow\">Choosing a card machine</span>\n    <h1>Card terminal, cash register or receipt printer: what you actually need</h1>\n    <p class=\"dek\">Three boxes, three contracts and three sets of numbers to reconcile. Here is what each one is for, and when you need fewer of them.</p>\n    <div class=\"meta\"><span>By <b>SmartOne team</b></span><span>Reviewed by <b>Alex Tkach, Head of Product</b></span><span>Updated <time datetime=\"2027-01-07\">7 January 2027</time></span><span>7 min read</span></div>\n    \n  </header>\n</div>\n\n<div class=\"wrap grid\">\n<article>\n  <section class=\"summary\" aria-labelledby=\"sum\">\n    <span class=\"eyebrow\" id=\"sum\">Short answer</span>\n    <p class=\"answer\">A card terminal takes the payment. A cash register records what was sold and totals the day. A receipt printer produces the paper the customer takes away. Many counters run all three as separate boxes, each with its own contract and its own numbers. One handheld device can do all three, which removes the evening reconciliation between them. Decide by what you need to know at the end of the day, not by what sits on the counter.</p>\n    <ul>\n      <li>Payments and sales records are two different jobs.</li>\n      <li>Three boxes mean three sets of numbers that have to agree.</li>\n      <li>If you need item-level sales, you need the register side.</li>\n    </ul>\n  </section>\n  \n\n  <h2 id=\"three\">What does each one actually do?</h2>\n  <div class=\"tbl\"><table>\n    <thead><tr><th>Device</th><th>Its job</th><th>What it cannot do alone</th></tr></thead>\n    <tbody>\n      <tr><td>Card terminal</td><td>Takes card and phone payments, and sends the money to your bank.</td><td>Tell you what was sold, or handle a cash sale.</td></tr>\n      <tr><td>Cash register</td><td>Records the sale item by item, holds your prices, totals the day.</td><td>Take a card payment on its own.</td></tr>\n      <tr><td>Receipt printer</td><td>Prints the receipt for the customer.</td><td>Decide what goes on it: that comes from the register.</td></tr>\n      <tr><td>POS software</td><td>The register, as software on a tablet or computer, usually with reports and staff accounts.</td><td>Take payment or print without devices attached to it.</td></tr>\n    </tbody>\n    <caption>Four things that are often called \"the till\".</caption>\n  </table></div>\n  <p>Card acceptance is now the default — 88% of companies in retail, hospitality and leisure take cards in person, and the share taking phone payments rose from 36% to 68% in two years — so the question is rarely whether to take cards. It is how many boxes you need behind that.</p>\n  <p class=\"srcline\">Source: European Central Bank, Use of cash by companies in the euro area in 2026.</p>\n\n  <h2 id=\"combos\">The usual combinations</h2>\n  <ul class=\"check\">\n    <li><strong>Card terminal only.</strong> Market stalls, mobile services, anyone who sells a handful of things and keeps the record elsewhere.</li>\n    <li><strong>Register plus card terminal.</strong> The classic shop counter: two devices, two reports, numbers keyed twice unless they are connected.</li>\n    <li><strong>POS software plus printer plus terminal.</strong> More reporting, more cables, more things to update, and usually a monthly software fee.</li>\n    <li><strong>One device for all three.</strong> Register, terminal and printer in one, so the sale and the payment are the same record.</li>\n  </ul>\n  <p>Cash does not disappear in any of these. In 2026 it was still the most used way to pay at the point of sale in ten of the twenty-one euro area countries surveyed, so whatever you choose has to record a cash sale as well as a card one.</p>\n  <p class=\"srcline\">Source: European Central Bank, SPACE 2026, euro area.</p>\n\n  <h2 id=\"decide\">How to decide what you need</h2>\n  <ol class=\"steps\">\n    <li><b>What do you need to know at the end of the day?</b> If \"how much came in\" is enough, a terminal may do. If you need \"what sold, and at what margin\", you need the register side.</li>\n    <li><b>How many items do you sell?</b> Ten prices can live in someone's head. Two hundred cannot.</li>\n    <li><b>Do customers need paper?</b> If yes, the receipt printer stops being optional.</li>\n    <li><b>Who else uses it?</b> Staff accounts and simple screens matter more than features when the person at the counter changes every week.</li>\n    <li><b>Where do you sell?</b> At a table, on a terrace, at a market, in someone's home: that argues for one handheld device rather than a counter full of boxes.</li>\n  </ol>\n  <div class=\"icta\">\n    <p>Not sure which combination fits your counter?</p>\n    <a class=\"btn btn-p\" href=\"/contact\" data-talk data-track=\"cta-talk-to-us\" data-location=\"blog-mid\" data-page=\"card-terminal-vs-cash-register\">Talk to us</a>\n  </div>\n\n  <h2 id=\"cost\">What each box costs you, beyond its price</h2>\n  <p>The purchase price is the visible part. The rest shows up weekly:</p>\n  <ul>\n    <li><b>Reconciliation.</b> Every extra box is another set of numbers that has to agree with the others at night. The reasons they disagree are in <a href=\"/blog/end-of-day-close\" data-planned>End of day: why the till, the cards and the cash do not match</a>.</li>\n    <li><b>Contracts.</b> A terminal contract, a software subscription and a support contract renew on different dates, with different notice periods. What to read in them is in <a href=\"/blog/card-machine-contract\" data-planned>Card machine contract: the terms that cost money later</a>.</li>\n    <li><b>Counter space and cables.</b> Small shops pay for this in queue speed.</li>\n    <li><b>Training.</b> Three interfaces to learn instead of one.</li>\n  </ul>\n\n  <h2 id=\"smartone\">Register, terminal and printer in one device</h2>\n  <p>SmartOne is the cash register, the card terminal and the receipt printer in one handheld device. Your products and prices are set up once, the customer pays by card, by phone or in cash, and the receipt prints from the same device. It has its own SIM and a battery for the shift, so it works at a table, on a terrace or at a market as well as on the counter. The day closes on the device itself. What sold, what it averaged and how people paid then sits in the Merchant Portal for whatever period you ask it for, and every payout is shown as gross, fee and net. Card payouts are sent to the bank account you already use, next working day. Card payments need mobile signal.</p>\n  \n\n  <h3 id=\"prices\">SmartOne prices in your country</h3>\n  <p>What this costs depends on where you trade. Each country has its own price page.</p>\n  <div class=\"countries\" role=\"list\">\n    <a role=\"listitem\" href=\"/pricing?country=mt&amp;lang=en\"><b>Malta</b><span>Prices in euros</span></a>\n    <a role=\"listitem\" href=\"/pricing?country=es&amp;lang=es\"><b>España</b><span>Precios en euros</span></a>\n    <a role=\"listitem\" href=\"/pricing?country=cy&amp;lang=en\"><b>Cyprus</b><span>Prices in euros</span></a>\n    <a role=\"listitem\" href=\"/pricing?country=sk&amp;lang=en\"><b>Slovakia</b><span>Prices in euros</span></a>\n    <a role=\"listitem\" href=\"/pricing?country=uk&amp;lang=en\"><b>United Kingdom</b><span>Prices in pounds</span></a>\n  </div>\n  <aside class=\"local\" aria-label=\"Trading in Malta\" style=\"margin-top:22px;border:1px solid var(--line);border-left:4px solid var(--accent,#5b3df5);border-radius:14px;padding:18px 22px\">\n    <p style=\"margin:0\"><b>Trading in Malta?</b> SmartOne is approved by Malta's tax authority (MTCA) as a fiscal cash register (Government Gazette, 10 January 2025, Notice 46), so the card terminal, till and fiscal receipt are one device. <a href=\"/malta/compare\">See what the first year costs against a separate till and terminal</a>, and <a href=\"/blog/vat-receipt-books-malta\" data-planned>what Malta expects on the counter</a>. Weighing a receipt book against a register? Start with <a href=\"/blog/vat-receipt-books-malta\" data-planned>how receipt books work in Malta</a>; if your till is a computer, see <a href=\"/blog/exo-number-malta\" data-planned>what an EXO application involves</a>.</p>\n  </aside>\n\n  <h2 id=\"faq\">Questions owners ask</h2>\n  <div>\n    <details open><summary>What is the difference between a card terminal and a cash register?</summary><p>A card terminal takes the payment. A cash register records the sale: what was sold, at what price, and the day&#x27;s totals. One answers &#x27;did the money arrive&#x27;, the other answers &#x27;what did we sell&#x27;.</p></details>\n    <details><summary>Do I need a cash register if I have a card machine?</summary><p>If you only need to take payments, no. If you need item-level sales, a daily total you can trust and receipts that list what was bought, then you need the register side as well, either as a second box or built into the same device.</p></details>\n    <details><summary>What does a receipt printer add?</summary><p>A printed receipt at the counter. Some card terminals print, some only show the payment on screen and send a digital receipt. If customers or your accountant expect paper, check this before you buy.</p></details>\n    <details><summary>What is a POS system?</summary><p>Software that acts as the register — products, prices, staff, reports — usually running on a tablet or computer, with a separate printer and a separate card terminal connected to it.</p></details>\n    <details><summary>Can one device do all three?</summary><p>Yes. A handheld device can be the register, the card terminal and the printer at once, which removes the reconciliation between them and the second and third contract.</p></details>\n  </div>\n\n  <h2 id=\"sources\" style=\"font-size:1.2rem\">Sources</h2>\n  <ul class=\"sources\">\n    <li>European Central Bank, <a href=\"https://www.ecb.europa.eu/press/use-of-cash/pdf/ecb.uccea202608.en.pdf\">Use of cash by companies in the euro area in 2026</a>: 8,205 companies, February–April 2026; p. 4, card and phone acceptance in retail, hospitality and leisure. Checked 19 December 2026.</li>\n    <li>European Central Bank, <a href=\"https://www.ecb.europa.eu/stats/ecb_surveys/space/shared/pdf/ecb.space2026.en.pdf\">Study on the payment attitudes of consumers in the euro area (SPACE) 2026</a>: 43,937 respondents, euro area; p. 29; published 25 November 2026. Checked 19 December 2026.</li>\n  </ul>\n\n  <section class=\"cta\" id=\"talk\" aria-labelledby=\"ctah\">\n    <div>\n      <h2 id=\"ctah\">Fewer boxes on the counter</h2>\n      <p>Tell us what you sell and how many items you price. We will show you the device and send prices for your country.</p>\n      <a class=\"btn\" href=\"/contact\" data-talk data-track=\"cta-talk-to-us\" data-location=\"blog-end\" data-page=\"card-terminal-vs-cash-register\">Talk to us</a>\n    </div>\n    <!--device-->\n  </section>\n</article>\n\n<aside class=\"rail\" aria-label=\"On this page\">\n  <div class=\"rail-in\">\n    <nav class=\"toc\"><b>On this page</b><ol>\n      <li><a href=\"#three\">Three different jobs</a></li>\n      <li><a href=\"#combos\">The usual combinations</a></li>\n      <li><a href=\"#decide\">How to decide</a></li>\n      <li><a href=\"#cost\">What each one costs you</a></li>\n      <li><a href=\"#smartone\">One device</a></li>\n      <li><a href=\"#faq\">Questions</a></li>\n    </ol></nav>\n    <div class=\"rcta\"><strong>Register, terminal and printer in one</strong>One device, one record of the sale, one close at the end of the day.<a class=\"btn btn-p\" href=\"/contact\" data-talk data-track=\"cta-talk-to-us\" data-location=\"blog-rail\" data-page=\"card-terminal-vs-cash-register\">Talk to us</a><a class=\"rlink\" href=\"#prices\">See prices for your country</a></div>\n  </div>\n</aside>\n</div>\n\n<section class=\"related\"><div class=\"wrap\">\n  <h2>Keep reading</h2>\n  <div class=\"rel\">\n    <a href=\"/blog/card-machine-for-small-business\" data-planned><small>Guide</small><span>Card machine for small business: what to compare</span></a>\n    <a href=\"/blog/card-machine-cost\" data-planned><small>Costs and fees</small><span>How much does a card machine cost?</span></a>\n    <a href=\"/blog/end-of-day-close\" data-planned><small>Running the till</small><span>End of day: why the till, the cards and the cash do not match</span></a>\n  </div>\n</div></section>",
+  "stickyHtml": "<div class=\"mcta\"><span>Three boxes or one?</span><a class=\"btn btn-p btn-s\" href=\"/contact\" data-talk data-track=\"cta-talk-to-us\" data-location=\"blog-sticky\" data-page=\"card-terminal-vs-cash-register\">Talk to us</a></div>"
+}
